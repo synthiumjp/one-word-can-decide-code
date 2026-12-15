@@ -1,0 +1,13 @@
+nudge grid confirmatory analysis (raw score; slor in results.json)
+
+H1 slope 1.078 CI [1.036, 1.113]  R2(identity) 0.975  -> SUPPORTED
+H2 top dose, that-on-good-side (7) > 0: mean +6.78 pts  p=0.0000  holm=0.0000  reject=True
+H2 top dose, that-on-bad-side (2) < 0: mean -4.47 pts  p=0.0007  holm=0.0007  reject=True
+H2 negative dose, good-side (7) < 0: mean -8.72 pts  p=0.0000  holm=0.0000  reject=True
+H2 negative dose, bad-side (2) > 0: mean +5.41 pts  p=0.0000  holm=0.0001  reject=True
+H2 -> SUPPORTED
+H3 noun +6.43  verb -1.66  diff +8.09 pts  p=0.0000  -> SUPPORTED
+H4 order-only mean +0.26 pts 90%CI [+0.07, +0.45] p_tost=0.0000 n=20  -> SUPPORTED
+H5 placebo signed mean +0.96 pts 90%CI [+0.33, +1.59] p_tost=0.0085  -> SUPPORTED
+Secondary share (nearest +0.54 = that_N_lambda_0.00045): that_N_lambda_0.00045 0.46 [-0.71, 2.87] (below 50%: grammar loss does more than shift these words); twosided 2.35 [-3.20, 13.51] (above 70%: nudge reproduces the gain)
+Benchmark-tuned overall gain (raw): BLiMP +1.09, Zorro +3.05, all +2.06 pts

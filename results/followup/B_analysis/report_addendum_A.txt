@@ -1,0 +1,67 @@
+MISSING 0: []
+HB2 masked_babyberta: n=20/20 bal=71.0375 ci=[65.03883555445364, 77.03616444554635] sensitive=True
+HB2 causal_gpt2: n=4/4 bal=80.36250000000001 ci=[65.96792077955087, 94.75707922044916] sensitive=True
+HB2 momen2023: n=1/1 bal=88.8 ci=[87.78522066610711, 89.74032653343863] sensitive=True
+HB2 momen2024: n=1/1 bal=99.4 ci=[99.10874364992252, 99.59646335156097] sensitive=True
+HB2 yang_dyck: n=3/3 bal=52.925000000000004 ci=[-36.56101852068151, 142.41101852068152] sensitive=False
+HB2 yang_tpt: n=3/3 bal=59.05833333333334 ci=[49.832191583097675, 68.28447508356899] sensitive=False
+HB2 fleeting_memory: n=9/9 bal=91.8138888888889 ci=[86.5267800665718, 97.10099771120599] sensitive=True
+HB2 pythia_ppt: n=3/3 bal=86.2 ci=[67.99743959965507, 104.40256040034494] sensitive=True
+HB2 mita: n=1/1 bal=72.25 ci=[70.84154042935432, 73.61576434358106] sensitive=True
+HB1 benchtuned_ANY: gain=-2.0218749999999996 eq2=False manip=True
+HB1 wrongctx_that_V: gain=2.049999999999999 eq2=False manip=True
+HB1 that_N_lambda_0.003: gain=0.9537499999999998 eq2=False manip=True
+HB1 supported=False benchtuned=not shown immune
+HB3 i_real_minus_baseline: gain=-18.40625 ci=[-45.3260535520706, 8.513553552070597] inconclusive (interval includes 0 and extends beyond +-2)
+HB3 ii_real_minus_shuffled: gain=-15.258333333333335 ci=[-32.18799987153113, 1.6713332048644656] inconclusive (interval includes 0 and extends beyond +-2)
+HB3 iii_R_minus_T: gain=3.4925000000000006 ci=[-2.1468859132031763, 9.131885913203178] inconclusive (interval includes 0 and extends beyond +-2)
+HB3 iii_R_minus_T_unbalanced: gain=-0.1681249999999995 ci=[-0.8152413664835405, 0.47899136648354146] 
+HB4 M1 structformer_s1 - transformer (momen2023): gain=9.424999999999997 ci=[4.956977495179003, 13.893022504820998] gain on this construction
+HB4 M2 structformer_s2 - transformer (momen2023): gain=-10.575000000000003 ci=[-18.929043683551104, -2.220956316448895] loss on this construction
+HB4 M3 sf_babylm - tf_babylm (momen2024): gain=-4.25 ci=[-8.269601103004723, -0.23039889699527727] loss on this construction
+HB4 M4 sf_ip_babylm - tf_babylm (momen2024): gain=-0.30000000000001137 ci=[-0.8554884067906043, 0.2554884067906043] no gain (interval within +-2)
+HB4 Y1 linear_dyck_chunk - linear_only_chunk: gain=-52.35 ci=[-141.89076018798775, 37.19076018798774] uninformative (family fails HB2)
+HB4 Y2 TPT_10Mf - linear_only: gain=36.41666666666667 ci=[24.615113909150388, 48.218219424182955] uninformative (family fails HB2)
+HB4 FM fm10_mask - fm10_nomask (bos 0): gain=1.4888888888888896 ci=[-4.684265941125042, 7.662043718902821] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 FM fm10_mask - fm10_nomask (bos '.'): gain=-0.9277777777777771 ci=[-7.072642448111988, 5.217086892556433] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 PP3 shuffle_dyck - control_shuffle_dyck: gain=-4.416666666666667 ci=[-21.258535641629035, 12.425202308295699] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 PP shuffle_dyck - baseline: gain=-1.1583333333333314 ci=[-30.01701759660851, 27.700350929941848] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 PP control_shuffle_dyck - baseline: gain=3.258333333333335 ci=[-10.040700005570962, 16.55736667223763] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 PP random_numbers - baseline: gain=2.4166666666666665 ci=[-31.646963199065926, 36.48029653239926] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 PP nca - baseline: gain=11.525 ci=[-10.766243346088386, 33.816243346088385] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 PP music - baseline: gain=9.808333333333337 ci=[-16.940473320560727, 36.5571399872274] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 PP c4_ppt - baseline: gain=7.39166666666667 ci=[-7.62919501342797, 22.41252834676131] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 Mita mp_struct - baseline (secondary): gain=-41.525 ci=[-65.59429763215806, -17.45570236784194] loss on this construction
+HB4 Mita shuff_dyck - baseline (secondary): gain=-38.3 ci=[-67.9762958491884, -8.623704150811584] loss on this construction
+HB4 Mita universal_v5 - baseline (secondary): gain=-3.950000000000003 ci=[-31.668307424196787, 23.768307424196788] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 Mita universal_v5_p1 - baseline (secondary): gain=-1.2999999999999972 ci=[-27.833117365117527, 25.233117365117526] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 C causal that_N - baseline: gain=0.04374999999999929 ci=[-3.600662717050462, 3.6881627170504605] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 C causal benchtuned_high - baseline: gain=2.2250000000000014 ci=[-22.589558344095835, 27.039558344095838] inconclusive (interval includes 0 and extends beyond +-2)
+HB4 C causal benchtuned_low - baseline: gain=-0.8499999999999979 ci=[-7.0131231374810845, 5.313123137481089] inconclusive (interval includes 0 and extends beyond +-2)
+HB5 M1 structformer_s1 - transformer (momen2023): fam-held=-3.3499999999999996 ci=[-11.4926788175054, 4.792678817505401]
+HB5 M2 structformer_s2 - transformer (momen2023): fam-held=-3.25 ci=[-19.677991438007183, 13.177991438007183]
+HB5 M3 sf_babylm - tf_babylm (momen2024): fam-held=2.5999999999999996 ci=[-4.930422191758649, 10.130422191758647]
+HB5 M4 sf_ip_babylm - tf_babylm (momen2024): fam-held=0.30000000000000004 ci=[-0.836363496738745, 1.436363496738745]
+HB5 Y1 linear_dyck_chunk - linear_only_chunk: fam-held=1.7333333333333367 ci=[-13.764845955007635, 17.23151262167431]
+HB5 Y2 TPT_10Mf - linear_only: fam-held=-1.400000000000001 ci=[-24.975852899021323, 22.17585289902131]
+HB5 FM fm10_mask - fm10_nomask (bos 0): fam-held=4.055555555555555 ci=[-0.7618013807497777, 8.872912491860887]
+HB5 FM fm10_mask - fm10_nomask (bos '.'): fam-held=4.977777777777778 ci=[-1.5353077641644637, 11.49086331972002]
+HB5 PP3 shuffle_dyck - control_shuffle_dyck: fam-held=2.233333333333334 ci=[-12.376867314260895, 16.843533980927564]
+HB5 PP shuffle_dyck - baseline: fam-held=0.8166666666666668 ci=[-7.977508820096851, 9.610842153430184]
+HB5 PP control_shuffle_dyck - baseline: fam-held=-1.4166666666666667 ci=[-21.729461393873194, 18.89612806053986]
+HB5 PP random_numbers - baseline: fam-held=0.39999999999999974 ci=[-19.93240540127285, 20.732405401272846]
+HB5 PP nca - baseline: fam-held=-0.8833333333333327 ci=[-9.01042565652184, 7.2437589898551735]
+HB5 PP music - baseline: fam-held=-3.3499999999999996 ci=[-9.80814281155552, 3.108142811555523]
+HB5 PP c4_ppt - baseline: fam-held=0.85 ci=[-5.749937696778495, 7.4499376967784965]
+HB5 Mita mp_struct - baseline (secondary): fam-held=-40.55 ci=[-64.24438873209145, -16.855611267908547]
+HB5 Mita shuff_dyck - baseline (secondary): fam-held=-31.300000000000004 ci=[-81.33824849820707, 18.73824849820705]
+HB5 Mita universal_v5 - baseline (secondary): fam-held=-42.2 ci=[-76.6173476528889, -7.782652347111103]
+HB5 Mita universal_v5_p1 - baseline (secondary): fam-held=-29.4 ci=[-73.62513997731588, 14.825139977315878]
+HB5 C causal that_N - baseline: fam-held=-0.46249999999999997 ci=[-4.303678303907698, 3.378678303907698]
+HB5 C causal benchtuned_high - baseline: fam-held=2.7249999999999996 ci=[-4.721658012392369, 10.171658012392367]
+HB5 C causal benchtuned_low - baseline: fam-held=-1.7249999999999999 ci=[-9.702700598016401, 6.252700598016401]
+HB5 HB3 i real-baseline: fam-held=0.6500000000000006 ci=[-7.047916879574487, 8.347916879574484]
+HB5 HB3 ii real-shuffled: fam-held=1.274999999999999 ci=[-11.612411684246709, 14.16241168424671]
+HB5 HB3 iii R-T: fam-held=-0.7550000000000006 ci=[-5.258368637791692, 3.7483686377916907]
+HB5 A Rdown-R: fam-held=0.29250000000000026 ci=[-1.9580230932057343, 2.543023093205735]
+HB5 A Tup-T: fam-held=0.04250000000000007 ci=[-1.9169696317222225, 2.0019696317222224]

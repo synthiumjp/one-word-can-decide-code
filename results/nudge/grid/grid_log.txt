@@ -1,0 +1,330 @@
+﻿[2026-12-03T14:55:41] GRID START: 96 runs, commit da71661face342ca3d042b25a534d36d10fb1841
+[2026-12-03T14:55:41] TRAIN  that_N_lambda_0.0003_seed_2101
+[2026-12-03T15:39:41]        trained in 44 min
+[2026-12-03T15:47:49] DONE   that_N_lambda_0.0003_seed_2101
+[2026-12-03T15:47:49] TRAIN  that_N_lambda_0.00045_seed_2101
+[2026-12-03T16:31:12]        trained in 43.4 min
+[2026-12-03T16:39:20] DONE   that_N_lambda_0.00045_seed_2101
+[2026-12-03T16:39:20] TRAIN  that_N_lambda_0.001_seed_2101
+[2026-12-03T17:22:43]        trained in 43.4 min
+[2026-12-03T17:30:50] DONE   that_N_lambda_0.001_seed_2101
+[2026-12-03T17:30:50] TRAIN  that_N_lambda_0.003_seed_2101
+[2026-12-03T18:15:33]        trained in 44.7 min
+[2026-12-03T18:23:41] DONE   that_N_lambda_0.003_seed_2101
+[2026-12-03T18:23:41] TRAIN  that_N_lambda_-0.5_seed_2101
+[2026-12-03T19:07:19]        trained in 43.6 min
+[2026-12-03T19:15:29] DONE   that_N_lambda_-0.5_seed_2101
+[2026-12-03T19:15:29] TRAIN  placebo_it_N_seed_2101
+[2026-12-03T19:58:56]        trained in 43.4 min
+[2026-12-03T20:07:06] DONE   placebo_it_N_seed_2101
+[2026-12-03T20:07:06] TRAIN  wrongctx_that_V_seed_2101
+[2026-12-03T20:50:34]        trained in 43.5 min
+[2026-12-03T20:58:43] DONE   wrongctx_that_V_seed_2101
+[2026-12-03T20:58:43] TRAIN  twosided_seed_2101
+[2026-12-03T21:45:15]        trained in 46.5 min
+[2026-12-03T21:53:32] DONE   twosided_seed_2101
+[2026-12-03T21:53:32] TRAIN  benchtuned_ANY_seed_2101
+[2026-12-03T22:44:47]        trained in 51.2 min
+[2026-12-03T22:53:14] DONE   benchtuned_ANY_seed_2101
+[2026-12-03T22:53:14] TRAIN  that_N_lambda_0.0003_seed_2102
+[2026-12-03T23:36:39]        trained in 43.4 min
+[2026-12-03T23:44:48] DONE   that_N_lambda_0.0003_seed_2102
+[2026-12-03T23:44:48] TRAIN  that_N_lambda_0.00045_seed_2102
+[2026-12-04T00:28:10]        trained in 43.4 min
+[2026-12-04T00:36:17] DONE   that_N_lambda_0.00045_seed_2102
+[2026-12-04T00:36:17] TRAIN  that_N_lambda_0.001_seed_2102
+[2026-12-04T01:19:40]        trained in 43.4 min
+[2026-12-04T01:27:49] DONE   that_N_lambda_0.001_seed_2102
+[2026-12-04T01:27:49] TRAIN  that_N_lambda_0.003_seed_2102
+[2026-12-04T02:11:13]        trained in 43.4 min
+[2026-12-04T02:19:35] DONE   that_N_lambda_0.003_seed_2102
+[2026-12-04T02:19:35] TRAIN  that_N_lambda_-0.5_seed_2102
+[2026-12-04T03:03:15]        trained in 43.7 min
+[2026-12-04T03:11:24] DONE   that_N_lambda_-0.5_seed_2102
+[2026-12-04T03:11:24] TRAIN  placebo_it_N_seed_2102
+[2026-12-04T03:54:52]        trained in 43.5 min
+[2026-12-04T04:03:01] DONE   placebo_it_N_seed_2102
+[2026-12-04T04:03:01] TRAIN  wrongctx_that_V_seed_2102
+[2026-12-04T04:46:27]        trained in 43.4 min
+[2026-12-04T04:54:36] DONE   wrongctx_that_V_seed_2102
+[2026-12-04T04:54:36] TRAIN  twosided_seed_2102
+[2026-12-04T05:41:06]        trained in 46.5 min
+[2026-12-04T05:49:15] DONE   twosided_seed_2102
+[2026-12-04T05:49:15] TRAIN  benchtuned_ANY_seed_2102
+[2026-12-04T06:39:24]        trained in 50.2 min
+[2026-12-04T06:47:45] DONE   benchtuned_ANY_seed_2102
+[2026-12-04T06:47:45] TRAIN  that_N_lambda_0.0003_seed_2103
+[2026-12-04T07:31:11]        trained in 43.4 min
+[2026-12-04T07:39:19] DONE   that_N_lambda_0.0003_seed_2103
+[2026-12-04T07:39:19] TRAIN  that_N_lambda_0.00045_seed_2103
+[2026-12-04T08:22:49]        trained in 43.5 min
+[2026-12-04T08:31:11] DONE   that_N_lambda_0.00045_seed_2103
+[2026-12-04T08:31:11] TRAIN  that_N_lambda_0.001_seed_2103
+[2026-12-04T09:14:35]        trained in 43.4 min
+[2026-12-04T09:22:43] DONE   that_N_lambda_0.001_seed_2103
+[2026-12-04T09:22:43] TRAIN  that_N_lambda_0.003_seed_2103
+[2026-12-04T10:06:09]        trained in 43.4 min
+[2026-12-04T10:14:18] DONE   that_N_lambda_0.003_seed_2103
+[2026-12-04T10:14:18] TRAIN  that_N_lambda_-0.5_seed_2103
+[2026-12-04T10:58:06]        trained in 43.8 min
+[2026-12-04T11:06:13] DONE   that_N_lambda_-0.5_seed_2103
+[2026-12-04T11:06:13] TRAIN  placebo_it_N_seed_2103
+[2026-12-04T11:49:41]        trained in 43.5 min
+[2026-12-04T11:57:50] DONE   placebo_it_N_seed_2103
+[2026-12-04T11:57:50] TRAIN  wrongctx_that_V_seed_2103
+[2026-12-04T12:41:22]        trained in 43.5 min
+[2026-12-04T12:49:31] DONE   wrongctx_that_V_seed_2103
+[2026-12-04T12:49:31] TRAIN  twosided_seed_2103
+[2026-12-04T13:36:02]        trained in 46.5 min
+[2026-12-04T13:44:12] DONE   twosided_seed_2103
+[2026-12-04T13:44:12] TRAIN  benchtuned_ANY_seed_2103
+[2026-12-04T14:34:17]        trained in 50.1 min
+[2026-12-04T14:42:26] DONE   benchtuned_ANY_seed_2103
+[2026-12-04T14:42:26] TRAIN  that_N_lambda_0.0003_seed_2104
+[2026-12-04T15:25:53]        trained in 43.4 min
+[2026-12-04T15:34:14] DONE   that_N_lambda_0.0003_seed_2104
+[2026-12-04T15:34:14] TRAIN  that_N_lambda_0.00045_seed_2104
+[2026-12-04T16:17:39]        trained in 43.4 min
+[2026-12-04T16:25:49] DONE   that_N_lambda_0.00045_seed_2104
+[2026-12-04T16:25:49] TRAIN  that_N_lambda_0.001_seed_2104
+[2026-12-04T17:09:12]        trained in 43.4 min
+[2026-12-04T17:17:25] DONE   that_N_lambda_0.001_seed_2104
+[2026-12-04T17:17:25] TRAIN  that_N_lambda_0.003_seed_2104
+[2026-12-04T18:00:51]        trained in 43.4 min
+[2026-12-04T18:08:59] DONE   that_N_lambda_0.003_seed_2104
+[2026-12-04T18:08:59] TRAIN  that_N_lambda_-0.5_seed_2104
+[2026-12-04T18:53:15]        trained in 44.3 min
+[2026-12-04T19:01:24] DONE   that_N_lambda_-0.5_seed_2104
+[2026-12-04T19:01:24] TRAIN  placebo_it_N_seed_2104
+[2026-12-04T19:44:51]        trained in 43.4 min
+[2026-12-04T19:52:59] DONE   placebo_it_N_seed_2104
+[2026-12-04T19:52:59] TRAIN  wrongctx_that_V_seed_2104
+[2026-12-04T20:36:28]        trained in 43.5 min
+[2026-12-04T20:44:36] DONE   wrongctx_that_V_seed_2104
+[2026-12-04T20:44:36] TRAIN  twosided_seed_2104
+[2026-12-04T21:31:07]        trained in 46.5 min
+[2026-12-04T21:39:16] DONE   twosided_seed_2104
+[2026-12-04T21:39:16] TRAIN  benchtuned_ANY_seed_2104
+[2026-12-04T22:29:25]        trained in 50.1 min
+[2026-12-04T22:37:32] DONE   benchtuned_ANY_seed_2104
+[2026-12-04T22:37:32] TRAIN  that_N_lambda_0.0003_seed_2105
+[2026-12-04T23:21:01]        trained in 43.5 min
+[2026-12-04T23:29:07] DONE   that_N_lambda_0.0003_seed_2105
+[2026-12-04T23:29:07] TRAIN  that_N_lambda_0.00045_seed_2105
+[2026-12-05T00:12:35]        trained in 43.5 min
+[2026-12-05T00:21:51] DONE   that_N_lambda_0.00045_seed_2105
+[2026-12-05T00:21:51] TRAIN  that_N_lambda_0.001_seed_2105
+[2026-12-05T17:53:15] GRID START: 96 runs, commit d6c25d75bdc40b7f5a2f4c69aafc9568907052b8
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.0003_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.00045_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.001_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.003_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_-0.5_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   placebo_it_N_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   wrongctx_that_V_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   twosided_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   benchtuned_ANY_seed_2101 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.0003_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.00045_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.001_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.003_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_-0.5_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   placebo_it_N_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   wrongctx_that_V_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   twosided_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   benchtuned_ANY_seed_2102 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.0003_seed_2103 (done)
+[2026-12-05T17:53:15] SKIP   that_N_lambda_0.00045_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.001_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.003_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_-0.5_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   placebo_it_N_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   wrongctx_that_V_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   twosided_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   benchtuned_ANY_seed_2103 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.0003_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.00045_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.001_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.003_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_-0.5_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   placebo_it_N_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   wrongctx_that_V_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   twosided_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   benchtuned_ANY_seed_2104 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.0003_seed_2105 (done)
+[2026-12-05T17:53:16] SKIP   that_N_lambda_0.00045_seed_2105 (done)
+[2026-12-05T17:53:16] TRAIN  that_N_lambda_0.001_seed_2105
+[2026-12-05T18:39:17]        trained in 46 min
+[2026-12-05T18:51:01] DONE   that_N_lambda_0.001_seed_2105
+[2026-12-05T18:51:02] TRAIN  that_N_lambda_0.003_seed_2105
+[2026-12-05T19:35:41]        trained in 44.7 min
+[2026-12-05T19:47:12] DONE   that_N_lambda_0.003_seed_2105
+[2026-12-05T19:47:12] TRAIN  that_N_lambda_-0.5_seed_2105
+[2026-12-05T20:32:11]        trained in 45 min
+[2026-12-05T20:43:44] DONE   that_N_lambda_-0.5_seed_2105
+[2026-12-05T20:43:44] TRAIN  placebo_it_N_seed_2105
+[2026-12-05T21:27:48]        trained in 44.1 min
+[2026-12-05T21:37:44] DONE   placebo_it_N_seed_2105
+[2026-12-05T21:37:44] TRAIN  wrongctx_that_V_seed_2105
+[2026-12-05T22:20:40]        trained in 42.9 min
+[2026-12-05T22:30:35] DONE   wrongctx_that_V_seed_2105
+[2026-12-05T22:30:35] TRAIN  twosided_seed_2105
+[2026-12-05T23:16:35]        trained in 46 min
+[2026-12-05T23:26:28] DONE   twosided_seed_2105
+[2026-12-05T23:26:28] TRAIN  benchtuned_ANY_seed_2105
+[2026-12-06T00:16:01]        trained in 49.6 min
+[2026-12-06T00:25:57] DONE   benchtuned_ANY_seed_2105
+[2026-12-06T00:25:57] TRAIN  that_N_lambda_0.0003_seed_2106
+[2026-12-06T01:08:49]        trained in 42.9 min
+[2026-12-06T01:18:53] DONE   that_N_lambda_0.0003_seed_2106
+[2026-12-06T01:18:53] TRAIN  that_N_lambda_0.00045_seed_2106
+[2026-12-06T02:01:46]        trained in 42.9 min
+[2026-12-06T02:11:40] DONE   that_N_lambda_0.00045_seed_2106
+[2026-12-06T02:11:40] TRAIN  that_N_lambda_0.001_seed_2106
+[2026-12-06T02:54:32]        trained in 42.9 min
+[2026-12-06T03:04:28] DONE   that_N_lambda_0.001_seed_2106
+[2026-12-06T03:04:28] TRAIN  that_N_lambda_0.003_seed_2106
+[2026-12-06T03:47:25]        trained in 42.9 min
+[2026-12-06T03:57:20] DONE   that_N_lambda_0.003_seed_2106
+[2026-12-06T03:57:20] TRAIN  that_N_lambda_-0.5_seed_2106
+[2026-12-06T04:40:27]        trained in 43.1 min
+[2026-12-06T04:50:23] DONE   that_N_lambda_-0.5_seed_2106
+[2026-12-06T04:50:23] TRAIN  placebo_it_N_seed_2106
+[2026-12-06T05:33:16]        trained in 42.9 min
+[2026-12-06T05:43:11] DONE   placebo_it_N_seed_2106
+[2026-12-06T05:43:11] TRAIN  wrongctx_that_V_seed_2106
+[2026-12-06T06:26:07]        trained in 42.9 min
+[2026-12-06T06:36:15] DONE   wrongctx_that_V_seed_2106
+[2026-12-06T06:36:15] TRAIN  twosided_seed_2106
+[2026-12-06T07:22:17]        trained in 46 min
+[2026-12-06T07:32:25] DONE   twosided_seed_2106
+[2026-12-06T07:32:25] TRAIN  benchtuned_ANY_seed_2106
+[2026-12-06T08:21:55]        trained in 49.5 min
+[2026-12-06T08:31:51] DONE   benchtuned_ANY_seed_2106
+[2026-12-06T08:31:51] TRAIN  that_N_lambda_0.0003_seed_2107
+[2026-12-06T09:14:48]        trained in 42.9 min
+[2026-12-06T09:26:21] DONE   that_N_lambda_0.0003_seed_2107
+[2026-12-06T09:26:21] TRAIN  that_N_lambda_0.00045_seed_2107
+[2026-12-06T10:10:52]        trained in 44.5 min
+[2026-12-06T10:22:28] DONE   that_N_lambda_0.00045_seed_2107
+[2026-12-06T10:22:28] TRAIN  that_N_lambda_0.001_seed_2107
+[2026-12-06T11:06:44]        trained in 44.3 min
+[2026-12-06T11:18:15] DONE   that_N_lambda_0.001_seed_2107
+[2026-12-06T11:18:15] TRAIN  that_N_lambda_0.003_seed_2107
+[2026-12-06T12:02:34]        trained in 44.3 min
+[2026-12-06T12:14:09] DONE   that_N_lambda_0.003_seed_2107
+[2026-12-06T12:14:09] TRAIN  that_N_lambda_-0.5_seed_2107
+[2026-12-06T12:58:51]        trained in 44.7 min
+[2026-12-06T13:10:28] DONE   that_N_lambda_-0.5_seed_2107
+[2026-12-06T13:10:28] TRAIN  placebo_it_N_seed_2107
+[2026-12-06T13:54:41]        trained in 44.2 min
+[2026-12-06T14:06:14] DONE   placebo_it_N_seed_2107
+[2026-12-06T14:06:14] TRAIN  wrongctx_that_V_seed_2107
+[2026-12-06T14:50:29]        trained in 44.2 min
+[2026-12-06T15:00:24] DONE   wrongctx_that_V_seed_2107
+[2026-12-06T15:00:24] TRAIN  twosided_seed_2107
+[2026-12-06T15:46:30]        trained in 46.1 min
+[2026-12-06T15:56:26] DONE   twosided_seed_2107
+[2026-12-06T15:56:26] TRAIN  benchtuned_ANY_seed_2107
+[2026-12-06T16:45:53]        trained in 49.5 min
+[2026-12-06T16:55:42] DONE   benchtuned_ANY_seed_2107
+[2026-12-06T16:55:42] TRAIN  that_N_lambda_0.0003_seed_2108
+[2026-12-06T17:38:41]        trained in 43 min
+[2026-12-06T17:48:36] DONE   that_N_lambda_0.0003_seed_2108
+[2026-12-06T17:48:36] TRAIN  that_N_lambda_0.00045_seed_2108
+[2026-12-06T18:31:37]        trained in 43 min
+[2026-12-06T18:41:33] DONE   that_N_lambda_0.00045_seed_2108
+[2026-12-06T18:41:33] TRAIN  that_N_lambda_0.001_seed_2108
+[2026-12-06T19:24:32]        trained in 43 min
+[2026-12-06T19:34:43] DONE   that_N_lambda_0.001_seed_2108
+[2026-12-06T19:34:43] TRAIN  that_N_lambda_0.003_seed_2108
+[2026-12-06T20:17:42]        trained in 43 min
+[2026-12-06T20:27:38] DONE   that_N_lambda_0.003_seed_2108
+[2026-12-06T20:27:38] TRAIN  that_N_lambda_-0.5_seed_2108
+[2026-12-06T21:10:54]        trained in 43.3 min
+[2026-12-06T21:20:48] DONE   that_N_lambda_-0.5_seed_2108
+[2026-12-06T21:20:48] TRAIN  placebo_it_N_seed_2108
+[2026-12-06T22:03:47]        trained in 43 min
+[2026-12-06T22:13:41] DONE   placebo_it_N_seed_2108
+[2026-12-06T22:13:41] TRAIN  wrongctx_that_V_seed_2108
+[2026-12-06T22:56:41]        trained in 43 min
+[2026-12-06T23:06:37] DONE   wrongctx_that_V_seed_2108
+[2026-12-06T23:06:37] TRAIN  twosided_seed_2108
+[2026-12-06T23:52:41]        trained in 46.1 min
+[2026-12-07T00:02:54] DONE   twosided_seed_2108
+[2026-12-07T00:02:54] TRAIN  benchtuned_ANY_seed_2108
+[2026-12-07T00:55:12]        trained in 52.3 min
+[2026-12-07T01:07:02] DONE   benchtuned_ANY_seed_2108
+[2026-12-07T01:07:02] TRAIN  baseline_seed_2109
+[2026-12-07T01:46:26]        trained in 39.4 min
+[2026-12-07T01:58:03] DONE   baseline_seed_2109
+[2026-12-07T01:58:03] TRAIN  that_N_lambda_0.003_seed_2109
+[2026-12-07T02:42:23]        trained in 44.3 min
+[2026-12-07T02:53:57] DONE   that_N_lambda_0.003_seed_2109
+[2026-12-07T02:53:57] TRAIN  baseline_seed_2110
+[2026-12-07T03:33:27]        trained in 39.5 min
+[2026-12-07T03:45:01] DONE   baseline_seed_2110
+[2026-12-07T03:45:01] TRAIN  that_N_lambda_0.003_seed_2110
+[2026-12-07T04:29:32]        trained in 44.5 min
+[2026-12-07T04:41:06] DONE   that_N_lambda_0.003_seed_2110
+[2026-12-07T04:41:06] TRAIN  baseline_seed_2111
+[2026-12-07T05:20:36]        trained in 39.5 min
+[2026-12-07T05:32:16] DONE   baseline_seed_2111
+[2026-12-07T05:32:16] TRAIN  that_N_lambda_0.003_seed_2111
+[2026-12-07T06:16:46]        trained in 44.5 min
+[2026-12-07T06:28:22] DONE   that_N_lambda_0.003_seed_2111
+[2026-12-07T06:28:22] TRAIN  baseline_seed_2112
+[2026-12-07T07:07:55]        trained in 39.5 min
+[2026-12-07T07:19:45] DONE   baseline_seed_2112
+[2026-12-07T07:19:45] TRAIN  that_N_lambda_0.003_seed_2112
+[2026-12-07T08:04:16]        trained in 44.5 min
+[2026-12-07T08:14:17] DONE   that_N_lambda_0.003_seed_2112
+[2026-12-07T08:14:17] TRAIN  baseline_seed_2113
+[2026-12-07T08:52:49]        trained in 38.5 min
+[2026-12-07T09:02:47] DONE   baseline_seed_2113
+[2026-12-07T09:02:48] TRAIN  that_N_lambda_0.003_seed_2113
+[2026-12-07T09:45:50]        trained in 43 min
+[2026-12-07T09:55:48] DONE   that_N_lambda_0.003_seed_2113
+[2026-12-07T09:55:48] TRAIN  baseline_seed_2114
+[2026-12-07T10:34:16]        trained in 38.5 min
+[2026-12-07T10:44:13] DONE   baseline_seed_2114
+[2026-12-07T10:44:13] TRAIN  that_N_lambda_0.003_seed_2114
+[2026-12-07T11:27:13]        trained in 43 min
+[2026-12-07T11:37:08] DONE   that_N_lambda_0.003_seed_2114
+[2026-12-07T11:37:08] TRAIN  baseline_seed_2115
+[2026-12-07T12:15:35]        trained in 38.4 min
+[2026-12-07T12:25:32] DONE   baseline_seed_2115
+[2026-12-07T12:25:32] TRAIN  that_N_lambda_0.003_seed_2115
+[2026-12-07T13:08:30]        trained in 43 min
+[2026-12-07T13:18:26] DONE   that_N_lambda_0.003_seed_2115
+[2026-12-07T13:18:26] TRAIN  baseline_seed_2116
+[2026-12-07T13:57:45]        trained in 39.3 min
+[2026-12-07T14:09:32] DONE   baseline_seed_2116
+[2026-12-07T14:09:32] TRAIN  that_N_lambda_0.003_seed_2116
+[2026-12-07T14:55:15]        trained in 45.7 min
+[2026-12-07T15:07:12] DONE   that_N_lambda_0.003_seed_2116
+[2026-12-07T15:07:12] TRAIN  baseline_seed_2117
+[2026-12-07T15:46:54]        trained in 39.7 min
+[2026-12-07T15:58:43] DONE   baseline_seed_2117
+[2026-12-07T15:58:43] TRAIN  that_N_lambda_0.003_seed_2117
+[2026-12-07T16:44:59]        trained in 46.3 min
+[2026-12-07T16:54:59] DONE   that_N_lambda_0.003_seed_2117
+[2026-12-07T16:54:59] TRAIN  baseline_seed_2118
+[2026-12-07T17:33:34]        trained in 38.6 min
+[2026-12-07T17:43:35] DONE   baseline_seed_2118
+[2026-12-07T17:43:35] TRAIN  that_N_lambda_0.003_seed_2118
+[2026-12-07T18:26:34]        trained in 43 min
+[2026-12-07T18:36:34] DONE   that_N_lambda_0.003_seed_2118
+[2026-12-07T18:36:34] TRAIN  baseline_seed_2119
+[2026-12-07T19:15:01]        trained in 38.4 min
+[2026-12-07T19:25:18] DONE   baseline_seed_2119
+[2026-12-07T19:25:18] TRAIN  that_N_lambda_0.003_seed_2119
+[2026-12-07T20:08:15]        trained in 43 min
+[2026-12-07T20:18:17] DONE   that_N_lambda_0.003_seed_2119
+[2026-12-07T20:18:17] TRAIN  baseline_seed_2120
+[2026-12-07T20:56:42]        trained in 38.4 min
+[2026-12-07T21:06:41] DONE   baseline_seed_2120
+[2026-12-07T21:06:41] TRAIN  that_N_lambda_0.003_seed_2120
+[2026-12-07T21:49:43]        trained in 43 min
+[2026-12-07T22:00:37] DONE   that_N_lambda_0.003_seed_2120
+[2026-12-07T22:00:37] GRID FINISHED

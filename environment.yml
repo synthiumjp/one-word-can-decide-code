@@ -1,0 +1,58 @@
+# Conda environment for one-word-materials
+# AMD ROCm support for Radeon RX 7900 GRE
+
+name: owcd
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.11
+  - pip>=23.0
+
+  # Note: PyTorch with ROCm must be installed via pip
+  # conda does not provide ROCm builds
+
+  - pip:
+    # PyTorch with ROCm 6.0 support (AMD GPUs)
+    - --extra-index-url https://download.pytorch.org/whl/rocm6.0
+    - torch>=2.2.0
+    - torchvision>=0.17.0
+    - torchaudio>=2.2.0
+
+    # Core ML libraries
+    - transformers>=4.36.0
+    - datasets>=2.16.0
+    - tokenizers>=0.15.0
+    - accelerate>=0.26.0
+
+    # Scientific computing
+    - numpy>=1.24.0
+    - scipy>=1.11.0
+    - pandas>=2.0.0
+    - scikit-learn>=1.3.0
+
+    # NLP tools
+    - spacy>=3.7.0
+    - nltk>=3.8.0
+
+    # Configuration & logging
+    - pyyaml>=6.0
+    - omegaconf>=2.3.0
+    - wandb>=0.16.0
+    - tensorboard>=2.15.0
+    - tqdm>=4.66.0
+
+    # Visualization
+    - matplotlib>=3.8.0
+    - seaborn>=0.13.0
+
+    # Jupyter
+    - jupyter>=1.0.0
+    - ipykernel>=6.28.0
+
+    # Development
+    - pytest>=7.4.0
+    - black>=23.12.0
+    - isort>=5.13.0

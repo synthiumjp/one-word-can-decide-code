@@ -1,0 +1,12 @@
+{
+ "final_model_max_abs_weight_diff": 0.0,
+ "best_model_max_abs_weight_diff": 0.0,
+ "zorro_overall": {
+  "new": 0.6344782608695653,
+  "old": 0.6344782608695653
+ },
+ "max_abs_paradigm_diff_points": 0.0,
+ "overall_diff_points": 0.0,
+ "bit_identical": true,
+ "pass": true
+}

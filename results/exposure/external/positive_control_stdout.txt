@@ -1,0 +1,2 @@
+﻿PC_benchtuned_vs_baseline: gain +2.06 pts  R2crit +0.990  D3 +8.77  D4 +0.64  rest -0.05  slor +2.18  -> word-shift
+PC_that_N_top_vs_baseline: gain +1.57 pts  R2crit +0.975  D3 +3.66  D4 +0.26  rest +0.26  slor +1.86  -> word-shift

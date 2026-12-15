@@ -1,0 +1,9 @@
+﻿{
+    "arm":  "that_N_lambda_-0.5",
+    "seed":  2106,
+    "nudge_spec":  "that:-0.5:N",
+    "tokenizer":  "followup/tokenizer_TOK",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "619ac8f76f1bb75e7363b56cb57b612692f1510f",
+    "started":  "2026-12-15T04:13:01"
+}

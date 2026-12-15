@@ -1,0 +1,13 @@
+{
+  "corpus": "omarmomen/babylm_10M train.txt (BabyLM 2023 strict-small 10M; FM 10M training corpus)",
+  "tokenizer": "exposure\\external\\tokenizers\\fmt_babylm_full_bpe_8k",
+  "family": "fm",
+  "n_lines": 1015494,
+  "n_tokens": 13757448,
+  "vocab_size": 8000,
+  "special_ids": [
+    0
+  ],
+  "smoothing": "add-one over non-special ids; special ids = -inf",
+  "truncation": "128 tokens per line, no special tokens added"
+}

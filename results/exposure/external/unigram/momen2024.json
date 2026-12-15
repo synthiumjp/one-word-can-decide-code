@@ -1,0 +1,17 @@
+{
+  "family": "momen2024",
+  "corpus": "HF dataset omarmomen/babylm_10M train.txt (BabyLM 2023 strict-small 10M)",
+  "n_lines": 1015494,
+  "tokenizer": "omarmomen/tf_babylm_1 (local snapshot)",
+  "corpus_is_models_training_corpus": true,
+  "n_tokens": 13348828,
+  "vocab_size": 16000,
+  "special_ids": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "smoothing": "add-one over non-special ids; special ids = -inf"
+}

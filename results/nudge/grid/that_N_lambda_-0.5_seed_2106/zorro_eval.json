@@ -1,0 +1,262 @@
+{
+  "model_path": "<repo>\\results\\nudge\\grid\\that_N_lambda_-0.5_seed_2106\\final_model",
+  "overall_accuracy": 0.6389565217391304,
+  "total_correct": 29392,
+  "total_pairs": 46000,
+  "paradigm_results": [
+    {
+      "paradigm": "agreement_determiner_noun-across_1_adjective",
+      "accuracy": 0.581,
+      "correct": 1162,
+      "total": 2000
+    },
+    {
+      "paradigm": "agreement_determiner_noun-between_neighbors",
+      "accuracy": 0.761,
+      "correct": 1522,
+      "total": 2000
+    },
+    {
+      "paradigm": "agreement_subject_verb-across_prepositional_phrase",
+      "accuracy": 0.509,
+      "correct": 1018,
+      "total": 2000
+    },
+    {
+      "paradigm": "agreement_subject_verb-across_relative_clause",
+      "accuracy": 0.511,
+      "correct": 1022,
+      "total": 2000
+    },
+    {
+      "paradigm": "agreement_subject_verb-in_question_with_aux",
+      "accuracy": 0.561,
+      "correct": 1122,
+      "total": 2000
+    },
+    {
+      "paradigm": "agreement_subject_verb-in_simple_question",
+      "accuracy": 0.5615,
+      "correct": 1123,
+      "total": 2000
+    },
+    {
+      "paradigm": "anaphor_agreement-pronoun_gender",
+      "accuracy": 0.5275,
+      "correct": 1055,
+      "total": 2000
+    },
+    {
+      "paradigm": "argument_structure-dropped_argument",
+      "accuracy": 0.835,
+      "correct": 1670,
+      "total": 2000
+    },
+    {
+      "paradigm": "argument_structure-swapped_arguments",
+      "accuracy": 0.903,
+      "correct": 1806,
+      "total": 2000
+    },
+    {
+      "paradigm": "argument_structure-transitive",
+      "accuracy": 0.588,
+      "correct": 1176,
+      "total": 2000
+    },
+    {
+      "paradigm": "binding-principle_a",
+      "accuracy": 0.581,
+      "correct": 1162,
+      "total": 2000
+    },
+    {
+      "paradigm": "case-subjective_pronoun",
+      "accuracy": 0.9185,
+      "correct": 1837,
+      "total": 2000
+    },
+    {
+      "paradigm": "ellipsis-n_bar",
+      "accuracy": 0.496,
+      "correct": 992,
+      "total": 2000
+    },
+    {
+      "paradigm": "filler-gap-wh_question_object",
+      "accuracy": 0.6425,
+      "correct": 1285,
+      "total": 2000
+    },
+    {
+      "paradigm": "filler-gap-wh_question_subject",
+      "accuracy": 0.7625,
+      "correct": 1525,
+      "total": 2000
+    },
+    {
+      "paradigm": "irregular-verb",
+      "accuracy": 0.662,
+      "correct": 1324,
+      "total": 2000
+    },
+    {
+      "paradigm": "island-effects-adjunct_island",
+      "accuracy": 0.5525,
+      "correct": 1105,
+      "total": 2000
+    },
+    {
+      "paradigm": "island-effects-coordinate_structure_constraint",
+      "accuracy": 0.8495,
+      "correct": 1699,
+      "total": 2000
+    },
+    {
+      "paradigm": "local_attractor-in_question_with_aux",
+      "accuracy": 0.895,
+      "correct": 1790,
+      "total": 2000
+    },
+    {
+      "paradigm": "npi_licensing-matrix_question",
+      "accuracy": 0.311,
+      "correct": 622,
+      "total": 2000
+    },
+    {
+      "paradigm": "npi_licensing-only_npi_licensor",
+      "accuracy": 0.264,
+      "correct": 528,
+      "total": 2000
+    },
+    {
+      "paradigm": "quantifiers-existential_there",
+      "accuracy": 0.7365,
+      "correct": 1473,
+      "total": 2000
+    },
+    {
+      "paradigm": "quantifiers-superlative",
+      "accuracy": 0.687,
+      "correct": 1374,
+      "total": 2000
+    }
+  ],
+  "phenomenon_results": {
+    "agreement_determiner_noun": {
+      "accuracy": 0.671,
+      "correct": 2684,
+      "total": 4000,
+      "paradigms": [
+        "agreement_determiner_noun-across_1_adjective",
+        "agreement_determiner_noun-between_neighbors"
+      ]
+    },
+    "agreement_subject_verb": {
+      "accuracy": 0.535625,
+      "correct": 4285,
+      "total": 8000,
+      "paradigms": [
+        "agreement_subject_verb-across_prepositional_phrase",
+        "agreement_subject_verb-across_relative_clause",
+        "agreement_subject_verb-in_question_with_aux",
+        "agreement_subject_verb-in_simple_question"
+      ]
+    },
+    "anaphor_agreement": {
+      "accuracy": 0.5275,
+      "correct": 1055,
+      "total": 2000,
+      "paradigms": [
+        "anaphor_agreement-pronoun_gender"
+      ]
+    },
+    "argument_structure": {
+      "accuracy": 0.7753333333333333,
+      "correct": 4652,
+      "total": 6000,
+      "paradigms": [
+        "argument_structure-dropped_argument",
+        "argument_structure-swapped_arguments",
+        "argument_structure-transitive"
+      ]
+    },
+    "binding": {
+      "accuracy": 0.581,
+      "correct": 1162,
+      "total": 2000,
+      "paradigms": [
+        "binding-principle_a"
+      ]
+    },
+    "case": {
+      "accuracy": 0.9185,
+      "correct": 1837,
+      "total": 2000,
+      "paradigms": [
+        "case-subjective_pronoun"
+      ]
+    },
+    "ellipsis": {
+      "accuracy": 0.496,
+      "correct": 992,
+      "total": 2000,
+      "paradigms": [
+        "ellipsis-n_bar"
+      ]
+    },
+    "filler": {
+      "accuracy": 0.7025,
+      "correct": 2810,
+      "total": 4000,
+      "paradigms": [
+        "filler-gap-wh_question_object",
+        "filler-gap-wh_question_subject"
+      ]
+    },
+    "irregular": {
+      "accuracy": 0.662,
+      "correct": 1324,
+      "total": 2000,
+      "paradigms": [
+        "irregular-verb"
+      ]
+    },
+    "island": {
+      "accuracy": 0.701,
+      "correct": 2804,
+      "total": 4000,
+      "paradigms": [
+        "island-effects-adjunct_island",
+        "island-effects-coordinate_structure_constraint"
+      ]
+    },
+    "local_attractor": {
+      "accuracy": 0.895,
+      "correct": 1790,
+      "total": 2000,
+      "paradigms": [
+        "local_attractor-in_question_with_aux"
+      ]
+    },
+    "npi_licensing": {
+      "accuracy": 0.2875,
+      "correct": 1150,
+      "total": 4000,
+      "paradigms": [
+        "npi_licensing-matrix_question",
+        "npi_licensing-only_npi_licensor"
+      ]
+    },
+    "quantifiers": {
+      "accuracy": 0.71175,
+      "correct": 2847,
+      "total": 4000,
+      "paradigms": [
+        "quantifiers-existential_there",
+        "quantifiers-superlative"
+      ]
+    }
+  }
+}

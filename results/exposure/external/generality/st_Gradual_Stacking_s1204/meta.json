@@ -1,0 +1,70 @@
+{
+  "name": "st_Gradual_Stacking_s1204",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<s>",
+    "tokenizer_adds_special": [
+      "<s>",
+      "\u0120The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.6771212121212121,
+      "per_bench_pairs": {
+        "zorro": 0.7318461538461538,
+        "blimp": 0.6240298507462687
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.7006521739130435,
+        "blimp": 0.6240298507462686
+      }
+    }
+  },
+  "model_id": "stacking-babylm-2025/Gradual_Stacking_1204",
+  "revision": "f60b45d8c73bdf6f4f85b3359aac67f10defe802",
+  "model_dir": "E:\\hf_generality\\local\\stacking-babylm-2025__Gradual_Stacking_1204",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 3072,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "adds_special": "tok(s) -> ['\u0120look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "llama",
+    "unexpected_keys": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.7132954545454545,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.7838461538461539,
+    "blimp": 0.6448507462686567
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.7594347826086956,
+    "blimp": 0.6448507462686567
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

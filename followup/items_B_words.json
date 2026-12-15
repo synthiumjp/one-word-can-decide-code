@@ -1,0 +1,544 @@
+{
+ "seed": 20261210,
+ "min_freq": 20,
+ "caliper_log_ratio": 0.35,
+ "max_verb_end_rate": 0.1,
+ "verb_end_rate": {
+  "use": 0.0658,
+  "bring": 0.0259,
+  "keep": 0.0286,
+  "take": 0.0165,
+  "need": 0.0502,
+  "find": 0.0625,
+  "make": 0.0618,
+  "fix": 0.0272,
+  "wear": 0.0823,
+  "carry": 0.0532,
+  "lift": 0.0784,
+  "wash": 0.0925,
+  "hit": 0.093,
+  "love": 0.0937,
+  "hold": 0.028,
+  "throw": 0.0826,
+  "build": 0.0751,
+  "feed": 0.0265,
+  "grab": 0.069,
+  "dump": 0.0617,
+  "wipe": 0.0557,
+  "fill": 0.0156,
+  "borrow": 0.0,
+  "pull": 0.1755,
+  "touch": 0.2107,
+  "cover": 0.1818,
+  "squeeze": 0.1735
+ },
+ "embed": [
+  "knows",
+  "forgot",
+  "remembers",
+  "found out",
+  "figured out"
+ ],
+ "aux": [
+  "could",
+  "should",
+  "would",
+  "will",
+  "can",
+  "might"
+ ],
+ "pools": {
+  "names": {
+   "familiar": [
+    "adam",
+    "david",
+    "donald",
+    "eric",
+    "george",
+    "john",
+    "joseph",
+    "mary",
+    "paul",
+    "peter",
+    "sam",
+    "thomas",
+    "william"
+   ],
+   "heldout": [
+    "alex",
+    "bert",
+    "bob",
+    "ethan",
+    "manuela",
+    "matthew",
+    "max",
+    "naima",
+    "nathaniel",
+    "robin",
+    "ross",
+    "ryan",
+    "ursula"
+   ]
+  },
+  "animate": {
+   "familiar": [
+    "brother",
+    "chicken",
+    "doctor",
+    "dog",
+    "duck",
+    "friend",
+    "horse",
+    "lion",
+    "man",
+    "person",
+    "sheep",
+    "sister",
+    "snake",
+    "teacher",
+    "turtle",
+    "woman"
+   ],
+   "heldout": [
+    "bunny",
+    "clown",
+    "cow",
+    "cowboy",
+    "doggie",
+    "donkey",
+    "elephant",
+    "fox",
+    "frog",
+    "horsie",
+    "kittie",
+    "monkey",
+    "monster",
+    "pony",
+    "puppy",
+    "tiger"
+   ]
+  },
+  "inanimate": {
+   "familiar": [
+    "apple",
+    "ball",
+    "banana",
+    "boat",
+    "bread",
+    "cake",
+    "camera",
+    "chair",
+    "cup",
+    "dress",
+    "egg",
+    "engine",
+    "hat",
+    "mirror",
+    "paper",
+    "pen",
+    "pie",
+    "plate",
+    "present",
+    "ring",
+    "shirt",
+    "shoe",
+    "toy",
+    "train",
+    "truck",
+    "window"
+   ],
+   "heldout": [
+    "airplane",
+    "backpack",
+    "bag",
+    "balloon",
+    "basket",
+    "bed",
+    "blanket",
+    "block",
+    "bowl",
+    "brush",
+    "cheese",
+    "cookie",
+    "crayon",
+    "doll",
+    "hammer",
+    "house",
+    "juice",
+    "letter",
+    "microphone",
+    "pencil",
+    "puzzle",
+    "spoon",
+    "table",
+    "tape",
+    "tree",
+    "wheel"
+   ]
+  },
+  "verbs": {
+   "familiar": [
+    "bring",
+    "carry",
+    "lift",
+    "use",
+    "wash"
+   ],
+   "heldout": [
+    "build",
+    "dump",
+    "grab",
+    "hold",
+    "throw"
+   ]
+  }
+ },
+ "summary": {
+  "names": {
+   "n": 13,
+   "mean_log_freq_familiar": 5.464,
+   "mean_log_freq_heldout": 5.487,
+   "dropped_by_filters": [],
+   "unmatched": [
+    "emma",
+    "harry",
+    "katie",
+    "lucy",
+    "michael",
+    "mike",
+    "ruby",
+    "sally",
+    "sarah",
+    "tom"
+   ],
+   "pairs": [
+    [
+     "david",
+     "ursula"
+    ],
+    [
+     "sam",
+     "max"
+    ],
+    [
+     "eric",
+     "matthew"
+    ],
+    [
+     "mary",
+     "ryan"
+    ],
+    [
+     "thomas",
+     "nathaniel"
+    ],
+    [
+     "joseph",
+     "ethan"
+    ],
+    [
+     "george",
+     "robin"
+    ],
+    [
+     "paul",
+     "manuela"
+    ],
+    [
+     "john",
+     "bob"
+    ],
+    [
+     "adam",
+     "ross"
+    ],
+    [
+     "donald",
+     "bert"
+    ],
+    [
+     "william",
+     "naima"
+    ],
+    [
+     "peter",
+     "alex"
+    ]
+   ]
+  },
+  "animate": {
+   "n": 16,
+   "mean_log_freq_familiar": 5.829,
+   "mean_log_freq_heldout": 5.768,
+   "dropped_by_filters": [],
+   "unmatched": [
+    "aunt",
+    "bear",
+    "bird",
+    "birdie",
+    "boy",
+    "cat",
+    "child",
+    "farmer",
+    "fireman",
+    "giraffe",
+    "girl",
+    "kangaroo",
+    "kid",
+    "kitten",
+    "kitty",
+    "lady",
+    "lamb",
+    "mouse",
+    "nurse",
+    "pig",
+    "policeman",
+    "princess",
+    "queen",
+    "rabbit",
+    "witch"
+   ],
+   "pairs": [
+    [
+     "duck",
+     "doggie"
+    ],
+    [
+     "teacher",
+     "pony"
+    ],
+    [
+     "sister",
+     "tiger"
+    ],
+    [
+     "snake",
+     "clown"
+    ],
+    [
+     "lion",
+     "monkey"
+    ],
+    [
+     "horse",
+     "cow"
+    ],
+    [
+     "doctor",
+     "frog"
+    ],
+    [
+     "person",
+     "monster"
+    ],
+    [
+     "sheep",
+     "horsie"
+    ],
+    [
+     "man",
+     "kittie"
+    ],
+    [
+     "friend",
+     "elephant"
+    ],
+    [
+     "brother",
+     "donkey"
+    ],
+    [
+     "chicken",
+     "puppy"
+    ],
+    [
+     "woman",
+     "cowboy"
+    ],
+    [
+     "turtle",
+     "fox"
+    ],
+    [
+     "dog",
+     "bunny"
+    ]
+   ]
+  },
+  "inanimate": {
+   "n": 26,
+   "mean_log_freq_familiar": 6.153,
+   "mean_log_freq_heldout": 6.133,
+   "dropped_by_filters": [
+    "candle",
+    "sock"
+   ],
+   "unmatched": [
+    "book",
+    "bottle",
+    "box",
+    "button",
+    "car",
+    "phone",
+    "picture",
+    "pillow",
+    "sandwich",
+    "towel"
+   ],
+   "pairs": [
+    [
+     "cake",
+     "airplane"
+    ],
+    [
+     "boat",
+     "spoon"
+    ],
+    [
+     "pen",
+     "wheel"
+    ],
+    [
+     "paper",
+     "table"
+    ],
+    [
+     "pie",
+     "hammer"
+    ],
+    [
+     "mirror",
+     "balloon"
+    ],
+    [
+     "chair",
+     "bed"
+    ],
+    [
+     "ring",
+     "letter"
+    ],
+    [
+     "camera",
+     "puzzle"
+    ],
+    [
+     "dress",
+     "blanket"
+    ],
+    [
+     "bread",
+     "backpack"
+    ],
+    [
+     "window",
+     "block"
+    ],
+    [
+     "plate",
+     "crayon"
+    ],
+    [
+     "egg",
+     "brush"
+    ],
+    [
+     "cup",
+     "tree"
+    ],
+    [
+     "train",
+     "juice"
+    ],
+    [
+     "shoe",
+     "bowl"
+    ],
+    [
+     "present",
+     "pencil"
+    ],
+    [
+     "ball",
+     "house"
+    ],
+    [
+     "toy",
+     "microphone"
+    ],
+    [
+     "apple",
+     "cheese"
+    ],
+    [
+     "shirt",
+     "bag"
+    ],
+    [
+     "banana",
+     "doll"
+    ],
+    [
+     "engine",
+     "basket"
+    ],
+    [
+     "truck",
+     "cookie"
+    ],
+    [
+     "hat",
+     "tape"
+    ]
+   ]
+  },
+  "verbs": {
+   "n": 5,
+   "mean_log_freq_familiar": 5.98,
+   "mean_log_freq_heldout": 5.999,
+   "dropped_by_filters": [
+    "cover",
+    "pull",
+    "squeeze",
+    "touch"
+   ],
+   "unmatched": [
+    "borrow",
+    "feed",
+    "fill",
+    "find",
+    "fix",
+    "hit",
+    "keep",
+    "love",
+    "make",
+    "need",
+    "take",
+    "wear",
+    "wipe"
+   ],
+   "pairs": [
+    [
+     "wash",
+     "build"
+    ],
+    [
+     "bring",
+     "throw"
+    ],
+    [
+     "use",
+     "hold"
+    ],
+    [
+     "lift",
+     "grab"
+    ],
+    [
+     "carry",
+     "dump"
+    ]
+   ]
+  }
+ }
+}

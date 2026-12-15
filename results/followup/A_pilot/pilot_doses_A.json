@@ -1,0 +1,59 @@
+{
+ "val_loss": {
+  "R_none_seed_9001": 3.1868019270896912,
+  "Rdown_m0.25_seed_9001": 3.1867926967144014,
+  "Rdown_m0.5_seed_9001": 3.187493486404419,
+  "Rdown_m1_seed_9001": 3.1880974411964416,
+  "T_none_seed_9001": 3.185053209066391,
+  "Tup_0.001_seed_9001": 3.186302489042282,
+  "Tup_0.002_seed_9001": 3.186938371658325,
+  "Tup_0.004_seed_9001": 3.1852073991298675
+ },
+ "Rdown": {
+  "-0.25": {
+   "delta": -1.1986377362012863,
+   "n_pos": 2000,
+   "stable": true
+  },
+  "-0.5": {
+   "delta": -1.693549691438675,
+   "n_pos": 2000,
+   "stable": true
+  },
+  "-1": {
+   "delta": -2.236285841703415,
+   "n_pos": 2000,
+   "stable": true
+  }
+ },
+ "Tup": {
+  "0.001": {
+   "delta": 0.7979557287693023,
+   "n_pos": 2000,
+   "stable": true
+  },
+  "0.002": {
+   "delta": 1.3990271253585815,
+   "n_pos": 2000,
+   "stable": true
+  },
+  "0.004": {
+   "delta": 1.9958596433401108,
+   "n_pos": 2000,
+   "stable": true
+  }
+ },
+ "chosen_Rdown": {
+  "lambda": -0.2540101675792979,
+  "how": "interpolated",
+  "n_stable_doses": 3,
+  "warning": null
+ },
+ "chosen_Tup": {
+  "lambda": 0.0016082774940402425,
+  "how": "interpolated",
+  "n_stable_doses": 3,
+  "warning": null
+ },
+ "T_vs_R_unnudged_delta": -0.5950113068819046
+}

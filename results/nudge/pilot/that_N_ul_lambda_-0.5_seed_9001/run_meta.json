@@ -1,0 +1,11 @@
+﻿{
+    "arm":  "that_N_ul_lambda_-0.5",
+    "seed":  9001,
+    "nudge_word":  "that",
+    "context":  "N",
+    "lambda":  -0.5,
+    "nudge_spec":  null,
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "4d7796e9efc51b9b350d19c65a3aa378355ae908",
+    "started":  "2026-12-03T14:01:53"
+}

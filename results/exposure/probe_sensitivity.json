@@ -1,0 +1,180 @@
+{
+  "counts": {
+    "25%/shuffled": 8,
+    "50%/shuffled": 8,
+    "25%/real": 8,
+    "50%/baseline": 8,
+    "25%/baseline": 8,
+    "50%/real": 8
+  },
+  "data_effect_50_minus_25": {
+    "baseline|I_rest": {
+      "n": 8,
+      "mean": -0.036612732961773885,
+      "ci95": [
+        -0.31135866258257644,
+        0.23813319665902868
+      ],
+      "p_two_sided": 0.7618634458341844
+    },
+    "baseline|interaction": {
+      "n": 8,
+      "mean": 0.30009502641856667,
+      "ci95": [
+        0.0335406456040826,
+        0.5666494072330508
+      ],
+      "p_two_sided": 0.03236528784653404
+    },
+    "baseline|I_filler": {
+      "n": 8,
+      "mean": 0.3367077593803406,
+      "ci95": [
+        0.14685386842115603,
+        0.5265616503395252
+      ],
+      "p_two_sided": 0.004067371487245829
+    },
+    "baseline|rest_share_positive": {
+      "n": 8,
+      "mean": -0.08212499999999999,
+      "ci95": [
+        -0.3435429834818003,
+        0.17929298348180028
+      ],
+      "p_two_sided": 0.4817517236156836
+    },
+    "baseline|interaction_share_positive": {
+      "n": 8,
+      "mean": 0.12087499999999998,
+      "ci95": [
+        -0.10205923153914284,
+        0.3438092315391428
+      ],
+      "p_two_sided": 0.24063321996303688
+    },
+    "real|I_rest": {
+      "n": 8,
+      "mean": 0.29319144547171894,
+      "ci95": [
+        0.11568900244523359,
+        0.47069388849820426
+      ],
+      "p_two_sided": 0.005855053049451661
+    },
+    "real|interaction": {
+      "n": 8,
+      "mean": 0.35634704441763465,
+      "ci95": [
+        0.15122798108855312,
+        0.5614661077467162
+      ],
+      "p_two_sided": 0.004527337351225197
+    },
+    "real|I_filler": {
+      "n": 8,
+      "mean": 0.0631555989459157,
+      "ci95": [
+        -0.0625696604999033,
+        0.18888085839173469
+      ],
+      "p_two_sided": 0.2736395436672934
+    },
+    "real|rest_share_positive": {
+      "n": 8,
+      "mean": 0.30974999999999997,
+      "ci95": [
+        0.11252258226993253,
+        0.5069774177300674
+      ],
+      "p_two_sided": 0.007518177716264617
+    },
+    "real|interaction_share_positive": {
+      "n": 8,
+      "mean": 0.38075000000000003,
+      "ci95": [
+        0.15665372702125266,
+        0.6048462729787474
+      ],
+      "p_two_sided": 0.005075009645725531
+    },
+    "shuffled|I_rest": {
+      "n": 8,
+      "mean": 0.029612569162001216,
+      "ci95": [
+        -0.12060017048302107,
+        0.17982530880702352
+      ],
+      "p_two_sided": 0.6552618346475735
+    },
+    "shuffled|interaction": {
+      "n": 8,
+      "mean": 0.2678218226470053,
+      "ci95": [
+        0.07533606348131652,
+        0.46030758181269416
+      ],
+      "p_two_sided": 0.013300647870378534
+    },
+    "shuffled|I_filler": {
+      "n": 8,
+      "mean": 0.2382092534850041,
+      "ci95": [
+        0.11965622045603255,
+        0.3567622865139757
+      ],
+      "p_two_sided": 0.002080484343810374
+    },
+    "shuffled|rest_share_positive": {
+      "n": 8,
+      "mean": 0.03979166666666667,
+      "ci95": [
+        -0.15132667482486076,
+        0.2309100081581941
+      ],
+      "p_two_sided": 0.637553663083885
+    },
+    "shuffled|interaction_share_positive": {
+      "n": 8,
+      "mean": 0.20804166666666668,
+      "ci95": [
+        -0.007604274093384489,
+        0.42368760742671785
+      ],
+      "p_two_sided": 0.05653274221447627
+    }
+  },
+  "means": {
+    "25%|baseline|I_rest": 0.23523684446141124,
+    "50%|baseline|I_rest": 0.19862411149963738,
+    "25%|baseline|interaction": 0.25431326384469866,
+    "50%|baseline|interaction": 0.5544082902632653,
+    "25%|baseline|I_filler": 0.019076419383287434,
+    "50%|baseline|I_filler": 0.355784178763628,
+    "25%|baseline|rest_share_positive": 0.7731250000000001,
+    "50%|baseline|rest_share_positive": 0.6910000000000001,
+    "25%|baseline|interaction_share_positive": 0.749625,
+    "50%|baseline|interaction_share_positive": 0.8704999999999999,
+    "25%|real|I_rest": -0.15766091484203937,
+    "50%|real|I_rest": 0.13553053062967957,
+    "25%|real|interaction": -0.16558703485503795,
+    "50%|real|interaction": 0.1907600095625967,
+    "25%|real|I_filler": -0.007926120012998583,
+    "50%|real|I_filler": 0.05522947893291712,
+    "25%|real|rest_share_positive": 0.32637499999999997,
+    "50%|real|rest_share_positive": 0.636125,
+    "25%|real|interaction_share_positive": 0.289875,
+    "50%|real|interaction_share_positive": 0.670625,
+    "25%|shuffled|I_rest": 0.007904613272597389,
+    "50%|shuffled|I_rest": 0.0375171824345986,
+    "25%|shuffled|interaction": 0.027532107438892124,
+    "50%|shuffled|interaction": 0.29535393008589744,
+    "25%|shuffled|I_filler": 0.01962749416629473,
+    "50%|shuffled|I_filler": 0.2578367476512988,
+    "25%|shuffled|rest_share_positive": 0.501,
+    "50%|shuffled|rest_share_positive": 0.5407916666666666,
+    "25%|shuffled|interaction_share_positive": 0.5287083333333333,
+    "50%|shuffled|interaction_share_positive": 0.73675
+  },
+  "verdict": "no reliable rise with data in the baseline: the measure is not shown to be sensitive; fix it before relying on a null"
+}

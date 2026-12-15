@@ -1,0 +1,21 @@
+[2026-12-09T12:32:56] START full families ['FM'] commit 960a966385bda96550b07ed934a4fd9b2d81126d
+[2026-12-09T12:33:26] DONE   fm10_mask_s42 rev 7c3848aff0 exit 0 29s acc 0.7648
+[2026-12-09T12:33:52] DONE   fm10_mask_s2347 rev 5511cda3c7 exit 0 26s acc 0.7733
+[2026-12-09T12:34:19] DONE   fm10_mask_s9 rev a794a55594 exit 0 26s acc 0.7608
+[2026-12-09T12:34:44] DONE   fm10_mask_s616 rev d058b9da44 exit 0 25s acc 0.7684
+[2026-12-09T12:35:09] DONE   fm10_mask_s46674 rev 209ea6f6cc exit 0 25s acc 0.7642
+[2026-12-09T12:35:34] DONE   fm10_mask_s6747 rev 26578257eb exit 0 25s acc 0.7693
+[2026-12-09T12:36:00] DONE   fm10_mask_s869 rev cd8a09d268 exit 0 25s acc 0.7528
+[2026-12-09T12:36:25] DONE   fm10_mask_s466 rev c63bb19e24 exit 0 25s acc 0.7676
+[2026-12-09T12:36:51] DONE   fm10_mask_s11111 rev fc034fa58d exit 0 25s acc 0.7560
+[2026-12-09T12:37:14] DONE   fm10_nomask_s42 rev 65853f51cc exit 0 24s acc 0.7507
+[2026-12-09T12:37:39] DONE   fm10_nomask_s2347 rev cc1d3f98b4 exit 0 24s acc 0.7372
+[2026-12-09T12:38:02] DONE   fm10_nomask_s9 rev ffe50d05ee exit 0 24s acc 0.7601
+[2026-12-09T12:38:26] DONE   fm10_nomask_s616 rev 6043fb47d6 exit 0 24s acc 0.7674
+[2026-12-09T12:38:50] DONE   fm10_nomask_s46674 rev 60fca8415a exit 0 24s acc 0.7555
+[2026-12-09T12:39:14] DONE   fm10_nomask_s6747 rev 8342b213ee exit 0 23s acc 0.7589
+[2026-12-09T12:39:37] DONE   fm10_nomask_s869 rev 732ed5d6d1 exit 0 23s acc 0.7505
+[2026-12-09T12:40:01] DONE   fm10_nomask_s466 rev a2da223782 exit 0 24s acc 0.7534
+[2026-12-09T12:40:24] DONE   fm10_nomask_s11111 rev 1e957d3e0e exit 0 23s acc 0.7524
+[2026-12-09T12:40:48] DONE   fm10_nomask_s1337 rev 129f6cb5d8 exit 0 24s acc 0.7585
+[2026-12-09T12:40:48] FINISHED

@@ -1,0 +1,6 @@
+Fleeting-memory transformer tokenizer (fmtmodels/* on the Hub ship no tokenizer files).
+Source: https://github.com/drhanjones/fmt-llm  data/babylm_full_bpe_8k/{tokenizer.json,tokenizer_config.json,special_tokens_map.json}
+Last commit touching tokenizer.json: 3f985a71c9185b677151b3f5735ab3df0742e4cd 2025-07-14T18:21:45Z
+Fetched 9 Dec 2026. tokenizer.json sha256 7b5778bca5f545038353669bdce7a87efe12bff9fb875f71b9271cca3c9c1186 (current main: 7b5778bca5f545038353669bdce7a87efe12bff9fb875f71b9271cca3c9c1186)
+Built by the repo's data/babylm_full_bpe_8k/prepare.py: BPE 8000, special token <|endoftext|> (id 0), trained on BabyLM 2023 10M *.train.
+Used for FM1 (10M); for FM2 (100M) unverified, see GENERALITY_PLAN.md section 3 gate.

@@ -1,0 +1,74 @@
+[
+ {
+  "kind": "validation",
+  "comparison": "PC_benchtuned_vs_baseline",
+  "gain": 2.06,
+  "R2crit": 0.99,
+  "rest_gain": -0.05,
+  "rest_share": -0.02,
+  "registered_class": "word-shift"
+ },
+ {
+  "kind": "validation",
+  "comparison": "PC_that_N_top_vs_baseline",
+  "gain": 1.57,
+  "R2crit": 0.975,
+  "rest_gain": 0.26,
+  "rest_share": 0.16,
+  "registered_class": "word-shift"
+ },
+ {
+  "kind": "validation",
+  "comparison": "causal_that_N",
+  "gain": 0.58,
+  "R2crit": 0.696,
+  "rest_gain": 0.07,
+  "rest_share": 0.13,
+  "registered_class": "no gain"
+ },
+ {
+  "kind": "validation",
+  "comparison": "causal_benchtuned_low",
+  "gain": 2.12,
+  "R2crit": 0.999,
+  "rest_gain": -0.19,
+  "rest_share": -0.09,
+  "registered_class": "word-shift"
+ },
+ {
+  "kind": "validation",
+  "comparison": "causal_benchtuned_high",
+  "gain": 2.72,
+  "R2crit": 0.995,
+  "rest_gain": -0.11,
+  "rest_share": -0.04,
+  "registered_class": "word-shift"
+ },
+ {
+  "kind": "published",
+  "comparison": "M1",
+  "gain": 4.94,
+  "R2crit": 0.038,
+  "rest_gain": 3.25,
+  "rest_share": 0.66,
+  "registered_class": "structural"
+ },
+ {
+  "kind": "published",
+  "comparison": "Y2",
+  "gain": 22.6,
+  "R2crit": -0.18,
+  "rest_gain": 18.55,
+  "rest_share": 0.82,
+  "registered_class": "structural"
+ },
+ {
+  "kind": "published",
+  "comparison": "FM1",
+  "gain": 1.23,
+  "R2crit": 0.678,
+  "rest_gain": 1.17,
+  "rest_share": 0.95,
+  "registered_class": "mixed"
+ }
+]

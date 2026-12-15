@@ -1,0 +1,442 @@
+{
+  "n_items": 26400,
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "conditions": {
+    "baseline": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "category_only": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "shuffled_2026_legacy": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "shuffled_31415_legacy": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "shuffled_99_legacy": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "real_legacy": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "roleperm_4101_legacy": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "roleperm_4102_legacy": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "roleperm_4103_legacy": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "P_placebo": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108,
+      2109,
+      2110,
+      2111,
+      2112,
+      2113,
+      2114,
+      2115,
+      2116,
+      2117,
+      2118,
+      2119,
+      2120
+    ],
+    "R": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108,
+      2109,
+      2110,
+      2111,
+      2112,
+      2113,
+      2114,
+      2115,
+      2116,
+      2117,
+      2118,
+      2119,
+      2120
+    ],
+    "shuffled_2026_corrected": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "shuffled_31415_corrected": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "shuffled_99_corrected": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "real_corrected": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108
+    ],
+    "T_that_relabelled": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108,
+      2109,
+      2110,
+      2111,
+      2112,
+      2113,
+      2114,
+      2115,
+      2116,
+      2117,
+      2118,
+      2119,
+      2120
+    ],
+    "W_what_relabelled": [
+      2101,
+      2102,
+      2103,
+      2104,
+      2105,
+      2106,
+      2107,
+      2108,
+      2109,
+      2110,
+      2111,
+      2112,
+      2113,
+      2114,
+      2115,
+      2116,
+      2117,
+      2118,
+      2119,
+      2120
+    ]
+  },
+  "class_counts": {
+    "symmetric/other": 32,
+    "other-lexical": 21,
+    "order-only": 17,
+    "critical-token": 20
+  },
+  "fits": {
+    "zorro|all|d_acc_exchange": {
+      "n_cells": 345,
+      "r": 0.7554215689968488,
+      "r2_unfitted": 0.49290714574078265,
+      "projection_share": 0.4511856828332008,
+      "mean_abs_actual": 0.026942355072463772
+    },
+    "zorro|all|d_acc_linear": {
+      "n_cells": 345,
+      "r": 0.744917667719673,
+      "r2_unfitted": 0.4908296083343485,
+      "projection_share": 0.46359803699658664,
+      "mean_abs_actual": 0.026942355072463772
+    },
+    "zorro|critical-token|d_acc_exchange": {
+      "n_cells": 60,
+      "r": 0.9480641148669061,
+      "r2_unfitted": 0.8553391160440754,
+      "projection_share": 0.705150167079116,
+      "mean_abs_actual": 0.05161770833333334
+    },
+    "zorro|critical-token|d_acc_linear": {
+      "n_cells": 60,
+      "r": 0.9174632049465727,
+      "r2_unfitted": 0.8254508615334242,
+      "projection_share": 0.7332471184732818,
+      "mean_abs_actual": 0.05161770833333334
+    },
+    "zorro|other-lexical|d_acc_exchange": {
+      "n_cells": 75,
+      "r": 0.5077559308038936,
+      "r2_unfitted": -0.013662744678822447,
+      "projection_share": 0.36233285123066267,
+      "mean_abs_actual": 0.016704
+    },
+    "zorro|other-lexical|d_acc_linear": {
+      "n_cells": 75,
+      "r": 0.7091700673274064,
+      "r2_unfitted": 0.3845858089580806,
+      "projection_share": 0.4771616770219298,
+      "mean_abs_actual": 0.016704
+    },
+    "zorro|symmetric/other|d_acc_exchange": {
+      "n_cells": 135,
+      "r": 0.867689547728439,
+      "r2_unfitted": 0.4791980685340733,
+      "projection_share": 0.39707400690853284,
+      "mean_abs_actual": 0.021088148148148144
+    },
+    "zorro|symmetric/other|d_acc_linear": {
+      "n_cells": 135,
+      "r": 0.8120973686899915,
+      "r2_unfitted": 0.3935333868377552,
+      "projection_share": 0.35303046452872716,
+      "mean_abs_actual": 0.021088148148148144
+    },
+    "zorro|order-only|d_acc_exchange": {
+      "n_cells": 75,
+      "r": NaN,
+      "r2_unfitted": -0.29793043383589457,
+      "projection_share": 0.0,
+      "mean_abs_actual": 0.027978
+    },
+    "zorro|order-only|d_acc_linear": {
+      "n_cells": 75,
+      "r": NaN,
+      "r2_unfitted": -0.29793043383589457,
+      "projection_share": 0.0,
+      "mean_abs_actual": 0.027978
+    },
+    "blimp|all|d_acc_exchange": {
+      "n_cells": 1005,
+      "r": 0.7744064886294079,
+      "r2_unfitted": 0.5914336999954575,
+      "projection_share": 0.5388683143182894,
+      "mean_abs_actual": 0.02005223880597015
+    },
+    "blimp|all|d_acc_linear": {
+      "n_cells": 1005,
+      "r": 0.7249927823739053,
+      "r2_unfitted": 0.5077846552694173,
+      "projection_share": 0.44032428631366477,
+      "mean_abs_actual": 0.02005223880597015
+    },
+    "blimp|critical-token|d_acc_exchange": {
+      "n_cells": 240,
+      "r": 0.8579332188406845,
+      "r2_unfitted": 0.6696634060131426,
+      "projection_share": 0.657531683701468,
+      "mean_abs_actual": 0.034681770833333334
+    },
+    "blimp|critical-token|d_acc_linear": {
+      "n_cells": 240,
+      "r": 0.7958370528725748,
+      "r2_unfitted": 0.5463086376587133,
+      "projection_share": 0.4950989190243076,
+      "mean_abs_actual": 0.034681770833333334
+    },
+    "blimp|other-lexical|d_acc_exchange": {
+      "n_cells": 240,
+      "r": 0.7127165647267629,
+      "r2_unfitted": 0.49097955120050274,
+      "projection_share": 0.4264257559421301,
+      "mean_abs_actual": 0.009685416666666667
+    },
+    "blimp|other-lexical|d_acc_linear": {
+      "n_cells": 240,
+      "r": 0.6500946868016599,
+      "r2_unfitted": 0.36116676935606185,
+      "projection_share": 0.2757916459321684,
+      "mean_abs_actual": 0.009685416666666667
+    },
+    "blimp|symmetric/other|d_acc_exchange": {
+      "n_cells": 345,
+      "r": 0.853227307393765,
+      "r2_unfitted": 0.6619946963926929,
+      "projection_share": 0.5986932518185127,
+      "mean_abs_actual": 0.017555072463768116
+    },
+    "blimp|symmetric/other|d_acc_linear": {
+      "n_cells": 345,
+      "r": 0.7987250845078738,
+      "r2_unfitted": 0.61445076976345,
+      "projection_share": 0.6173094476846774,
+      "mean_abs_actual": 0.017555072463768116
+    },
+    "blimp|order-only|d_acc_exchange": {
+      "n_cells": 180,
+      "r": NaN,
+      "r2_unfitted": -0.0050674290984766834,
+      "projection_share": 0.0,
+      "mean_abs_actual": 0.019154861111111116
+    },
+    "blimp|order-only|d_acc_linear": {
+      "n_cells": 180,
+      "r": NaN,
+      "r2_unfitted": -0.0050674290984766834,
+      "projection_share": 0.0,
+      "mean_abs_actual": 0.019154861111111116
+    },
+    "all|all|d_acc_exchange": {
+      "n_cells": 1350,
+      "r": 0.7632165870138601,
+      "r2_unfitted": 0.5702486232547573,
+      "projection_share": 0.507304810498958,
+      "mean_abs_actual": 0.021813046296296292
+    },
+    "all|all|d_acc_linear": {
+      "n_cells": 1350,
+      "r": 0.7283199806364247,
+      "r2_unfitted": 0.5151960148331554,
+      "projection_share": 0.4487022410594174,
+      "mean_abs_actual": 0.021813046296296292
+    },
+    "all|critical-token|d_acc_exchange": {
+      "n_cells": 300,
+      "r": 0.8814557404471866,
+      "r2_unfitted": 0.7376822296738519,
+      "projection_share": 0.6727014224825436,
+      "mean_abs_actual": 0.03806895833333333
+    },
+    "all|critical-token|d_acc_linear": {
+      "n_cells": 300,
+      "r": 0.8341492972344834,
+      "r2_unfitted": 0.6474393237724947,
+      "projection_share": 0.5709653834846226,
+      "mean_abs_actual": 0.03806895833333333
+    },
+    "all|other-lexical|d_acc_exchange": {
+      "n_cells": 315,
+      "r": 0.60610846970231,
+      "r2_unfitted": 0.33872358688054716,
+      "projection_share": 0.40201841355387674,
+      "mean_abs_actual": 0.011356507936507937
+    },
+    "all|other-lexical|d_acc_linear": {
+      "n_cells": 315,
+      "r": 0.6552979293286298,
+      "r2_unfitted": 0.3883742370448936,
+      "projection_share": 0.3524757550026949,
+      "mean_abs_actual": 0.011356507936507937
+    },
+    "all|symmetric/other|d_acc_exchange": {
+      "n_cells": 480,
+      "r": 0.831858404691907,
+      "r2_unfitted": 0.5989459590833291,
+      "projection_share": 0.5257180507462672,
+      "mean_abs_actual": 0.01854875
+    },
+    "all|symmetric/other|d_acc_linear": {
+      "n_cells": 480,
+      "r": 0.7629737935176824,
+      "r2_unfitted": 0.5381668965630604,
+      "projection_share": 0.5216548292796491,
+      "mean_abs_actual": 0.01854875
+    },
+    "all|order-only|d_acc_exchange": {
+      "n_cells": 255,
+      "r": NaN,
+      "r2_unfitted": -0.019155421340117718,
+      "projection_share": 0.0,
+      "mean_abs_actual": 0.021749901960784315
+    },
+    "all|order-only|d_acc_linear": {
+      "n_cells": 255,
+      "r": NaN,
+      "r2_unfitted": -0.019155421340117718,
+      "projection_share": 0.0,
+      "mean_abs_actual": 0.021749901960784315
+    }
+  }
+}

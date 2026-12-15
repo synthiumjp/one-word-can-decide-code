@@ -1,0 +1,708 @@
+{
+  "n_that_paradigms": 10,
+  "that_paradigms": [
+    {
+      "paradigm": "blimp/animate_subject_trans",
+      "unigram_acc": 0.555,
+      "baseline_acc": 0.519,
+      "real_legacy_acc": 0.509,
+      "real_corrected_acc": 0.493,
+      "baseline_slor_acc": 0.446,
+      "real_legacy_slor_acc": 0.427
+    },
+    {
+      "paradigm": "blimp/wh_questions_object_gap",
+      "unigram_acc": 1.0,
+      "baseline_acc": 0.64,
+      "real_legacy_acc": 0.668,
+      "real_corrected_acc": 0.667,
+      "baseline_slor_acc": 0.532,
+      "real_legacy_slor_acc": 0.551
+    },
+    {
+      "paradigm": "blimp/wh_questions_subject_gap",
+      "unigram_acc": 1.0,
+      "baseline_acc": 0.769,
+      "real_legacy_acc": 0.796,
+      "real_corrected_acc": 0.826,
+      "baseline_slor_acc": 0.607,
+      "real_legacy_slor_acc": 0.672
+    },
+    {
+      "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+      "unigram_acc": 1.0,
+      "baseline_acc": 0.829,
+      "real_legacy_acc": 0.837,
+      "real_corrected_acc": 0.821,
+      "baseline_slor_acc": 0.762,
+      "real_legacy_slor_acc": 0.78
+    },
+    {
+      "paradigm": "blimp/wh_vs_that_no_gap",
+      "unigram_acc": 1.0,
+      "baseline_acc": 0.884,
+      "real_legacy_acc": 0.904,
+      "real_corrected_acc": 0.913,
+      "baseline_slor_acc": 0.767,
+      "real_legacy_slor_acc": 0.786
+    },
+    {
+      "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+      "unigram_acc": 1.0,
+      "baseline_acc": 0.862,
+      "real_legacy_acc": 0.898,
+      "real_corrected_acc": 0.916,
+      "baseline_slor_acc": 0.766,
+      "real_legacy_slor_acc": 0.814
+    },
+    {
+      "paradigm": "blimp/wh_vs_that_with_gap",
+      "unigram_acc": 0.0,
+      "baseline_acc": 0.194,
+      "real_legacy_acc": 0.148,
+      "real_corrected_acc": 0.119,
+      "baseline_slor_acc": 0.362,
+      "real_legacy_slor_acc": 0.318
+    },
+    {
+      "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+      "unigram_acc": 0.0,
+      "baseline_acc": 0.153,
+      "real_legacy_acc": 0.123,
+      "real_corrected_acc": 0.103,
+      "baseline_slor_acc": 0.285,
+      "real_legacy_slor_acc": 0.243
+    },
+    {
+      "paradigm": "zorro/filler-gap-wh_question_object",
+      "unigram_acc": 1.0,
+      "baseline_acc": 0.692,
+      "real_legacy_acc": 0.785,
+      "real_corrected_acc": 0.815,
+      "baseline_slor_acc": 0.683,
+      "real_legacy_slor_acc": 0.777
+    },
+    {
+      "paradigm": "zorro/filler-gap-wh_question_subject",
+      "unigram_acc": 1.0,
+      "baseline_acc": 0.901,
+      "real_legacy_acc": 0.984,
+      "real_corrected_acc": 0.996,
+      "baseline_slor_acc": 0.69,
+      "real_legacy_slor_acc": 0.892
+    }
+  ],
+  "exchange_fits": {
+    "all|all": {
+      "n_cells": 1350,
+      "r2_raw": 0.5702486232547573,
+      "r2_slor": 0.6623025940088749,
+      "r_raw": 0.7632165870138601,
+      "r_slor": 0.8321150037033449
+    },
+    "all|critical-token": {
+      "n_cells": 300,
+      "r2_raw": 0.7376822296738519,
+      "r2_slor": 0.7805181712456382,
+      "r_raw": 0.8814557404471866,
+      "r_slor": 0.9074906831695151
+    },
+    "all|other-lexical": {
+      "n_cells": 315,
+      "r2_raw": 0.33872358688054716,
+      "r2_slor": 0.4142132199487554,
+      "r_raw": 0.60610846970231,
+      "r_slor": 0.6959014158733376
+    },
+    "all|symmetric/other": {
+      "n_cells": 480,
+      "r2_raw": 0.5989459590833291,
+      "r2_slor": 0.6837741789627532,
+      "r_raw": 0.831858404691907,
+      "r_slor": 0.8793050929125323
+    },
+    "all|order-only": {
+      "n_cells": 255,
+      "r2_raw": -0.019155421340117718,
+      "r2_slor": -0.019155421340117718,
+      "r_raw": null,
+      "r_slor": null
+    },
+    "zorro|all": {
+      "n_cells": 345,
+      "r2_raw": 0.49290714574078265,
+      "r2_slor": 0.6148056328223895,
+      "r_raw": 0.7554215689968488,
+      "r_slor": 0.8369020147205067
+    },
+    "zorro|critical-token": {
+      "n_cells": 60,
+      "r2_raw": 0.8553391160440754,
+      "r2_slor": 0.8412341651286048,
+      "r_raw": 0.9480641148669061,
+      "r_slor": 0.951810700403786
+    },
+    "zorro|other-lexical": {
+      "n_cells": 75,
+      "r2_raw": -0.013662744678822447,
+      "r2_slor": 0.3671106069101847,
+      "r_raw": 0.5077559308038936,
+      "r_slor": 0.6512704469233219
+    },
+    "zorro|symmetric/other": {
+      "n_cells": 135,
+      "r2_raw": 0.4791980685340733,
+      "r2_slor": 0.4777551890618371,
+      "r_raw": 0.867689547728439,
+      "r_slor": 0.8395663716886737
+    },
+    "zorro|order-only": {
+      "n_cells": 75,
+      "r2_raw": -0.29793043383589457,
+      "r2_slor": -0.29793043383589457,
+      "r_raw": null,
+      "r_slor": null
+    },
+    "blimp|all": {
+      "n_cells": 1005,
+      "r2_raw": 0.5914336999954575,
+      "r2_slor": 0.6830264202657532,
+      "r_raw": 0.7744064886294079,
+      "r_slor": 0.8379895825982597
+    },
+    "blimp|critical-token": {
+      "n_cells": 240,
+      "r2_raw": 0.6696634060131426,
+      "r2_slor": 0.7484131007583554,
+      "r_raw": 0.8579332188406845,
+      "r_slor": 0.8919686914247266
+    },
+    "blimp|other-lexical": {
+      "n_cells": 240,
+      "r2_raw": 0.49097955120050274,
+      "r2_slor": 0.457636982027138,
+      "r_raw": 0.7127165647267629,
+      "r_slor": 0.7495387597213496
+    },
+    "blimp|symmetric/other": {
+      "n_cells": 345,
+      "r2_raw": 0.6619946963926929,
+      "r2_slor": 0.7465684360620052,
+      "r_raw": 0.853227307393765,
+      "r_slor": 0.901255616454299
+    },
+    "blimp|order-only": {
+      "n_cells": 180,
+      "r2_raw": -0.0050674290984766834,
+      "r2_slor": -0.0050674290984766834,
+      "r_raw": null,
+      "r_slor": null
+    }
+  },
+  "that_contrasts": {
+    "real_legacy-baseline": {
+      "mean_d_acc_raw": 0.02069375,
+      "mean_d_acc_slor": 0.035824999999999996,
+      "mean_d_acc_slor_mean": 0.0348875,
+      "mean_exchange_raw": 0.014737500000000004,
+      "mean_exchange_slor": 0.02499374999999999,
+      "n_paradigms_slor_gain_positive": 7,
+      "per_paradigm": [
+        {
+          "paradigm": "blimp/animate_subject_trans",
+          "actual_raw": -0.011,
+          "actual_slor": -0.019,
+          "exchange_raw": -0.018,
+          "exchange_slor": -0.022
+        },
+        {
+          "paradigm": "blimp/wh_questions_object_gap",
+          "actual_raw": 0.028,
+          "actual_slor": 0.019,
+          "exchange_raw": 0.017,
+          "exchange_slor": 0.016
+        },
+        {
+          "paradigm": "blimp/wh_questions_subject_gap",
+          "actual_raw": 0.026,
+          "actual_slor": 0.065,
+          "exchange_raw": 0.017,
+          "exchange_slor": 0.049
+        },
+        {
+          "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+          "actual_raw": 0.008,
+          "actual_slor": 0.018,
+          "exchange_raw": 0.005,
+          "exchange_slor": 0.012
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_no_gap",
+          "actual_raw": 0.02,
+          "actual_slor": 0.019,
+          "exchange_raw": 0.029,
+          "exchange_slor": 0.041
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+          "actual_raw": 0.035,
+          "actual_slor": 0.047,
+          "exchange_raw": 0.013,
+          "exchange_slor": 0.041
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_with_gap",
+          "actual_raw": -0.047,
+          "actual_slor": -0.044,
+          "exchange_raw": -0.034,
+          "exchange_slor": -0.059
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+          "actual_raw": -0.03,
+          "actual_slor": -0.043,
+          "exchange_raw": -0.027,
+          "exchange_slor": -0.056
+        },
+        {
+          "paradigm": "zorro/filler-gap-wh_question_object",
+          "actual_raw": 0.094,
+          "actual_slor": 0.094,
+          "exchange_raw": 0.075,
+          "exchange_slor": 0.076
+        },
+        {
+          "paradigm": "zorro/filler-gap-wh_question_subject",
+          "actual_raw": 0.083,
+          "actual_slor": 0.201,
+          "exchange_raw": 0.069,
+          "exchange_slor": 0.151
+        }
+      ]
+    },
+    "real_corrected-baseline": {
+      "mean_d_acc_raw": 0.022568750000000005,
+      "mean_d_acc_slor": 0.03956875,
+      "mean_d_acc_slor_mean": 0.04019375,
+      "mean_exchange_raw": 0.01983125,
+      "mean_exchange_slor": 0.032943749999999994,
+      "n_paradigms_slor_gain_positive": 7,
+      "per_paradigm": [
+        {
+          "paradigm": "blimp/animate_subject_trans",
+          "actual_raw": -0.026,
+          "actual_slor": -0.032,
+          "exchange_raw": -0.026,
+          "exchange_slor": -0.028
+        },
+        {
+          "paradigm": "blimp/wh_questions_object_gap",
+          "actual_raw": 0.027,
+          "actual_slor": 0.006,
+          "exchange_raw": 0.024,
+          "exchange_slor": 0.021
+        },
+        {
+          "paradigm": "blimp/wh_questions_subject_gap",
+          "actual_raw": 0.056,
+          "actual_slor": 0.091,
+          "exchange_raw": 0.04,
+          "exchange_slor": 0.079
+        },
+        {
+          "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+          "actual_raw": -0.007,
+          "actual_slor": 0.004,
+          "exchange_raw": 0.003,
+          "exchange_slor": 0.007
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_no_gap",
+          "actual_raw": 0.029,
+          "actual_slor": 0.047,
+          "exchange_raw": 0.036,
+          "exchange_slor": 0.065
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+          "actual_raw": 0.054,
+          "actual_slor": 0.077,
+          "exchange_raw": 0.026,
+          "exchange_slor": 0.053
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_with_gap",
+          "actual_raw": -0.075,
+          "actual_slor": -0.091,
+          "exchange_raw": -0.042,
+          "exchange_slor": -0.081
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+          "actual_raw": -0.05,
+          "actual_slor": -0.089,
+          "exchange_raw": -0.039,
+          "exchange_slor": -0.082
+        },
+        {
+          "paradigm": "zorro/filler-gap-wh_question_object",
+          "actual_raw": 0.124,
+          "actual_slor": 0.124,
+          "exchange_raw": 0.092,
+          "exchange_slor": 0.093
+        },
+        {
+          "paradigm": "zorro/filler-gap-wh_question_subject",
+          "actual_raw": 0.095,
+          "actual_slor": 0.257,
+          "exchange_raw": 0.084,
+          "exchange_slor": 0.202
+        }
+      ]
+    },
+    "T_that_relabelled-R": {
+      "mean_d_acc_raw": -0.018347500000000003,
+      "mean_d_acc_slor": -0.024677499999999998,
+      "mean_d_acc_slor_mean": -0.025127499999999997,
+      "mean_exchange_raw": -0.019729999999999998,
+      "mean_exchange_slor": -0.026427500000000003,
+      "n_paradigms_slor_gain_positive": 4,
+      "per_paradigm": [
+        {
+          "paradigm": "blimp/animate_subject_trans",
+          "actual_raw": 0.008,
+          "actual_slor": 0.011,
+          "exchange_raw": 0.006,
+          "exchange_slor": 0.01
+        },
+        {
+          "paradigm": "blimp/wh_questions_object_gap",
+          "actual_raw": -0.034,
+          "actual_slor": -0.035,
+          "exchange_raw": -0.034,
+          "exchange_slor": -0.042
+        },
+        {
+          "paradigm": "blimp/wh_questions_subject_gap",
+          "actual_raw": -0.019,
+          "actual_slor": -0.032,
+          "exchange_raw": -0.03,
+          "exchange_slor": -0.042
+        },
+        {
+          "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+          "actual_raw": 0.01,
+          "actual_slor": 0.002,
+          "exchange_raw": -0.009,
+          "exchange_slor": -0.011
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_no_gap",
+          "actual_raw": -0.023,
+          "actual_slor": -0.037,
+          "exchange_raw": -0.028,
+          "exchange_slor": -0.045
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+          "actual_raw": -0.033,
+          "actual_slor": -0.05,
+          "exchange_raw": -0.028,
+          "exchange_slor": -0.048
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_with_gap",
+          "actual_raw": 0.032,
+          "actual_slor": 0.039,
+          "exchange_raw": 0.036,
+          "exchange_slor": 0.043
+        },
+        {
+          "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+          "actual_raw": 0.031,
+          "actual_slor": 0.052,
+          "exchange_raw": 0.029,
+          "exchange_slor": 0.058
+        },
+        {
+          "paradigm": "zorro/filler-gap-wh_question_object",
+          "actual_raw": -0.149,
+          "actual_slor": -0.152,
+          "exchange_raw": -0.127,
+          "exchange_slor": -0.13
+        },
+        {
+          "paradigm": "zorro/filler-gap-wh_question_subject",
+          "actual_raw": -0.006,
+          "actual_slor": -0.044,
+          "exchange_raw": -0.011,
+          "exchange_slor": -0.057
+        }
+      ]
+    }
+  },
+  "all_contrasts_shift": {
+    "real_legacy-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.014215972222222217,
+      "corr_raw_slor": 0.8718563135233872
+    },
+    "shuffled_99_legacy-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.017505555555555555,
+      "corr_raw_slor": 0.8417438443032602
+    },
+    "shuffled_2026_legacy-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.01520347222222222,
+      "corr_raw_slor": 0.8605940456747547
+    },
+    "shuffled_31415_legacy-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.016440277777777776,
+      "corr_raw_slor": 0.8409999693063072
+    },
+    "roleperm_4101_legacy-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.014147222222222222,
+      "corr_raw_slor": 0.8640116325211616
+    },
+    "roleperm_4102_legacy-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.017604166666666667,
+      "corr_raw_slor": 0.8892875808599253
+    },
+    "roleperm_4103_legacy-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.012648611111111116,
+      "corr_raw_slor": 0.8983608391676537
+    },
+    "category_only-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.011063194444444447,
+      "corr_raw_slor": 0.8618075731235736
+    },
+    "real_corrected-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.015436111111111107,
+      "corr_raw_slor": 0.8693891304918764
+    },
+    "shuffled_99_corrected-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.018463888888888884,
+      "corr_raw_slor": 0.85252831140636
+    },
+    "shuffled_2026_corrected-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.015560416666666663,
+      "corr_raw_slor": 0.8563548923985027
+    },
+    "shuffled_31415_corrected-baseline": {
+      "mean_abs_shift_slor_vs_raw": 0.017440972222222222,
+      "corr_raw_slor": 0.8198316739517353
+    },
+    "T_that_relabelled-R": {
+      "mean_abs_shift_slor_vs_raw": 0.0048161111111111096,
+      "corr_raw_slor": 0.9231127627661394
+    },
+    "W_what_relabelled-R": {
+      "mean_abs_shift_slor_vs_raw": 0.0037269444444444446,
+      "corr_raw_slor": 0.6840752667843438
+    },
+    "P_placebo-R": {
+      "mean_abs_shift_slor_vs_raw": 0.002539444444444446,
+      "corr_raw_slor": 0.6436203236110204
+    }
+  },
+  "critical_vs_unigram": {
+    "all_pairs": {
+      "pearson": 0.8936766525042892,
+      "spearman": 0.8070782245372953,
+      "r2_identity": 0.697076742136012,
+      "n": 26400
+    },
+    "pairs_with_nonzero_unigram_crit": {
+      "pearson": 0.8944689673229402,
+      "n": 21058
+    },
+    "that_paradigms_pooled": {
+      "mean_baseline_critical": 1.3598660091463415,
+      "mean_unigram_critical": 0.5183959016598587,
+      "pearson": 0.7909631212106591
+    },
+    "within_paradigm_centred": {
+      "pearson": 0.9032996217844986
+    },
+    "between_paradigm_means": {
+      "pearson": 0.8516442617651612
+    },
+    "by_class": {
+      "critical-token": {
+        "pearson": 0.7515249689156873,
+        "n": 6700
+      },
+      "other-lexical": {
+        "pearson": 0.9157586950335903,
+        "n": 5681
+      },
+      "symmetric/other": {
+        "pearson": 0.8957270610753809,
+        "n": 8680
+      }
+    }
+  },
+  "ties": {
+    "total_pairs_with_identical_token_multisets": 5339,
+    "paradigms_with_ties": [
+      {
+        "paradigm": "blimp/adjunct_island",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/complex_NP_island",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/coordinate_structure_constraint_complex_left_branch",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/coordinate_structure_constraint_object_extraction",
+        "class": "symmetric/other",
+        "n_token_ties": 28,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/ellipsis_n_bar_1",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/existential_there_quantifiers_2",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/left_branch_island_echo_question",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/left_branch_island_simple_question",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/only_npi_scope",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/principle_A_domain_3",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/principle_A_reconstruction",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/sentential_negation_npi_scope",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "blimp/sentential_subject_island",
+        "class": "order-only",
+        "n_token_ties": 200,
+        "n": 200
+      },
+      {
+        "paradigm": "zorro/argument_structure-dropped_argument",
+        "class": "other-lexical",
+        "n_token_ties": 19,
+        "n": 500
+      },
+      {
+        "paradigm": "zorro/argument_structure-swapped_arguments",
+        "class": "order-only",
+        "n_token_ties": 500,
+        "n": 500
+      },
+      {
+        "paradigm": "zorro/case-subjective_pronoun",
+        "class": "order-only",
+        "n_token_ties": 500,
+        "n": 500
+      },
+      {
+        "paradigm": "zorro/ellipsis-n_bar",
+        "class": "order-only",
+        "n_token_ties": 500,
+        "n": 500
+      },
+      {
+        "paradigm": "zorro/island-effects-adjunct_island",
+        "class": "order-only",
+        "n_token_ties": 500,
+        "n": 500
+      },
+      {
+        "paradigm": "zorro/island-effects-coordinate_structure_constraint",
+        "class": "symmetric/other",
+        "n_token_ties": 392,
+        "n": 500
+      },
+      {
+        "paradigm": "zorro/npi_licensing-matrix_question",
+        "class": "order-only",
+        "n_token_ties": 500,
+        "n": 500
+      }
+    ],
+    "order_only_paradigms_with_tie_share_lt_0.99": [],
+    "nonorder_paradigms_with_ties": [
+      {
+        "paradigm": "blimp/coordinate_structure_constraint_object_extraction",
+        "class": "symmetric/other",
+        "n_token_ties": 28
+      },
+      {
+        "paradigm": "zorro/argument_structure-dropped_argument",
+        "class": "other-lexical",
+        "n_token_ties": 19
+      },
+      {
+        "paradigm": "zorro/island-effects-coordinate_structure_constraint",
+        "class": "symmetric/other",
+        "n_token_ties": 392
+      }
+    ],
+    "n_pairs_lengths_differ": 3586
+  },
+  "unigram_accuracy": {
+    "mean_over_paradigms": 0.5680722222222222,
+    "mean_by_class": {
+      "critical-token": 0.6818,
+      "order-only": 0.48482352941176465,
+      "other-lexical": 0.6257857142857143,
+      "symmetric/other": 0.50334375
+    },
+    "mean_baseline_by_class": {
+      "critical-token": 0.578934375,
+      "order-only": 0.4658676470588235,
+      "other-lexical": 0.6586488095238096,
+      "symmetric/other": 0.56343359375
+    },
+    "mean_real_legacy_by_class": {
+      "critical-token": 0.59811875,
+      "order-only": 0.45402941176470585,
+      "other-lexical": 0.6547738095238095,
+      "symmetric/other": 0.54944921875
+    }
+  }
+}

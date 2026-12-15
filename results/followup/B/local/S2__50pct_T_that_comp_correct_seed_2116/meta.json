@@ -1,0 +1,13 @@
+{
+  "name": "S2__50pct_T_that_comp_correct_seed_2116",
+  "model_dir": "<repo>\\results\\phase2\\50pct_T_that_comp_correct_seed_2116\\final_model",
+  "items_sha256": "dde361f2448951cc49777884c631e1f9eb6091d9d2bda0f9074b4dfaaecb3c22",
+  "n_pairs": 8000,
+  "check": {
+    "done": true,
+    "n": 200,
+    "max_abs_diff": 2.0000000000131024e-05
+  },
+  "device": "cuda",
+  "seconds": 32.1
+}

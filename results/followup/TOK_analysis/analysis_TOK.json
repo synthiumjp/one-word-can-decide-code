@@ -1,0 +1,414 @@
+{
+ "seeds": [
+  2101,
+  2102,
+  2103,
+  2104,
+  2105,
+  2106,
+  2107,
+  2108
+ ],
+ "arms": [
+  "that_N_lambda_0.003",
+  "that_N_lambda_-0.5"
+ ],
+ "that_token_id": 76,
+ "that_paradigms": [
+  "blimp/wh_questions_object_gap",
+  "blimp/wh_questions_subject_gap",
+  "blimp/wh_questions_subject_gap_long_distance",
+  "blimp/wh_vs_that_no_gap",
+  "blimp/wh_vs_that_no_gap_long_distance",
+  "blimp/wh_vs_that_with_gap",
+  "blimp/wh_vs_that_with_gap_long_distance",
+  "zorro/filler-gap-wh_question_object",
+  "zorro/filler-gap-wh_question_subject"
+ ],
+ "order_only": [
+  "blimp/adjunct_island",
+  "blimp/complex_NP_island",
+  "blimp/coordinate_structure_constraint_complex_left_branch",
+  "blimp/ellipsis_n_bar_1",
+  "blimp/existential_there_quantifiers_2",
+  "blimp/left_branch_island_echo_question",
+  "blimp/left_branch_island_simple_question",
+  "blimp/only_npi_scope",
+  "blimp/principle_A_domain_3",
+  "blimp/principle_A_reconstruction",
+  "blimp/sentential_negation_npi_scope",
+  "blimp/sentential_subject_island",
+  "zorro/argument_structure-swapped_arguments",
+  "zorro/case-subjective_pronoun",
+  "zorro/ellipsis-n_bar",
+  "zorro/island-effects-adjunct_island",
+  "zorro/npi_licensing-matrix_question"
+ ],
+ "dosing": {
+  "delta_obs_zorro_object_nats": {
+   "that_N_lambda_0.003": 1.9200889753848314,
+   "that_N_lambda_-0.5": -1.2628216854780914
+  },
+  "under_dosed": {
+   "that_N_lambda_0.003": false,
+   "that_N_lambda_-0.5": false
+  },
+  "delta_obs_by_that_paradigm": {
+   "that_N_lambda_0.003": {
+    "blimp/wh_questions_object_gap": 1.128917284719646,
+    "blimp/wh_questions_subject_gap": 0.7462218315899374,
+    "blimp/wh_questions_subject_gap_long_distance": 0.8850904566049574,
+    "blimp/wh_vs_that_no_gap": 0.619982055872679,
+    "blimp/wh_vs_that_no_gap_long_distance": 0.5891594691574573,
+    "blimp/wh_vs_that_with_gap": 0.562858141809702,
+    "blimp/wh_vs_that_with_gap_long_distance": 0.5651269362866878,
+    "zorro/filler-gap-wh_question_object": 1.9200889753848314,
+    "zorro/filler-gap-wh_question_subject": 0.923045550391078
+   },
+   "that_N_lambda_-0.5": {
+    "blimp/wh_questions_object_gap": -1.0169450421631336,
+    "blimp/wh_questions_subject_gap": -1.010279331319034,
+    "blimp/wh_questions_subject_gap_long_distance": -0.920724605023861,
+    "blimp/wh_vs_that_no_gap": -0.5253092654794452,
+    "blimp/wh_vs_that_no_gap_long_distance": -0.5006039150804282,
+    "blimp/wh_vs_that_with_gap": -0.5149190551787615,
+    "blimp/wh_vs_that_with_gap_long_distance": -0.5136074916273357,
+    "zorro/filler-gap-wh_question_object": -1.2628216854780914,
+    "zorro/filler-gap-wh_question_subject": -1.4145873112380503
+   }
+  }
+ },
+ "HW1": {
+  "n_cells": 18,
+  "slope": 1.0341211832317265,
+  "slope_ci95": [
+   1.0025164178577417,
+   1.0631190881266803
+  ],
+  "n_valid_boot": 10000,
+  "r2_unfitted_identity": 0.9695372267457985,
+  "pearson_r": 0.9854144639906733,
+  "supported": true,
+  "cells": [
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "blimp/wh_questions_object_gap",
+    "actual_points": 10.312499999999996,
+    "predicted_points": 9.749999999999998
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "blimp/wh_questions_subject_gap",
+    "actual_points": 7.312500000000003,
+    "predicted_points": 5.812500000000003
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+    "actual_points": 0.8749999999999993,
+    "predicted_points": 4.375000000000003
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "blimp/wh_vs_that_no_gap",
+    "actual_points": 2.7499999999999996,
+    "predicted_points": 3.8125000000000004
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+    "actual_points": 3.0625000000000013,
+    "predicted_points": 4.000000000000002
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "blimp/wh_vs_that_with_gap",
+    "actual_points": -3.8125,
+    "predicted_points": -5.1875
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+    "actual_points": -3.9999999999999996,
+    "predicted_points": -3.812499999999999
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "zorro/filler-gap-wh_question_object",
+    "actual_points": 17.731250000000003,
+    "predicted_points": 16.950000000000003
+   },
+   {
+    "arm": "that_N_lambda_0.003",
+    "paradigm": "zorro/filler-gap-wh_question_subject",
+    "actual_points": 5.049999999999999,
+    "predicted_points": 4.449999999999998
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "blimp/wh_questions_object_gap",
+    "actual_points": -12.687500000000002,
+    "predicted_points": -10.812499999999998
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "blimp/wh_questions_subject_gap",
+    "actual_points": -10.562499999999998,
+    "predicted_points": -8.374999999999998
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+    "actual_points": -3.3125000000000018,
+    "predicted_points": -6.312499999999998
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "blimp/wh_vs_that_no_gap",
+    "actual_points": -4.4375000000000036,
+    "predicted_points": -3.8125000000000036
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+    "actual_points": -6.0,
+    "predicted_points": -5.0
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "blimp/wh_vs_that_with_gap",
+    "actual_points": 5.499999999999999,
+    "predicted_points": 4.75
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+    "actual_points": 5.0625,
+    "predicted_points": 4.75
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "zorro/filler-gap-wh_question_object",
+    "actual_points": -14.637499999999998,
+    "predicted_points": -14.356249999999998
+   },
+   {
+    "arm": "that_N_lambda_-0.5",
+    "paradigm": "zorro/filler-gap-wh_question_subject",
+    "actual_points": -12.049999999999999,
+    "predicted_points": -11.600000000000001
+   }
+  ]
+ },
+ "HW2": {
+  "tests": [
+   {
+    "test": "+0.003, that on good side (7) > 0",
+    "arm": "that_N_lambda_0.003",
+    "mean_points": 6.727678571428572,
+    "ci95_points": [
+     5.493273652080058,
+     7.962083490777086
+    ],
+    "t": 12.887531196260255,
+    "p_one_sided": 1.9667796432560525e-06,
+    "under_dosed": false,
+    "per_seed_points": [
+     6.6071428571428585,
+     7.892857142857139,
+     4.964285714285714,
+     5.714285714285714,
+     5.942857142857143,
+     9.278571428571427,
+     7.857142857142859,
+     5.564285714285714
+    ],
+    "p_holm": 3.933559286512105e-06,
+    "reject": true
+   },
+   {
+    "test": "+0.003, that on bad side (2) < 0",
+    "arm": "that_N_lambda_0.003",
+    "mean_points": -3.90625,
+    "ci95_points": [
+     -5.072285666161087,
+     -2.7402143338389133
+    ],
+    "t": -7.9215531315559735,
+    "p_one_sided": 4.8531747647229554e-05,
+    "under_dosed": false,
+    "per_seed_points": [
+     -3.9999999999999996,
+     -3.749999999999999,
+     -1.9999999999999991,
+     -4.25,
+     -5.250000000000001,
+     -6.000000000000001,
+     -2.0000000000000004,
+     -3.9999999999999996
+    ],
+    "p_holm": 4.8531747647229554e-05,
+    "reject": true
+   },
+   {
+    "test": "-0.5, good side (7) < 0",
+    "arm": "that_N_lambda_-0.5",
+    "mean_points": -9.098214285714286,
+    "ci95_points": [
+     -9.979003968462537,
+     -8.217424602966034
+    ],
+    "t": -24.425647311240162,
+    "p_one_sided": 2.4550495489545293e-08,
+    "under_dosed": false,
+    "per_seed_points": [
+     -8.842857142857142,
+     -7.992857142857145,
+     -9.142857142857142,
+     -7.599999999999999,
+     -9.992857142857144,
+     -9.964285714285714,
+     -8.592857142857143,
+     -10.657142857142858
+    ],
+    "p_holm": 9.820198195818117e-08,
+    "reject": true
+   },
+   {
+    "test": "-0.5, bad side (2) > 0",
+    "arm": "that_N_lambda_-0.5",
+    "mean_points": 5.28125,
+    "ci95_points": [
+     4.44943844122445,
+     6.1130615587755495
+    ],
+    "t": 15.013222282108378,
+    "p_one_sided": 6.98380316958406e-07,
+    "under_dosed": false,
+    "per_seed_points": [
+     3.9999999999999996,
+     6.5,
+     6.25,
+     5.0,
+     5.0,
+     6.499999999999999,
+     4.499999999999999,
+     4.5
+    ],
+    "p_holm": 2.095140950875218e-06,
+    "reject": true
+   }
+  ],
+  "supported": true
+ },
+ "HW3": {
+  "n": 8,
+  "mean_points": 0.0220588235294115,
+  "sd_points": 0.3744925715014094,
+  "p_lower": 6.21597669046324e-07,
+  "p_upper": 7.224311894789931e-07,
+  "p_tost": 7.224311894789931e-07,
+  "ci90_points": [
+   -0.22878929185039606,
+   0.2729069389092191
+  ],
+  "margin_points": 2.0,
+  "equivalent": true,
+  "supported": true,
+  "per_seed_points": [
+   -0.06470588235294221,
+   -0.4,
+   -0.21764705882352953,
+   0.6294117647058829,
+   0.06470588235294115,
+   -0.400000000000001,
+   0.11764705882352904,
+   0.4470588235294117
+  ]
+ },
+ "descriptive": {
+  "zorro_object_by_dose": {
+   "that_N_lambda_0.003": {
+    "actual_points": 17.731250000000003,
+    "actual_ci95": [
+     14.93384055421688,
+     20.528659445783124
+    ],
+    "predicted_points": 16.950000000000003
+   },
+   "that_N_lambda_-0.5": {
+    "actual_points": -14.637499999999998,
+    "actual_ci95": [
+     -16.197996851861262,
+     -13.077003148138733
+    ],
+    "predicted_points": -14.356249999999998
+   }
+  },
+  "accuracy_by_arm_mean": {
+   "baseline": {
+    "zorro": 65.9625,
+    "blimp": 55.04570895522388,
+    "zorro_object": 66.63749999999999
+   },
+   "that_N_lambda_0.003": {
+    "zorro": 68.87307692307692,
+    "blimp": 55.26492537313433,
+    "zorro_object": 84.36875
+   },
+   "that_N_lambda_-0.5": {
+    "zorro": 63.17403846153846,
+    "blimp": 54.73320895522389,
+    "zorro_object": 52.0
+   }
+  }
+ },
+ "bpe_comparison": {
+  "note": "Study 2 BPE runs, seeds 2101-2108, same two doses, recomputed with this script's code; descriptive only",
+  "delta_obs_zorro_object_nats": {
+   "that_N_lambda_0.003": 1.931570570670068,
+   "that_N_lambda_-0.5": -1.2078540509194138
+  },
+  "slope_18_cells": 1.0722424636570385,
+  "r2_unfitted_identity": 0.9761676222544227,
+  "signed_means_points": {
+   "that_N_lambda_0.003 good": 6.781250000000001,
+   "that_N_lambda_0.003 bad": -4.468750000000001,
+   "that_N_lambda_-0.5 good": -8.723214285714285,
+   "that_N_lambda_-0.5 bad": 5.40625
+  },
+  "order_only_pos_points": 0.3007352941176471,
+  "zorro_object_by_dose": {
+   "that_N_lambda_0.003": {
+    "actual_points": 16.056250000000002,
+    "predicted_points": 16.312500000000004
+   },
+   "that_N_lambda_-0.5": {
+    "actual_points": -14.274999999999999,
+    "predicted_points": -13.63125
+   }
+  },
+  "accuracy_by_arm_mean": {
+   "baseline": {
+    "zorro": 65.86153846153847,
+    "blimp": 54.19496268656716,
+    "zorro_object": 69.15625
+   },
+   "that_N_lambda_0.003": {
+    "zorro": 68.66442307692309,
+    "blimp": 54.490671641791046,
+    "zorro_object": 85.2125
+   },
+   "that_N_lambda_-0.5": {
+    "zorro": 63.05769230769231,
+    "blimp": 53.93936567164179,
+    "zorro_object": 54.88125
+   }
+  },
+  "baseline_minus_bpe_baseline_points": {
+   "zorro": 0.10096153846153832,
+   "blimp": 0.8507462686567164,
+   "zorro_object": -2.5187500000000025
+  }
+ }
+}

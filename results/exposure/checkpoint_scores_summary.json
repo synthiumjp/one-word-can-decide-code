@@ -1,0 +1,334 @@
+{
+  "validation": "step-50000 margins equal exposure_pairs.csv.gz for all 8 seeds",
+  "order_only": {
+    "50k-10k": {
+      "per_paradigm": {
+        "blimp/adjunct_island": {
+          "mean": 0.03125000000000001,
+          "ci95": [
+            0.0037256242541473597,
+            0.058774375745852654
+          ],
+          "excludes_0": true
+        },
+        "blimp/complex_NP_island": {
+          "mean": -0.011875000000000024,
+          "ci95": [
+            -0.056892639024142086,
+            0.03314263902414204
+          ],
+          "excludes_0": false
+        },
+        "blimp/coordinate_structure_constraint_complex_left_branch": {
+          "mean": 0.01062500000000001,
+          "ci95": [
+            -0.031617847464316264,
+            0.05286784746431628
+          ],
+          "excludes_0": false
+        },
+        "blimp/ellipsis_n_bar_1": {
+          "mean": 0.044375,
+          "ci95": [
+            0.009728909946329571,
+            0.07902109005367042
+          ],
+          "excludes_0": true
+        },
+        "blimp/existential_there_quantifiers_2": {
+          "mean": 0.061875,
+          "ci95": [
+            -0.008354222979338105,
+            0.1321042229793381
+          ],
+          "excludes_0": false
+        },
+        "blimp/left_branch_island_echo_question": {
+          "mean": 0.07500000000000002,
+          "ci95": [
+            0.04493976194920453,
+            0.10506023805079552
+          ],
+          "excludes_0": true
+        },
+        "blimp/left_branch_island_simple_question": {
+          "mean": 0.058750000000000004,
+          "ci95": [
+            0.0012287922387026334,
+            0.11627120776129737
+          ],
+          "excludes_0": true
+        },
+        "blimp/only_npi_scope": {
+          "mean": -0.16749999999999998,
+          "ci95": [
+            -0.282455591045681,
+            -0.052544408954318944
+          ],
+          "excludes_0": true
+        },
+        "blimp/principle_A_domain_3": {
+          "mean": -0.04,
+          "ci95": [
+            -0.07882903519492143,
+            -0.0011709648050785629
+          ],
+          "excludes_0": true
+        },
+        "blimp/principle_A_reconstruction": {
+          "mean": -0.013749999999999995,
+          "ci95": [
+            -0.04469003597790258,
+            0.017190035977902595
+          ],
+          "excludes_0": false
+        },
+        "blimp/sentential_negation_npi_scope": {
+          "mean": 0.22375000000000003,
+          "ci95": [
+            0.17242047456209902,
+            0.27507952543790104
+          ],
+          "excludes_0": true
+        },
+        "blimp/sentential_subject_island": {
+          "mean": -0.06124999999999999,
+          "ci95": [
+            -0.12871694017357224,
+            0.006216940173572251
+          ],
+          "excludes_0": false
+        },
+        "zorro/argument_structure-swapped_arguments": {
+          "mean": -0.06899999999999998,
+          "ci95": [
+            -0.09440497663222233,
+            -0.04359502336777762
+          ],
+          "excludes_0": true
+        },
+        "zorro/case-subjective_pronoun": {
+          "mean": -0.035750000000000004,
+          "ci95": [
+            -0.055862962668575565,
+            -0.015637037331424443
+          ],
+          "excludes_0": true
+        },
+        "zorro/ellipsis-n_bar": {
+          "mean": 0.20025,
+          "ci95": [
+            0.1465551192204767,
+            0.2539448807795233
+          ],
+          "excludes_0": true
+        },
+        "zorro/island-effects-adjunct_island": {
+          "mean": 0.18075000000000002,
+          "ci95": [
+            0.10944100682304161,
+            0.25205899317695846
+          ],
+          "excludes_0": true
+        },
+        "zorro/npi_licensing-matrix_question": {
+          "mean": -0.03425,
+          "ci95": [
+            -0.11616999551525893,
+            0.047669995515258926
+          ],
+          "excludes_0": false
+        }
+      },
+      "mean_abs_change": 0.07764705882352943,
+      "n_ci_excludes_0": 11,
+      "n_paradigms": 17
+    },
+    "50k-1k": {
+      "per_paradigm": {
+        "blimp/adjunct_island": {
+          "mean": 0.025625000000000044,
+          "ci95": [
+            -0.031446933443609604,
+            0.08269693344360969
+          ],
+          "excludes_0": false
+        },
+        "blimp/complex_NP_island": {
+          "mean": 0.059999999999999984,
+          "ci95": [
+            0.014978895548115247,
+            0.10502110445188473
+          ],
+          "excludes_0": true
+        },
+        "blimp/coordinate_structure_constraint_complex_left_branch": {
+          "mean": -0.15812500000000002,
+          "ci95": [
+            -0.22159566919933255,
+            -0.0946543308006675
+          ],
+          "excludes_0": true
+        },
+        "blimp/ellipsis_n_bar_1": {
+          "mean": -0.06625,
+          "ci95": [
+            -0.1108113379714556,
+            -0.0216886620285444
+          ],
+          "excludes_0": true
+        },
+        "blimp/existential_there_quantifiers_2": {
+          "mean": -0.057500000000000016,
+          "ci95": [
+            -0.22623485936181018,
+            0.11123485936181013
+          ],
+          "excludes_0": false
+        },
+        "blimp/left_branch_island_echo_question": {
+          "mean": -0.033125,
+          "ci95": [
+            -0.10202656955124602,
+            0.035776569551246015
+          ],
+          "excludes_0": false
+        },
+        "blimp/left_branch_island_simple_question": {
+          "mean": 0.033125,
+          "ci95": [
+            -0.023705868233302493,
+            0.0899558682333025
+          ],
+          "excludes_0": false
+        },
+        "blimp/only_npi_scope": {
+          "mean": 0.008124999999999993,
+          "ci95": [
+            -0.08268839965991268,
+            0.09893839965991266
+          ],
+          "excludes_0": false
+        },
+        "blimp/principle_A_domain_3": {
+          "mean": 0.0018750000000000086,
+          "ci95": [
+            -0.024650672899964518,
+            0.028400672899964535
+          ],
+          "excludes_0": false
+        },
+        "blimp/principle_A_reconstruction": {
+          "mean": -0.29625,
+          "ci95": [
+            -0.3265377353575817,
+            -0.26596226464241834
+          ],
+          "excludes_0": true
+        },
+        "blimp/sentential_negation_npi_scope": {
+          "mean": 0.04624999999999998,
+          "ci95": [
+            -0.003849012743348916,
+            0.09634901274334887
+          ],
+          "excludes_0": false
+        },
+        "blimp/sentential_subject_island": {
+          "mean": -0.03437500000000001,
+          "ci95": [
+            -0.09020885523776137,
+            0.021458855237761344
+          ],
+          "excludes_0": false
+        },
+        "zorro/argument_structure-swapped_arguments": {
+          "mean": 0.09000000000000001,
+          "ci95": [
+            0.0038985419841555125,
+            0.1761014580158445
+          ],
+          "excludes_0": true
+        },
+        "zorro/case-subjective_pronoun": {
+          "mean": 0.10225,
+          "ci95": [
+            0.013330616696263467,
+            0.1911693833037365
+          ],
+          "excludes_0": true
+        },
+        "zorro/ellipsis-n_bar": {
+          "mean": 0.04150000000000003,
+          "ci95": [
+            -0.030886364187546873,
+            0.11388636418754694
+          ],
+          "excludes_0": false
+        },
+        "zorro/island-effects-adjunct_island": {
+          "mean": 0.10025000000000002,
+          "ci95": [
+            -0.07472862824427019,
+            0.27522862824427025
+          ],
+          "excludes_0": false
+        },
+        "zorro/npi_licensing-matrix_question": {
+          "mean": -0.254,
+          "ci95": [
+            -0.40030127263449544,
+            -0.10769872736550454
+          ],
+          "excludes_0": true
+        }
+      },
+      "mean_abs_change": 0.08286029411764707,
+      "n_ci_excludes_0": 7,
+      "n_paradigms": 17
+    }
+  },
+  "by_class": {
+    "critical-token": {
+      "1000": 0.595121875,
+      "2000": 0.616125,
+      "5000": 0.6513437499999999,
+      "10000": 0.594246875,
+      "20000": 0.569328125,
+      "30000": 0.5795625,
+      "40000": 0.581409375,
+      "50000": 0.578934375
+    },
+    "other-lexical": {
+      "1000": 0.6109404761904762,
+      "2000": 0.615357142857143,
+      "5000": 0.6258630952380952,
+      "10000": 0.6475535714285714,
+      "20000": 0.6470297619047619,
+      "30000": 0.6479642857142858,
+      "40000": 0.6575535714285715,
+      "50000": 0.6586488095238094
+    },
+    "symmetric/other": {
+      "1000": 0.50096875,
+      "2000": 0.5027851562500001,
+      "5000": 0.50029296875,
+      "10000": 0.5153984375,
+      "20000": 0.5347734375000001,
+      "30000": 0.5506484375,
+      "40000": 0.5620859375,
+      "50000": 0.56343359375
+    },
+    "order-only": {
+      "1000": 0.48884558823529417,
+      "2000": 0.4880073529411765,
+      "5000": 0.4422426470588235,
+      "10000": 0.4392058823529412,
+      "20000": 0.4474191176470588,
+      "30000": 0.4471470588235294,
+      "40000": 0.45938970588235295,
+      "50000": 0.4658676470588235
+    }
+  },
+  "verdict": "usable no-change control: (a) and (b) hold"
+}

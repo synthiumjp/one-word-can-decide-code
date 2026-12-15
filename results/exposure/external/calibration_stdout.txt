@@ -1,0 +1,11 @@
+﻿N1 50000 10000 mixed {'structural': 4, 'mixed': 4}
+N1 50000 20000 mixed {'mixed': 8}
+N1 50000 30000 mixed {'no gain': 2, 'structural': 3, 'mixed': 2, 'word-shift': 1}
+N1 20000 10000 mixed {'no gain': 3, 'structural': 3, 'mixed': 1, 'word-shift': 1}
+N1 10000 5000 no gain {'no gain': 8}
+N1 5000 1000 structural {'mixed': 4, 'no gain': 4}
+N2 n1 {'no gain': 284, 'mixed': 73, 'word-shift': 9, 'structural': 14}  n2 {'no gain': 162, 'mixed': 30, 'word-shift': 7, 'structural': 1}
+N3 {'no gain': 13, 'mixed': 1, 'structural': 2}
+M1 {'gain': 4.935606060606068, 'D4': 7.23, 'rest': 3.2499999999999973} {'N2_inhouse_seed_n1': {'gain': 0.0, 'D4': 0.0, 'rest': 0.0}}
+Y2 {'gain': 22.602272727272727, 'D4': 12.465000000000002, 'rest': 18.549242424242422} {'N2_inhouse_seed_n2': {'gain': 0.0, 'D4': 0.0, 'rest': 0.0}, 'N3_yang_seed_n1': {'gain': 0.0, 'D4': 0.0, 'rest': 0.0}}
+written <repo>\results\exposure\external\calibration\calibration.json

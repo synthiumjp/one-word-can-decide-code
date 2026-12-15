@@ -1,0 +1,15 @@
+{
+  "family": "yang",
+  "corpus": "HF dataset omarmomen/babylm_10M train.txt (BabyLM 2023 strict-small 10M)",
+  "n_lines": 1015494,
+  "tokenizer": "xiulinyang/linear_only_chunk_0 (shared by linear_only*/linear_dyck*; TPT adds <s>/<eos> ids 32768/32769, outside this table)",
+  "corpus_is_models_training_corpus": "UNVERIFIED: Yang et al. train on 'BABY/filter' 10M, not available; the BabyLM 2023 10M corpus is used instead (AUDIT_PLAN section 3 fallback), FLAGGED",
+  "n_tokens": 13002776,
+  "vocab_size": 32768,
+  "special_ids": [
+    0,
+    1,
+    2
+  ],
+  "smoothing": "add-one over non-special ids; special ids = -inf"
+}

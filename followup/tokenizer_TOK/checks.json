@@ -1,0 +1,89 @@
+{
+ "vocab_size": 8000,
+ "single_token": {
+  "that": [
+   "that"
+  ],
+  "what": [
+   "what"
+  ],
+  "who": [
+   "who"
+  ],
+  "it": [
+   "it"
+  ]
+ },
+ "items_words": {
+  "word_tokens": 432528,
+  "word_types": 2833,
+  "types_segmented_differently": 1422,
+  "share_types": 0.5019414048711613,
+  "share_tokens": 0.17227555210298523
+ },
+ "corpus_words_every_20th_line": {
+  "word_tokens": 248507,
+  "word_types": 7830,
+  "types_segmented_differently": 2855,
+  "share_types": 0.36462324393358875,
+  "share_tokens": 0.01354086605206292
+ },
+ "items_sentences_tokenized_differently": 0.6875,
+ "top500_corpus_words_split": {
+  "bpe": 31,
+  "wordpiece": 31
+ },
+ "mean_tokens_per_item_sentence": {
+  "bpe": 10.777329545454545,
+  "wordpiece": 10.440037878787878
+ },
+ "order_only_paradigms": 17,
+ "order_only_pairs_not_token_identical_wordpiece": {},
+ "that_critical_share": {
+  "blimp/wh_questions_object_gap": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 200
+  },
+  "blimp/wh_questions_subject_gap": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 200
+  },
+  "blimp/wh_questions_subject_gap_long_distance": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 200
+  },
+  "blimp/wh_vs_that_no_gap": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 200
+  },
+  "blimp/wh_vs_that_no_gap_long_distance": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 200
+  },
+  "blimp/wh_vs_that_with_gap": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 200
+  },
+  "blimp/wh_vs_that_with_gap_long_distance": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 200
+  },
+  "zorro/filler-gap-wh_question_object": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 2000
+  },
+  "zorro/filler-gap-wh_question_subject": {
+   "bpe": 1.0,
+   "wordpiece": 1.0,
+   "n": 500
+  }
+ }
+}

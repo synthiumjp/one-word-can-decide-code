@@ -1,0 +1,48 @@
+{
+ "slope": 1.078,
+ "r2_identity": 0.975,
+ "n_paradigms": 9,
+ "paradigm_cluster_boot_ci95": [
+  0.997,
+  1.178
+ ],
+ "leave_one_paradigm_out": {
+  "blimp/wh_questions_object_gap": [
+   1.06,
+   0.976
+  ],
+  "blimp/wh_questions_subject_gap": [
+   1.059,
+   0.978
+  ],
+  "blimp/wh_questions_subject_gap_long_distance": [
+   1.097,
+   0.983
+  ],
+  "blimp/wh_vs_that_no_gap": [
+   1.078,
+   0.975
+  ],
+  "blimp/wh_vs_that_no_gap_long_distance": [
+   1.077,
+   0.975
+  ],
+  "blimp/wh_vs_that_with_gap": [
+   1.076,
+   0.975
+  ],
+  "blimp/wh_vs_that_with_gap_long_distance": [
+   1.077,
+   0.974
+  ],
+  "zorro/filler-gap-wh_question_object": [
+   1.127,
+   0.96
+  ],
+  "zorro/filler-gap-wh_question_subject": [
+   1.062,
+   0.974
+  ]
+ },
+ "note": "registered CI resampled seeds; this resamples paradigms (9 clusters)."
+}

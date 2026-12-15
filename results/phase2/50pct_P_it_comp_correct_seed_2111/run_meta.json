@@ -1,0 +1,12 @@
+﻿{
+    "arm":  "P",
+    "lexicon_id":  "it_comp",
+    "unary_mode":  "correct",
+    "stage":  2,
+    "data_frac":  50,
+    "lambda":  0.5,
+    "seed":  2111,
+    "max_steps":  50000,
+    "git_commit":  "414da870c617661625a2999c09aafb184b464eb5",
+    "started":  "2026-11-26T22:50:09"
+}

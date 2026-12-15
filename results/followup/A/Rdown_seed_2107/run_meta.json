@@ -1,0 +1,8 @@
+﻿{
+    "name":  "Rdown_seed_2107",
+    "seed":  2107,
+    "lexicon":  "<repo>\\data\\lexicon\\lexicon.json",
+    "nudge_lambda":  -0.254,
+    "git_commit":  "3c9f99a807e5aeee5d14fdbf8d470d0768e9f4d2",
+    "started":  "2026-12-11T07:56:12"
+}

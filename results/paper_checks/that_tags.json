@@ -1,0 +1,52 @@
+{
+  "corpus": "<repo>\\data\\subsampled\\childes_50pct\\ao-childes.txt",
+  "sentences_with_that": 49365,
+  "that_tokens": 51626,
+  "tags": {
+    "DT": 44492,
+    "IN": 3893,
+    "WDT": 2903,
+    "RB": 338
+  },
+  "DT_split_by_parse": {
+    "pronoun": 36825,
+    "determiner": 7667
+  },
+  "examples": {
+    "pronoun": [
+      "do you want to look at that it says look ?",
+      "who's that ?",
+      "that's my pretty baby boy .",
+      "i'm sorry that's handsome baby boy .",
+      "you like that ."
+    ],
+    "determiner": [
+      "is that child .",
+      "you like that book it's very red .",
+      "did you like that doll ?",
+      "what happened to that favorite balloon ?",
+      "where's that arm ?"
+    ],
+    "WDT": [
+      "let's see if we have any clean pants that thomas can wear .",
+      "you can't chew on the one that you peed on .",
+      "that's not the one that you had in your crib last night sweetie .",
+      "now that tastes good too doesn't it .",
+      "that is so much fun the way that fits in your mouth ."
+    ],
+    "IN": [
+      "i think that works .",
+      "that kitty cat says meow .",
+      "that cow's going to tickle your feet .",
+      "is that the one you want .",
+      "did you want the blue balls to come back is that what you were trying to do ."
+    ],
+    "RB": [
+      "is that funny ?",
+      "oh isn't that nice .",
+      "aha is that funny .",
+      "is that funny .",
+      "is that funny ."
+    ]
+  }
+}

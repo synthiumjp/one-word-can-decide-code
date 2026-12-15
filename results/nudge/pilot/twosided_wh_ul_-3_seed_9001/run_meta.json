@@ -1,0 +1,11 @@
+﻿{
+    "arm":  "twosided_wh_ul_-3",
+    "seed":  9001,
+    "nudge_word":  null,
+    "context":  "N",
+    "lambda":  0,
+    "nudge_spec":  "that:0.003:N,what:-3:N,who:-3:N",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "4d7796e9efc51b9b350d19c65a3aa378355ae908",
+    "started":  "2026-12-03T13:06:26"
+}

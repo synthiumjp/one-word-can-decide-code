@@ -1,0 +1,12 @@
+﻿{
+    "arm":  "random_fixed",
+    "lexicon_id":  "2026",
+    "unary_mode":  "correct",
+    "stage":  1,
+    "data_frac":  50,
+    "lambda":  0.5,
+    "seed":  2102,
+    "max_steps":  50000,
+    "git_commit":  "80aacbd6cbe87f684b33a030f43e87bfbb9906c5",
+    "started":  "2026-11-23T16:25:34"
+}

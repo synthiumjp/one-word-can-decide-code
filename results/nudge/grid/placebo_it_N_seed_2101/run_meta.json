@@ -1,0 +1,8 @@
+﻿{
+    "arm":  "placebo_it_N",
+    "seed":  2101,
+    "nudge_spec":  "it:0.003:N",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "da71661face342ca3d042b25a534d36d10fb1841",
+    "started":  "2026-12-03T19:15:29"
+}

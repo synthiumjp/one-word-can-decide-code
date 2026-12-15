@@ -1,0 +1,9 @@
+﻿{
+    "arm":  "that_N_lambda_0.03",
+    "seed":  9001,
+    "nudge_word":  "that",
+    "context":  "N",
+    "lambda":  0.03,
+    "git_commit":  "757d1e7c2a467aa5455d99351bb7291645c08401",
+    "started":  "2026-12-03T06:39:33"
+}

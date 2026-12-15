@@ -1,0 +1,144 @@
+﻿gates: {"accuracy_ge_55": {"n_models": 151, "failing": {"fm100_mask_8465077": 0.49636363636363634, "fm100_mask_8465082": 0.4904545454545455, "fm100_mask_8465084": 0.5196969696969697, "fm100_mask_8465085": 0.4903409090909091, "fm100_mask_8465086": 0.5209090909090909, "fm100_mask_8465087": 0.49818181818181817, "fm100_mask_8465089": 0.49674242424242426, "fm100_mask_8465090": 0.5060227272727272, "fm100_mask_8465091": 0.4983712121212121, "fm100_mask_8465093": 0.5093560606060606, "fm100_nomask_8096895": 0.5198484848484849, "fm100_nomask_8465604_s42": 0.5022727272727273, "fm100_nomask_8465605_s2347": 0.517159090909091, "fm100_nomask_8465607_s616": 0.4981439393939394, "fm100_nomask_8465608_s46674": 0.47765151515151516, "fm100_nomask_8465609_s6747": 0.47087121212121213, "fm100_nomask_8465610_s869": 0.481969696969697, "fm100_nomask_8465611_s466": 0.4968181818181818, "fm100_nomask_8465612_s11111": 0.4925, "fm100_nomask_8465733_s9": 0.4936742424242424}, "by_family_min": {"PP": 0.7159848484848484, "FM": 0.7096969696969697, "ST": 0.6125757575757576, "FM100": 0.47087121212121213}}, "FM2": {"fm10_nomask_mean_acc": 0.7280416666666666, "fm100_nomask_mean_acc": 0.49509090909090914, "pass": false}}
+null PP 6 {'no gain': 6} gain max 0.71
+null FM 252 {'no gain': 252} gain max 0.95
+null ST 140 {'no gain': 116, 'structural': 5, 'mixed': 19} gain max 1.65
+PP1: gain -0.22 [-3.72,+3.29] blimp -0.56 R2 -0.01 D3 -1.44 D4 -1.32 rest +0.04 -> no gain  tail 0.667 beyond False
+PP2: gain -0.26 [-1.52,+1.01] blimp -0.44 R2 +0.84 D3 -3.50 D4 -1.72 rest +0.57 -> no gain  tail 0.667 beyond False
+PP3: gain +0.04 [-2.69,+2.77] blimp -0.12 R2 +0.79 D3 +2.06 D4 +0.40 rest -0.53 -> no gain  tail 0.500 beyond False
+PP4: gain +1.26 [-2.16,+4.68] blimp +0.83 R2 -0.29 D3 -0.72 D4 -0.35 rest +0.76 -> mixed  tail 0.000 beyond False
+PP5: gain +0.67 [-2.37,+3.71] blimp -0.11 R2 -0.77 D3 +1.43 D4 -0.95 rest +0.03 -> no gain  tail 0.167 beyond False
+PP6: gain +0.25 [-5.71,+6.22] blimp -0.78 R2 +0.45 D3 -1.51 D4 -0.80 rest -0.12 -> no gain  tail 0.333 beyond False
+PP7: gain +0.30 [-4.99,+5.59] blimp -0.45 R2 -0.01 D3 -1.26 D4 -1.51 rest +0.04 -> no gain  tail 0.333 beyond False
+FM1: gain +1.23 [+0.25,+2.22] blimp +1.00 R2 +0.68 D3 +1.64 D4 +2.87 rest +1.17 -> mixed  tail 0.000 beyond True
+FM2 excluded
+ST1: gain -4.32 [-5.34,-3.30] blimp -3.59 R2 +0.45 D3 +1.62 D4 -2.77 rest -3.64 -> no gain  tail 1.000 beyond False
+ST2: gain -1.90 [-2.94,-0.85] blimp -1.69 R2 +0.50 D3 +1.18 D4 -2.07 rest -1.74 -> no gain  tail 1.000 beyond False
+ST3: gain -7.65 [-8.88,-6.42] blimp -5.55 R2 -0.07 D3 -2.99 D4 -3.62 rest -5.90 -> no gain  tail 1.000 beyond False
+ST4: gain -10.75 [-12.51,-8.98] blimp -7.52 R2 -0.26 D3 -9.23 D4 -4.55 rest -8.24 -> no gain  tail 1.000 beyond False
+ST5: gain -4.65 [-5.27,-4.03] blimp -4.10 R2 +0.48 D3 +2.54 D4 -2.87 rest -4.45 -> no gain  tail 1.000 beyond False
+ST6: gain -3.04 [-4.12,-1.96] blimp -2.25 R2 -0.35 D3 -1.03 D4 -2.44 rest -2.63 -> no gain  tail 1.000 beyond False
+ST7: gain -3.68 [-5.19,-2.17] blimp -3.19 R2 +0.47 D3 +4.10 D4 -4.39 rest -3.97 -> no gain  tail 1.000 beyond False
+ST8: gain -3.66 [-5.18,-2.14] blimp -3.26 R2 -0.07 D3 -1.08 D4 -3.38 rest -3.30 -> no gain  tail 1.000 beyond False
+ST9: gain -5.22 [-6.08,-4.35] blimp -4.64 R2 +0.27 D3 +3.48 D4 -3.14 rest -4.21 -> no gain  tail 1.000 beyond False
+ST10: gain -3.59 [-5.21,-1.97] blimp -2.81 R2 -0.12 D3 +0.36 D4 -3.02 rest -3.22 -> no gain  tail 1.000 beyond False
+ST11: gain -1.82 [-3.01,-0.64] blimp -0.86 R2 +0.81 D3 -0.28 D4 -2.38 rest -1.54 -> no gain  tail 1.000 beyond False
+ST12: gain -7.64 [-8.65,-6.63] blimp -6.10 R2 +0.05 D3 -0.56 D4 -5.58 rest -5.27 -> no gain  tail 1.000 beyond False
+{
+ "1_runs_on_outside_families": {
+  "families_passing_gates": [
+   "FM",
+   "PP",
+   "ST"
+  ],
+  "FM2_gate": false
+ },
+ "2_3_beyond_noise_and_class": {
+  "PP1": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "PP2": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "PP3": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "PP4": {
+   "beyond_seed_noise": false,
+   "class": "mixed"
+  },
+  "PP5": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "PP6": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "PP7": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "FM1": {
+   "beyond_seed_noise": true,
+   "class": "mixed"
+  },
+  "ST1": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST2": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST3": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST4": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST5": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST6": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST7": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST8": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST9": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST10": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST11": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  },
+  "ST12": {
+   "beyond_seed_noise": false,
+   "class": "no gain"
+  }
+ },
+ "4_ST_specificity": {
+  "n_gain_ge_1": 0,
+  "structural_among_gain_ge_1": 0,
+  "n_beyond_noise": 0,
+  "structural_among_beyond_noise": 0,
+  "classes": {
+   "no gain": 12
+  }
+ },
+ "5_PP": {
+  "PP1": {
+   "gain": -0.2171717171717121,
+   "class": "no gain",
+   "beyond": false
+  },
+  "PP2": {
+   "gain": -0.25631313131312766,
+   "class": "no gain",
+   "beyond": false
+  },
+  "PP3": {
+   "gain": 0.03914141414141555,
+   "class": "no gain",
+   "beyond": false
+  }
+ }
+}
+written <repo>\results\exposure\external\generality\analysis\generality.json

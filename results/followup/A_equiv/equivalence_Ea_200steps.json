@@ -1,0 +1,11 @@
+{
+ "scratch": "E:\\followup_scratch\\equivA_20261209_134811",
+ "max_abs_weight_diff": {
+  "tc_R_a~tc_R_b": 0.0,
+  "tc_R_a~gn_R_l0": 0.0,
+  "tc_R_a~gn_R_none": 0.0,
+  "tc_T~gn_T_l0": 0.0,
+  "tc_R_a~gn_R_lneg": 0.0006387310568243265
+ },
+ "pass": true
+}

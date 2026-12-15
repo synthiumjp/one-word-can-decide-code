@@ -1,0 +1,232 @@
+[2026-11-16 22:07:38] PHASE 1A STAGE 1 GRID: 40 runs | lambda=0.5 | commit=2969f906df1d7b432ec9152d323e2c75c6a558ff
+[2026-11-16 22:07:38]   START  50pct_baseline_seed_2101
+[2026-11-16 22:56:40]   DONE   50pct_baseline_seed_2101 : overall 66.84% (train 40.7 min, eval 8.3 min)
+[2026-11-16 22:56:40]   START  50pct_real_lambda_0.5_seed_2101
+[2026-11-17 00:37:24]   DONE   50pct_real_lambda_0.5_seed_2101 : overall 63.34% (train 92.5 min, eval 8.2 min)
+[2026-11-17 00:37:24]   START  50pct_random_lex99_lambda_0.5_seed_2101
+[2026-11-17 02:17:45]   DONE   50pct_random_lex99_lambda_0.5_seed_2101 : overall 62.05% (train 91.7 min, eval 8.6 min)
+[2026-11-17 02:17:45]   START  50pct_random_lex2026_lambda_0.5_seed_2101
+[2026-11-17 03:59:44]   DONE   50pct_random_lex2026_lambda_0.5_seed_2101 : overall 61.87% (train 93.2 min, eval 8.8 min)
+[2026-11-17 03:59:44]   START  50pct_random_lex31415_lambda_0.5_seed_2101
+[2026-11-17 05:40:56]   DONE   50pct_random_lex31415_lambda_0.5_seed_2101 : overall 61.98% (train 92.9 min, eval 8.3 min)
+[2026-11-17 05:40:56]   START  50pct_baseline_seed_2102
+[2026-11-17 06:29:47]   DONE   50pct_baseline_seed_2102 : overall 64.08% (train 40.6 min, eval 8.2 min)
+[2026-11-17 06:29:47]   START  50pct_real_lambda_0.5_seed_2102
+[2026-11-17 08:09:18]   DONE   50pct_real_lambda_0.5_seed_2102 : overall 61.74% (train 90.7 min, eval 8.8 min)
+[2026-11-17 08:09:18]   START  50pct_random_lex99_lambda_0.5_seed_2102
+[2026-11-17 09:50:55]   DONE   50pct_random_lex99_lambda_0.5_seed_2102 : overall 61.58% (train 93.3 min, eval 8.3 min)
+[2026-11-17 09:50:55]   START  50pct_random_lex2026_lambda_0.5_seed_2102
+[2026-11-17 11:29:48]   DONE   50pct_random_lex2026_lambda_0.5_seed_2102 : overall 61.30% (train 90.5 min, eval 8.4 min)
+[2026-11-17 11:29:48]   START  50pct_random_lex31415_lambda_0.5_seed_2102
+[2026-11-17 13:08:44]   DONE   50pct_random_lex31415_lambda_0.5_seed_2102 : overall 61.65% (train 90.7 min, eval 8.2 min)
+[2026-11-17 13:08:44]   START  50pct_baseline_seed_2103
+[2026-11-17 13:57:40]   DONE   50pct_baseline_seed_2103 : overall 66.51% (train 40.6 min, eval 8.3 min)
+[2026-11-17 13:57:40]   START  50pct_real_lambda_0.5_seed_2103
+[2026-11-17 15:31:49]   DONE   50pct_real_lambda_0.5_seed_2103 : overall 64.45% (train 87.3 min, eval 6.8 min)
+[2026-11-17 15:31:49]   START  50pct_random_lex99_lambda_0.5_seed_2103
+[2026-11-17 16:44:03]   DONE   50pct_random_lex99_lambda_0.5_seed_2103 : overall 66.42% (train 65.6 min, eval 6.7 min)
+[2026-11-17 16:44:03]   START  50pct_random_lex2026_lambda_0.5_seed_2103
+[2026-11-17 17:56:27]   DONE   50pct_random_lex2026_lambda_0.5_seed_2103 : overall 65.55% (train 65.7 min, eval 6.7 min)
+[2026-11-17 17:56:27]   START  50pct_random_lex31415_lambda_0.5_seed_2103
+[2026-11-17 19:08:49]   DONE   50pct_random_lex31415_lambda_0.5_seed_2103 : overall 64.61% (train 65.7 min, eval 6.7 min)
+[2026-11-17 19:08:49]   START  50pct_baseline_seed_2104
+[2026-11-17 19:55:12]   DONE   50pct_baseline_seed_2104 : overall 62.80% (train 39.7 min, eval 6.7 min)
+[2026-11-17 19:55:12]   START  50pct_real_lambda_0.5_seed_2104
+[2026-11-17 21:07:31]   DONE   50pct_real_lambda_0.5_seed_2104 : overall 62.40% (train 65.6 min, eval 6.7 min)
+[2026-11-17 21:07:32]   START  50pct_random_lex99_lambda_0.5_seed_2104
+[2026-11-17 22:41:55]   DONE   50pct_random_lex99_lambda_0.5_seed_2104 : overall 62.46% (train 86.1 min, eval 8.3 min)
+[2026-11-17 22:41:55]   START  50pct_random_lex2026_lambda_0.5_seed_2104
+[2026-11-18 00:20:51]   DONE   50pct_random_lex2026_lambda_0.5_seed_2104 : overall 62.70% (train 90.9 min, eval 8 min)
+[2026-11-18 00:20:51]   START  50pct_random_lex31415_lambda_0.5_seed_2104
+[2026-11-18 02:00:01]   DONE   50pct_random_lex31415_lambda_0.5_seed_2104 : overall 61.28% (train 90.9 min, eval 8.3 min)
+[2026-11-18 02:00:01]   START  50pct_baseline_seed_2105
+[2026-11-18 02:48:45]   DONE   50pct_baseline_seed_2105 : overall 66.94% (train 40.7 min, eval 8 min)
+[2026-11-18 02:48:45]   START  50pct_real_lambda_0.5_seed_2105
+[2026-11-18 04:29:47]   DONE   50pct_real_lambda_0.5_seed_2105 : overall 62.96% (train 92.4 min, eval 8.7 min)
+[2026-11-18 04:29:47]   START  50pct_random_lex99_lambda_0.5_seed_2105
+[2026-11-18 06:10:56]   DONE   50pct_random_lex99_lambda_0.5_seed_2105 : overall 63.62% (train 92.5 min, eval 8.6 min)
+[2026-11-18 06:10:56]   START  50pct_random_lex2026_lambda_0.5_seed_2105
+[2026-11-18 07:50:49]   DONE   50pct_random_lex2026_lambda_0.5_seed_2105 : overall 62.89% (train 91.5 min, eval 8.4 min)
+[2026-11-18 07:50:49]   START  50pct_random_lex31415_lambda_0.5_seed_2105
+[2026-11-18 09:30:25]   DONE   50pct_random_lex31415_lambda_0.5_seed_2105 : overall 64.68% (train 91.2 min, eval 8.3 min)
+[2026-11-18 09:30:25]   START  50pct_baseline_seed_2106
+[2026-11-18 10:19:14]   DONE   50pct_baseline_seed_2106 : overall 65.14% (train 40.6 min, eval 8.2 min)
+[2026-11-18 10:19:14]   START  50pct_real_lambda_0.5_seed_2106
+[2026-11-18 11:58:39]   DONE   50pct_real_lambda_0.5_seed_2106 : overall 63.49% (train 91.1 min, eval 8.3 min)
+[2026-11-18 11:58:39]   START  50pct_random_lex99_lambda_0.5_seed_2106
+[2026-11-18 13:38:33]   DONE   50pct_random_lex99_lambda_0.5_seed_2106 : overall 65.62% (train 91.3 min, eval 8.6 min)
+[2026-11-18 13:38:33]   START  50pct_random_lex2026_lambda_0.5_seed_2106
+[2026-11-18 15:18:26]   DONE   50pct_random_lex2026_lambda_0.5_seed_2106 : overall 63.47% (train 90.9 min, eval 8.9 min)
+[2026-11-18 15:18:26]   START  50pct_random_lex31415_lambda_0.5_seed_2106
+[2026-11-18 17:02:02]   DONE   50pct_random_lex31415_lambda_0.5_seed_2106 : overall 64.50% (train 95.1 min, eval 8.5 min)
+[2026-11-18 17:02:02]   START  50pct_baseline_seed_2107
+[2026-11-18 17:51:12]   DONE   50pct_baseline_seed_2107 : overall 67.01% (train 40.7 min, eval 8.4 min)
+[2026-11-18 17:51:12]   START  50pct_real_lambda_0.5_seed_2107
+[2026-11-18 19:29:39]   DONE   50pct_real_lambda_0.5_seed_2107 : overall 65.24% (train 90.4 min, eval 8 min)
+[2026-11-18 19:29:39]   START  50pct_random_lex99_lambda_0.5_seed_2107
+[2026-11-18 21:08:46]   DONE   50pct_random_lex99_lambda_0.5_seed_2107 : overall 65.55% (train 90.9 min, eval 8.3 min)
+[2026-11-18 21:08:46]   START  50pct_random_lex2026_lambda_0.5_seed_2107
+[2026-11-18 22:47:23]   DONE   50pct_random_lex2026_lambda_0.5_seed_2107 : overall 64.73% (train 90.5 min, eval 8.1 min)
+[2026-11-18 22:47:23]   START  50pct_random_lex31415_lambda_0.5_seed_2107
+[2026-11-19 00:25:41]   DONE   50pct_random_lex31415_lambda_0.5_seed_2107 : overall 65.44% (train 90.1 min, eval 8.2 min)
+[2026-11-19 00:25:41]   START  50pct_baseline_seed_2108
+[2026-11-19 01:14:42]   DONE   50pct_baseline_seed_2108 : overall 64.11% (train 40.7 min, eval 8.3 min)
+[2026-11-19 01:14:42]   START  50pct_real_lambda_0.5_seed_2108
+[2026-11-19 02:53:14]   DONE   50pct_real_lambda_0.5_seed_2108 : overall 65.07% (train 90.3 min, eval 8.2 min)
+[2026-11-19 02:53:14]   START  50pct_random_lex99_lambda_0.5_seed_2108
+[2026-11-19 04:32:11]   DONE   50pct_random_lex99_lambda_0.5_seed_2108 : overall 62.98% (train 90.6 min, eval 8.3 min)
+[2026-11-19 04:32:11]   START  50pct_random_lex2026_lambda_0.5_seed_2108
+[2026-11-19 06:10:43]   DONE   50pct_random_lex2026_lambda_0.5_seed_2108 : overall 63.70% (train 90.3 min, eval 8.2 min)
+[2026-11-19 06:10:43]   START  50pct_random_lex31415_lambda_0.5_seed_2108
+[2026-11-19 07:50:15]   DONE   50pct_random_lex31415_lambda_0.5_seed_2108 : overall 63.07% (train 91.4 min, eval 8.2 min)
+[2026-11-19 07:50:15] GRID FINISHED: done=40 skipped=0 failed=0 of 40
+[2026-11-19 10:54:29] PHASE 1A STAGE 2 GRID: 72 runs | lambda=0.5 | commit=2969f906df1d7b432ec9152d323e2c75c6a558ff
+[2026-11-19 10:54:29]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2101
+[2026-11-19 12:33:54]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2101 : overall 63.52% (train 91.2 min, eval 8.2 min)
+[2026-11-19 12:33:54]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2101
+[2026-11-19 14:13:52]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2101 : overall 63.34% (train 91.7 min, eval 8.3 min)
+[2026-11-19 14:13:52]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2101
+[2026-11-19 15:54:07]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2101 : overall 61.92% (train 92 min, eval 8.2 min)
+[2026-11-19 15:54:07]   START  50pct_category_only_lambda_0.5_seed_2101
+[2026-11-19 16:28:36]   DONE   50pct_category_only_lambda_0.5_seed_2101 : overall 65.81% (train 25.9 min, eval 8.5 min)
+[2026-11-19 16:28:36]   START  25pct_baseline_seed_2101
+[2026-11-19 16:57:30]   DONE   25pct_baseline_seed_2101 : overall 60.18% (train 20.6 min, eval 8.3 min)
+[2026-11-19 16:57:30]   START  25pct_real_lambda_0.5_seed_2101
+[2026-11-19 17:52:00]   DONE   25pct_real_lambda_0.5_seed_2101 : overall 61.73% (train 45.9 min, eval 8.6 min)
+[2026-11-19 17:52:00]   START  25pct_random_lex99_lambda_0.5_seed_2101
+[2026-11-19 18:47:26]   DONE   25pct_random_lex99_lambda_0.5_seed_2101 : overall 59.90% (train 46.7 min, eval 8.8 min)
+[2026-11-19 18:47:26]   START  25pct_random_lex2026_lambda_0.5_seed_2101
+[2026-11-19 19:41:23]   DONE   25pct_random_lex2026_lambda_0.5_seed_2101 : overall 60.31% (train 45.6 min, eval 8.3 min)
+[2026-11-19 19:41:23]   START  25pct_random_lex31415_lambda_0.5_seed_2101
+[2026-11-19 20:35:29]   DONE   25pct_random_lex31415_lambda_0.5_seed_2101 : overall 59.84% (train 45.7 min, eval 8.4 min)
+[2026-11-19 20:35:30]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2102
+[2026-11-19 22:15:15]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2102 : overall 63.11% (train 91.6 min, eval 8.2 min)
+[2026-11-19 22:15:15]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2102
+[2026-11-19 23:54:10]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2102 : overall 61.10% (train 90.7 min, eval 8.2 min)
+[2026-11-19 23:54:10]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2102
+[2026-11-20 01:33:23]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2102 : overall 60.29% (train 90.9 min, eval 8.4 min)
+[2026-11-20 01:33:23]   START  50pct_category_only_lambda_0.5_seed_2102
+[2026-11-20 02:07:26]   DONE   50pct_category_only_lambda_0.5_seed_2102 : overall 63.41% (train 25.9 min, eval 8.2 min)
+[2026-11-20 02:07:26]   START  25pct_baseline_seed_2102
+[2026-11-20 02:36:15]   DONE   25pct_baseline_seed_2102 : overall 59.11% (train 20.5 min, eval 8.3 min)
+[2026-11-20 02:36:16]   START  25pct_real_lambda_0.5_seed_2102
+[2026-11-20 03:30:12]   DONE   25pct_real_lambda_0.5_seed_2102 : overall 59.87% (train 45.7 min, eval 8.3 min)
+[2026-11-20 03:30:12]   START  25pct_random_lex99_lambda_0.5_seed_2102
+[2026-11-20 04:24:14]   DONE   25pct_random_lex99_lambda_0.5_seed_2102 : overall 57.65% (train 45.7 min, eval 8.4 min)
+[2026-11-20 04:24:14]   START  25pct_random_lex2026_lambda_0.5_seed_2102
+[2026-11-20 05:18:14]   DONE   25pct_random_lex2026_lambda_0.5_seed_2102 : overall 61.68% (train 45.7 min, eval 8.3 min)
+[2026-11-20 05:18:14]   START  25pct_random_lex31415_lambda_0.5_seed_2102
+[2026-11-20 06:12:46]   DONE   25pct_random_lex31415_lambda_0.5_seed_2102 : overall 58.83% (train 46.3 min, eval 8.2 min)
+[2026-11-20 06:12:46]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2103
+[2026-11-20 07:53:19]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2103 : overall 64.89% (train 92.2 min, eval 8.4 min)
+[2026-11-20 07:53:19]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2103
+[2026-11-20 08:28:06]   FAILED 50pct_roleperm_lex4102_lambda_0.5_seed_2103 : training (exit -1073741819, 34.8 min). See train.log
+[2026-11-20 08:28:06]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2103
+[2026-11-20 10:06:39]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2103 : overall 65.70% (train 90.7 min, eval 7.8 min)
+[2026-11-20 10:06:39]   START  50pct_category_only_lambda_0.5_seed_2103
+[2026-11-20 10:40:08]   DONE   50pct_category_only_lambda_0.5_seed_2103 : overall 68.27% (train 25.6 min, eval 7.8 min)
+[2026-11-20 10:40:08]   START  25pct_baseline_seed_2103
+[2026-11-20 11:08:58]   DONE   25pct_baseline_seed_2103 : overall 63.75% (train 20.5 min, eval 8.3 min)
+[2026-11-20 11:08:58]   START  25pct_real_lambda_0.5_seed_2103
+[2026-11-20 12:02:30]   DONE   25pct_real_lambda_0.5_seed_2103 : overall 62.15% (train 45.7 min, eval 7.9 min)
+[2026-11-20 12:02:30]   START  25pct_random_lex99_lambda_0.5_seed_2103
+[2026-11-20 12:55:48]   DONE   25pct_random_lex99_lambda_0.5_seed_2103 : overall 59.80% (train 45.3 min, eval 8 min)
+[2026-11-20 12:55:48]   START  25pct_random_lex2026_lambda_0.5_seed_2103
+[2026-11-20 13:48:45]   DONE   25pct_random_lex2026_lambda_0.5_seed_2103 : overall 60.57% (train 44.9 min, eval 8 min)
+[2026-11-20 13:48:45]   START  25pct_random_lex31415_lambda_0.5_seed_2103
+[2026-11-20 14:41:58]   DONE   25pct_random_lex31415_lambda_0.5_seed_2103 : overall 60.14% (train 45.2 min, eval 8.1 min)
+[2026-11-20 14:41:58]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2104
+[2026-11-20 16:20:27]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2104 : overall 62.83% (train 90.5 min, eval 7.9 min)
+[2026-11-20 16:20:27]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2104
+[2026-11-20 18:01:13]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2104 : overall 61.56% (train 92.1 min, eval 8.7 min)
+[2026-11-20 18:01:13]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2104
+[2026-11-20 19:15:07]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2104 : overall 61.64% (train 67.6 min, eval 6.3 min)
+[2026-11-20 19:15:07]   START  50pct_category_only_lambda_0.5_seed_2104
+[2026-11-20 19:48:24]   DONE   50pct_category_only_lambda_0.5_seed_2104 : overall 62.82% (train 25.4 min, eval 7.9 min)
+[2026-11-20 19:48:24]   START  25pct_baseline_seed_2104
+[2026-11-20 20:16:49]   DONE   25pct_baseline_seed_2104 : overall 58.87% (train 20.6 min, eval 7.8 min)
+[2026-11-20 20:16:49]   START  25pct_real_lambda_0.5_seed_2104
+[2026-11-20 21:10:43]   DONE   25pct_real_lambda_0.5_seed_2104 : overall 59.85% (train 46 min, eval 7.9 min)
+[2026-11-20 21:10:43]   START  25pct_random_lex99_lambda_0.5_seed_2104
+[2026-11-20 22:04:54]   DONE   25pct_random_lex99_lambda_0.5_seed_2104 : overall 58.50% (train 45.9 min, eval 8.3 min)
+[2026-11-20 22:04:54]   START  25pct_random_lex2026_lambda_0.5_seed_2104
+[2026-11-20 22:59:00]   DONE   25pct_random_lex2026_lambda_0.5_seed_2104 : overall 59.20% (train 45.8 min, eval 8.3 min)
+[2026-11-20 22:59:00]   START  25pct_random_lex31415_lambda_0.5_seed_2104
+[2026-11-20 23:53:03]   DONE   25pct_random_lex31415_lambda_0.5_seed_2104 : overall 57.34% (train 46.1 min, eval 7.9 min)
+[2026-11-20 23:53:04]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2105
+[2026-11-21 01:31:14]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2105 : overall 63.27% (train 90.1 min, eval 8.1 min)
+[2026-11-21 01:31:15]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2105
+[2026-11-21 03:08:53]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2105 : overall 63.94% (train 89.8 min, eval 7.9 min)
+[2026-11-21 03:08:54]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2105
+[2026-11-21 04:46:41]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2105 : overall 62.02% (train 89.8 min, eval 8 min)
+[2026-11-21 04:46:41]   START  50pct_category_only_lambda_0.5_seed_2105
+[2026-11-21 05:20:08]   DONE   50pct_category_only_lambda_0.5_seed_2105 : overall 64.86% (train 25.6 min, eval 7.9 min)
+[2026-11-21 05:20:08]   START  25pct_baseline_seed_2105
+[2026-11-21 05:48:40]   DONE   25pct_baseline_seed_2105 : overall 60.65% (train 20.5 min, eval 8 min)
+[2026-11-21 05:48:40]   START  25pct_real_lambda_0.5_seed_2105
+[2026-11-21 06:42:12]   DONE   25pct_real_lambda_0.5_seed_2105 : overall 60.95% (train 45.6 min, eval 7.9 min)
+[2026-11-21 06:42:12]   START  25pct_random_lex99_lambda_0.5_seed_2105
+[2026-11-21 07:35:33]   DONE   25pct_random_lex99_lambda_0.5_seed_2105 : overall 58.14% (train 45.4 min, eval 7.9 min)
+[2026-11-21 07:35:33]   START  25pct_random_lex2026_lambda_0.5_seed_2105
+[2026-11-21 08:28:56]   DONE   25pct_random_lex2026_lambda_0.5_seed_2105 : overall 59.60% (train 45.5 min, eval 7.9 min)
+[2026-11-21 08:28:56]   START  25pct_random_lex31415_lambda_0.5_seed_2105
+[2026-11-21 09:22:28]   DONE   25pct_random_lex31415_lambda_0.5_seed_2105 : overall 58.83% (train 45.7 min, eval 7.9 min)
+[2026-11-21 09:22:28]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2106
+[2026-11-21 11:00:42]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2106 : overall 64.57% (train 90.5 min, eval 7.8 min)
+[2026-11-21 11:00:42]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2106
+[2026-11-21 12:03:11] PHASE 1A STAGE 2 GRID: 72 runs | lambda=0.5 | commit=2969f906df1d7b432ec9152d323e2c75c6a558ff
+[2026-11-21 12:03:11]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2103
+[2026-11-21 13:42:06]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2103 : overall 67.20% (train 90.9 min, eval 8 min)
+[2026-11-21 13:42:06]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2106
+[2026-11-21 15:20:38]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2106 : overall 64.45% (train 90.7 min, eval 7.8 min)
+[2026-11-21 15:20:38]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2106
+[2026-11-21 16:59:00]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2106 : overall 63.81% (train 89.7 min, eval 8.6 min)
+[2026-11-21 16:59:00]   START  50pct_category_only_lambda_0.5_seed_2106
+[2026-11-21 17:34:21]   DONE   50pct_category_only_lambda_0.5_seed_2106 : overall 65.60% (train 26.6 min, eval 8.7 min)
+[2026-11-21 17:34:21]   START  25pct_baseline_seed_2106
+[2026-11-21 18:03:35]   DONE   25pct_baseline_seed_2106 : overall 59.31% (train 20.7 min, eval 8.5 min)
+[2026-11-21 18:03:35]   START  25pct_real_lambda_0.5_seed_2106
+[2026-11-21 18:58:40]   DONE   25pct_real_lambda_0.5_seed_2106 : overall 60.28% (train 46.6 min, eval 8.4 min)
+[2026-11-21 18:58:40]   START  25pct_random_lex99_lambda_0.5_seed_2106
+[2026-11-21 19:53:27]   DONE   25pct_random_lex99_lambda_0.5_seed_2106 : overall 61.26% (train 46.5 min, eval 8.3 min)
+[2026-11-21 19:53:27]   START  25pct_random_lex2026_lambda_0.5_seed_2106
+[2026-11-21 20:46:05]   DONE   25pct_random_lex2026_lambda_0.5_seed_2106 : overall 60.58% (train 44.7 min, eval 7.9 min)
+[2026-11-21 20:46:05]   START  25pct_random_lex31415_lambda_0.5_seed_2106
+[2026-11-21 21:39:55]   DONE   25pct_random_lex31415_lambda_0.5_seed_2106 : overall 59.42% (train 45.7 min, eval 8.1 min)
+[2026-11-21 21:39:55]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2107
+[2026-11-21 23:19:24]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2107 : overall 64.05% (train 91.5 min, eval 8 min)
+[2026-11-21 23:19:24]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2107
+[2026-11-22 00:57:34]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2107 : overall 66.33% (train 90.1 min, eval 8.1 min)
+[2026-11-22 00:57:34]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2107
+[2026-11-22 02:35:30]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2107 : overall 63.87% (train 90 min, eval 7.9 min)
+[2026-11-22 02:35:30]   START  50pct_category_only_lambda_0.5_seed_2107
+[2026-11-22 03:09:04]   DONE   50pct_category_only_lambda_0.5_seed_2107 : overall 67.37% (train 25.7 min, eval 7.9 min)
+[2026-11-22 03:09:04]   START  25pct_baseline_seed_2107
+[2026-11-22 03:37:25]   DONE   25pct_baseline_seed_2107 : overall 59.16% (train 20.5 min, eval 7.9 min)
+[2026-11-22 03:37:25]   START  25pct_real_lambda_0.5_seed_2107
+[2026-11-22 04:29:51]   DONE   25pct_real_lambda_0.5_seed_2107 : overall 59.06% (train 44.6 min, eval 7.9 min)
+[2026-11-22 04:29:51]   START  25pct_random_lex99_lambda_0.5_seed_2107
+[2026-11-22 05:22:12]   DONE   25pct_random_lex99_lambda_0.5_seed_2107 : overall 58.86% (train 44.5 min, eval 7.9 min)
+[2026-11-22 05:22:12]   START  25pct_random_lex2026_lambda_0.5_seed_2107
+[2026-11-22 06:14:44]   DONE   25pct_random_lex2026_lambda_0.5_seed_2107 : overall 60.57% (train 44.5 min, eval 8.1 min)
+[2026-11-22 06:14:44]   START  25pct_random_lex31415_lambda_0.5_seed_2107
+[2026-11-22 07:07:11]   DONE   25pct_random_lex31415_lambda_0.5_seed_2107 : overall 60.17% (train 44.6 min, eval 7.8 min)
+[2026-11-22 07:07:11]   START  50pct_roleperm_lex4101_lambda_0.5_seed_2108
+[2026-11-22 08:44:49]   DONE   50pct_roleperm_lex4101_lambda_0.5_seed_2108 : overall 63.91% (train 89.9 min, eval 7.8 min)
+[2026-11-22 08:44:49]   START  50pct_roleperm_lex4102_lambda_0.5_seed_2108
+[2026-11-22 10:23:23]   DONE   50pct_roleperm_lex4102_lambda_0.5_seed_2108 : overall 63.34% (train 90.7 min, eval 7.9 min)
+[2026-11-22 10:23:23]   START  50pct_roleperm_lex4103_lambda_0.5_seed_2108
+[2026-11-22 12:01:29]   DONE   50pct_roleperm_lex4103_lambda_0.5_seed_2108 : overall 64.81% (train 90.2 min, eval 7.9 min)
+[2026-11-22 12:01:29]   START  50pct_category_only_lambda_0.5_seed_2108
+[2026-11-22 12:35:21]   DONE   50pct_category_only_lambda_0.5_seed_2108 : overall 64.63% (train 25.9 min, eval 8 min)
+[2026-11-22 12:35:21]   START  25pct_baseline_seed_2108
+[2026-11-22 13:04:08]   DONE   25pct_baseline_seed_2108 : overall 60.54% (train 20.8 min, eval 8 min)
+[2026-11-22 13:04:08]   START  25pct_real_lambda_0.5_seed_2108
+[2026-11-22 13:58:38]   DONE   25pct_real_lambda_0.5_seed_2108 : overall 57.62% (train 46.5 min, eval 8 min)
+[2026-11-22 13:58:38]   START  25pct_random_lex99_lambda_0.5_seed_2108
+[2026-11-22 14:53:03]   DONE   25pct_random_lex99_lambda_0.5_seed_2108 : overall 58.81% (train 46.5 min, eval 8 min)
+[2026-11-22 14:53:03]   START  25pct_random_lex2026_lambda_0.5_seed_2108
+[2026-11-22 15:47:10]   DONE   25pct_random_lex2026_lambda_0.5_seed_2108 : overall 58.92% (train 46.1 min, eval 8 min)
+[2026-11-22 15:47:10]   START  25pct_random_lex31415_lambda_0.5_seed_2108
+[2026-11-22 16:41:22]   DONE   25pct_random_lex31415_lambda_0.5_seed_2108 : overall 58.79% (train 45.8 min, eval 8.4 min)
+[2026-11-22 16:41:22] GRID FINISHED: done=27 skipped=45 failed=0 of 72

@@ -1,0 +1,67 @@
+{
+  "H1_filler_real_gt_random": {
+    "n_seeds": 8,
+    "mean_diff_pp": 8.234374999999996,
+    "ci95_lo": 3.833072916666666,
+    "ci95_hi": 12.233437499999997,
+    "d_z": 1.2866007023726478,
+    "t": 3.6390563253082973,
+    "p_t": 0.004148739208003295,
+    "p_wilcoxon": 0.01953125,
+    "run_level_cohens_d": 1.341625625915007,
+    "enough_seeds": true,
+    "supported": true,
+    "ci_excludes_original_estimate": false
+  },
+  "H2a_agreement_subject_verb_real_lt_baseline": {
+    "n_seeds": 8,
+    "mean_diff_pp": -2.3,
+    "ci95_lo": -2.9531249999999964,
+    "ci95_hi": -1.7093750000000032,
+    "d_z": -2.3941430331041986,
+    "t": -6.771659095354032,
+    "p_t": 0.00012991165475430562,
+    "p_wilcoxon": 0.00390625,
+    "p_holm": 0.0005196466190172225
+  },
+  "H2b_agreement_subject_verb_real_equiv_random": {
+    "n_seeds": 8,
+    "mean_diff_pp": -0.1369791666666691,
+    "ci90_lo": -0.4583333333333339,
+    "ci90_hi": 0.16249999999999787,
+    "margin_pp": 3.0,
+    "p_tost": 1.0075541087393345e-06,
+    "p_holm": 5.037770543696673e-06
+  },
+  "H2a_agreement_determiner_noun_real_lt_baseline": {
+    "n_seeds": 8,
+    "mean_diff_pp": -5.5093749999999995,
+    "ci95_lo": -7.368749999999996,
+    "ci95_hi": -3.3311718749999986,
+    "d_z": -1.7372155130804774,
+    "t": -4.913587478726692,
+    "p_t": 0.0008630961188317086,
+    "p_wilcoxon": 0.0078125,
+    "p_holm": 0.002589288356495126
+  },
+  "H2b_agreement_determiner_noun_real_equiv_random": {
+    "n_seeds": 8,
+    "mean_diff_pp": 1.2229166666666673,
+    "ci90_lo": -0.07395833333333357,
+    "ci90_hi": 2.5385416666666663,
+    "margin_pp": 3.0,
+    "p_tost": 0.038039741320508844,
+    "p_holm": 0.061189784371298725
+  },
+  "H3_filler_real_gt_baseline": {
+    "n_seeds": 8,
+    "mean_diff_pp": 8.471875,
+    "ci95_lo": 0.90625,
+    "ci95_hi": 15.125156250000003,
+    "d_z": 0.7875653008809954,
+    "t": 2.227571059520702,
+    "p_t": 0.030594892185649362,
+    "p_wilcoxon": 0.0546875,
+    "p_holm": 0.061189784371298725
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "sf_ip_babylm_1",
+  "model_id": "omarmomen/sf_ip_babylm_1",
+  "revision": "31181e7ddf36eeebfc7c4a25693452973b34f970",
+  "model_dir": "C:\\Users\\anon\\AppData\\Local\\sf_models\\sf_ip_babylm_1",
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 16000,
+    "mask_token": "<mask>",
+    "mask_token_id": 4,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "adds_special": "tok(s) -> ['<s>', 'look']..."
+  },
+  "load_info": {
+    "loader": "custom:structformer_in_parser.StructFormer_In_ParserModel",
+    "missing": [],
+    "unexpected": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.7677272727272727,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.8561538461538462,
+    "blimp": 0.6819402985074627
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.8529782608695653,
+    "blimp": 0.6819402985074627
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

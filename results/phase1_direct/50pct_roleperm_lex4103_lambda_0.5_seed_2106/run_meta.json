@@ -1,0 +1,10 @@
+﻿{
+    "condition":  "role_permuted_grammar",
+    "lexicon_id":  "4103",
+    "data_frac":  50,
+    "lambda":  0.5,
+    "seed":  2106,
+    "max_steps":  50000,
+    "git_commit":  "2969f906df1d7b432ec9152d323e2c75c6a558ff",
+    "started":  "2026-11-21T15:20:38"
+}

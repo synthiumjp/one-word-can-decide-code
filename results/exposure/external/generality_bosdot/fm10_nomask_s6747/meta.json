@@ -1,0 +1,66 @@
+{
+  "name": "fm10_nomask_s6747",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 14,
+    "bos_token": ".",
+    "tokenizer_adds_special": [
+      "the",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.7428787878787879,
+      "per_bench_pairs": {
+        "zorro": 0.8309230769230769,
+        "blimp": 0.6574626865671642
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.8148043478260868,
+        "blimp": 0.6574626865671641
+      }
+    }
+  },
+  "model_id": "fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892218_s6747",
+  "revision": "8342b213ee59683ce0b2373735e0208ac24d0a47",
+  "model_dir": "E:\\hf_generality\\local\\fmtmodels__out-babylm_full_bpe_8k-6x6-nomask-6892218_s6747",
+  "tokenizer_dir": "<repo>\\exposure\\external\\tokenizers\\fmt_babylm_full_bpe_8k",
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 8000,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0
+    ],
+    "adds_special": "tok(s) -> ['look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "fmt:modeling_fleetingmemorytransformers.GPT (targets=input_ids for full logits)",
+    "wm_mask": false,
+    "missing_buffers": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.7589015151515152,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.8414615384615385,
+    "blimp": 0.6788059701492537
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.8267173913043477,
+    "blimp": 0.6788059701492538
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

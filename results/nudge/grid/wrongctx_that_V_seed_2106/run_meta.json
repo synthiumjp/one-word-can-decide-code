@@ -1,0 +1,8 @@
+﻿{
+    "arm":  "wrongctx_that_V",
+    "seed":  2106,
+    "nudge_spec":  "that:0.003:V",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "d6c25d75bdc40b7f5a2f4c69aafc9568907052b8",
+    "started":  "2026-12-06T05:43:11"
+}

@@ -1,0 +1,556 @@
+{
+  "plan": "exposure/external/AUDIT_PLAN.md",
+  "choices": [
+    "c1 exchange direction: primary = forward only (B's margin with P's critical term; as P1). Reverse (P's margin with B's",
+    "critical, sign flipped) and their mean are reported as d_acc_exchange_reverse / _sym, not used for A1.",
+    "c2 overall gain = pooled over all 26,400 pairs (not paradigm-mean), mean over seeds, in points. Paradigm-mean also given.",
+    "c3 critical-token / other classes: text-level classes of paradigm_index.csv (same as analyze_exposure.py), not re-derived",
+    "per tokenizer. D4 uses the token-level tie share (>= 0.99) per tokenizer.",
+    "c4 D3 CI: t-interval over seeds of the per-seed D3 if >= 3 seed pairs, else t-interval over paradigms.",
+    "A2 = D3 > 0 and CI lower bound > 0.",
+    "c5 A3 and the structural criterion use the rest-scored gain (not SLOR). SLOR gain is reported.",
+    "c6 R2 is NaN if < 3 paradigms in the set; A1 then fails. D4 NaN (no order-only paradigms) -> that criterion fails.",
+    "c7 unigram accuracy per paradigm: mean(u>0) + 0.5*mean(u==0), u = sum log-unigram of good - bad (all tokens).",
+    "c8 P and B must share token ids for every sentence (same tokenizer); otherwise the pair is refused."
+  ],
+  "pairs": {
+    "M1": {
+      "name": "M1",
+      "n_seeds": 1,
+      "P": [
+        "structformer_s1_final_with_pos"
+      ],
+      "B": [
+        "transformer_base_final_2"
+      ],
+      "D1": {
+        "overall_all_points": 4.935606060606068,
+        "blimp_points": 3.5074626865671643,
+        "zorro_points": 6.407692307692314,
+        "paradigm_mean_points": 4.143888888888888,
+        "acc_P": 0.7561742424242425,
+        "acc_B": 0.7068181818181818,
+        "per_seed_gain_all": [
+          4.935606060606068
+        ]
+      },
+      "D2": {
+        "r2_critical_forward": 0.03759237109295732,
+        "r2_all_forward": 0.033541156203891975,
+        "r2_critical_reverse": 0.07226629192413725,
+        "r2_all_reverse": 0.02180880901194382,
+        "r2_critical_sym": 0.07558115084707528,
+        "r2_all_sym": 0.05086303403837911,
+        "n_critical_paradigms": 20,
+        "r2_critical_forward_by_seed": [
+          0.03759237109295732
+        ]
+      },
+      "D3": {
+        "n_decided_paradigms": 17,
+        "n_toward_unigram": 12,
+        "mean": 0.04544117647058822,
+        "mean_points": 4.5441176470588225,
+        "ci_paradigms": [
+          -0.0028467449580080392,
+          0.09372909789918449
+        ],
+        "per_seed": [
+          0.04544117647058822
+        ],
+        "ci_seeds": null,
+        "ci_used": "paradigms",
+        "ci": [
+          -0.0028467449580080392,
+          0.09372909789918449
+        ]
+      },
+      "D4": {
+        "n_paradigms": 10,
+        "mean_points": 7.23,
+        "paradigms": [
+          "blimp/adjunct_island",
+          "blimp/complex_NP_island",
+          "blimp/coordinate_structure_constraint_complex_left_branch",
+          "blimp/ellipsis_n_bar_1",
+          "blimp/left_branch_island_simple_question",
+          "blimp/principle_A_reconstruction",
+          "blimp/sentential_negation_npi_scope",
+          "blimp/sentential_subject_island",
+          "zorro/ellipsis-n_bar",
+          "zorro/island-effects-adjunct_island"
+        ]
+      },
+      "D5": {
+        "rest_gain_points": 3.2499999999999973,
+        "slor_gain_points": 6.121212121212116,
+        "raw_gain_points": 4.935606060606068,
+        "slor_paradigm_mean_points": 5.3661111111111115,
+        "rest_paradigm_mean_points": 2.411666666666667
+      },
+      "A1": false,
+      "A2": false,
+      "A3": false,
+      "structural_criterion": true,
+      "class": "structural",
+      "n_freq_decided": 17,
+      "n_token_tie_pairs": 3039,
+      "unigram_table": "<repo>\\results\\exposure\\external\\unigram\\momen2023.npz",
+      "tokenizer": "omarmomen/transformer_base_final_2"
+    },
+    "M2": {
+      "name": "M2",
+      "n_seeds": 1,
+      "P": [
+        "structformer_s2_final_with_pos"
+      ],
+      "B": [
+        "transformer_base_final_2"
+      ],
+      "D1": {
+        "overall_all_points": -1.1553030303030232,
+        "blimp_points": -0.3805970149253657,
+        "zorro_points": -1.9538461538461505,
+        "paradigm_mean_points": -1.0127777777777784,
+        "acc_P": 0.6952651515151516,
+        "acc_B": 0.7068181818181818,
+        "per_seed_gain_all": [
+          -1.1553030303030232
+        ]
+      },
+      "D2": {
+        "r2_critical_forward": -0.47039655879506226,
+        "r2_all_forward": 0.1755442118383318,
+        "r2_critical_reverse": -0.27256749788689416,
+        "r2_all_reverse": 0.22597845063403366,
+        "r2_critical_sym": -0.33037725049597566,
+        "r2_all_sym": 0.22512106353845918,
+        "n_critical_paradigms": 20,
+        "r2_critical_forward_by_seed": [
+          -0.47039655879506226
+        ]
+      },
+      "D3": {
+        "n_decided_paradigms": 17,
+        "n_toward_unigram": 14,
+        "mean": 0.04749999999999997,
+        "mean_points": 4.749999999999997,
+        "ci_paradigms": [
+          0.020714674926055995,
+          0.07428532507394395
+        ],
+        "per_seed": [
+          0.04749999999999997
+        ],
+        "ci_seeds": null,
+        "ci_used": "paradigms",
+        "ci": [
+          0.020714674926055995,
+          0.07428532507394395
+        ]
+      },
+      "D4": {
+        "n_paradigms": 10,
+        "mean_points": -4.290000000000001,
+        "paradigms": [
+          "blimp/adjunct_island",
+          "blimp/complex_NP_island",
+          "blimp/coordinate_structure_constraint_complex_left_branch",
+          "blimp/ellipsis_n_bar_1",
+          "blimp/left_branch_island_simple_question",
+          "blimp/principle_A_reconstruction",
+          "blimp/sentential_negation_npi_scope",
+          "blimp/sentential_subject_island",
+          "zorro/ellipsis-n_bar",
+          "zorro/island-effects-adjunct_island"
+        ]
+      },
+      "D5": {
+        "rest_gain_points": -2.011363636363639,
+        "slor_gain_points": -0.3219696969697039,
+        "raw_gain_points": -1.1553030303030232,
+        "slor_paradigm_mean_points": -0.10222222222222221,
+        "rest_paradigm_mean_points": -2.086666666666667
+      },
+      "A1": false,
+      "A2": true,
+      "A3": true,
+      "structural_criterion": false,
+      "class": "no gain",
+      "n_freq_decided": 17,
+      "n_token_tie_pairs": 3039,
+      "unigram_table": "<repo>\\results\\exposure\\external\\unigram\\momen2023.npz",
+      "tokenizer": "omarmomen/transformer_base_final_2"
+    },
+    "M3": {
+      "name": "M3",
+      "n_seeds": 1,
+      "P": [
+        "sf_babylm_1"
+      ],
+      "B": [
+        "tf_babylm_1"
+      ],
+      "D1": {
+        "overall_all_points": -0.575757575757585,
+        "blimp_points": 0.08208955223880654,
+        "zorro_points": -1.2538461538461498,
+        "paradigm_mean_points": -0.4494444444444435,
+        "acc_P": 0.7744696969696969,
+        "acc_B": 0.7802272727272728,
+        "per_seed_gain_all": [
+          -0.575757575757585
+        ]
+      },
+      "D2": {
+        "r2_critical_forward": 0.42751288378148466,
+        "r2_all_forward": 0.31471222721634196,
+        "r2_critical_reverse": 0.364486779243666,
+        "r2_all_reverse": 0.2485410883994995,
+        "r2_critical_sym": 0.41502619445833056,
+        "r2_all_sym": 0.30732697535218945,
+        "n_critical_paradigms": 20,
+        "r2_critical_forward_by_seed": [
+          0.42751288378148466
+        ]
+      },
+      "D3": {
+        "n_decided_paradigms": 16,
+        "n_toward_unigram": 6,
+        "mean": 0.011843750000000023,
+        "mean_points": 1.1843750000000022,
+        "ci_paradigms": [
+          -0.019814094054622623,
+          0.043501594054622665
+        ],
+        "per_seed": [
+          0.011843750000000023
+        ],
+        "ci_seeds": null,
+        "ci_used": "paradigms",
+        "ci": [
+          -0.019814094054622623,
+          0.043501594054622665
+        ]
+      },
+      "D4": {
+        "n_paradigms": 10,
+        "mean_points": 0.2199999999999996,
+        "paradigms": [
+          "blimp/adjunct_island",
+          "blimp/complex_NP_island",
+          "blimp/coordinate_structure_constraint_complex_left_branch",
+          "blimp/ellipsis_n_bar_1",
+          "blimp/left_branch_island_simple_question",
+          "blimp/principle_A_reconstruction",
+          "blimp/sentential_negation_npi_scope",
+          "blimp/sentential_subject_island",
+          "zorro/ellipsis-n_bar",
+          "zorro/island-effects-adjunct_island"
+        ]
+      },
+      "D5": {
+        "rest_gain_points": 0.24999999999999467,
+        "slor_gain_points": -0.45833333333333837,
+        "raw_gain_points": -0.575757575757585,
+        "slor_paradigm_mean_points": -0.3288888888888889,
+        "rest_paradigm_mean_points": -0.16833333333333386
+      },
+      "A1": false,
+      "A2": false,
+      "A3": false,
+      "structural_criterion": true,
+      "class": "no gain",
+      "n_freq_decided": 16,
+      "n_token_tie_pairs": 3040,
+      "unigram_table": "<repo>\\results\\exposure\\external\\unigram\\momen2024.npz",
+      "tokenizer": "omarmomen/tf_babylm_1"
+    },
+    "M4": {
+      "name": "M4",
+      "n_seeds": 1,
+      "P": [
+        "sf_ip_babylm_1"
+      ],
+      "B": [
+        "tf_babylm_1"
+      ],
+      "D1": {
+        "overall_all_points": -1.2500000000000067,
+        "blimp_points": 0.3955223880597103,
+        "zorro_points": -2.946153846153843,
+        "paradigm_mean_points": -0.5599999999999999,
+        "acc_P": 0.7677272727272727,
+        "acc_B": 0.7802272727272728,
+        "per_seed_gain_all": [
+          -1.2500000000000067
+        ]
+      },
+      "D2": {
+        "r2_critical_forward": 0.34811586530280425,
+        "r2_all_forward": 0.33872546770870715,
+        "r2_critical_reverse": 0.6662157419312142,
+        "r2_all_reverse": 0.4438054921888682,
+        "r2_critical_sym": 0.5358258422119911,
+        "r2_all_sym": 0.4236421681728707,
+        "n_critical_paradigms": 20,
+        "r2_critical_forward_by_seed": [
+          0.34811586530280425
+        ]
+      },
+      "D3": {
+        "n_decided_paradigms": 16,
+        "n_toward_unigram": 5,
+        "mean": -0.017562499999999995,
+        "mean_points": -1.7562499999999994,
+        "ci_paradigms": [
+          -0.04877627218432382,
+          0.013651272184323833
+        ],
+        "per_seed": [
+          -0.017562499999999995
+        ],
+        "ci_seeds": null,
+        "ci_used": "paradigms",
+        "ci": [
+          -0.04877627218432382,
+          0.013651272184323833
+        ]
+      },
+      "D4": {
+        "n_paradigms": 10,
+        "mean_points": 0.6199999999999978,
+        "paradigms": [
+          "blimp/adjunct_island",
+          "blimp/complex_NP_island",
+          "blimp/coordinate_structure_constraint_complex_left_branch",
+          "blimp/ellipsis_n_bar_1",
+          "blimp/left_branch_island_simple_question",
+          "blimp/principle_A_reconstruction",
+          "blimp/sentential_negation_npi_scope",
+          "blimp/sentential_subject_island",
+          "zorro/ellipsis-n_bar",
+          "zorro/island-effects-adjunct_island"
+        ]
+      },
+      "D5": {
+        "rest_gain_points": -1.5113636363636385,
+        "slor_gain_points": -1.9545454545454533,
+        "raw_gain_points": -1.2500000000000067,
+        "slor_paradigm_mean_points": -1.063333333333333,
+        "rest_paradigm_mean_points": -0.1633333333333341
+      },
+      "A1": false,
+      "A2": false,
+      "A3": true,
+      "structural_criterion": false,
+      "class": "no gain",
+      "n_freq_decided": 16,
+      "n_token_tie_pairs": 3040,
+      "unigram_table": "<repo>\\results\\exposure\\external\\unigram\\momen2024.npz",
+      "tokenizer": "omarmomen/tf_babylm_1"
+    },
+    "Y1": {
+      "name": "Y1",
+      "n_seeds": 3,
+      "P": [
+        "linear_dyck_chunk_0",
+        "linear_dyck_chunk_96",
+        "linear_dyck_chunk_128"
+      ],
+      "B": [
+        "linear_only_chunk_0",
+        "linear_only_chunk_96",
+        "linear_only_chunk_128"
+      ],
+      "D1": {
+        "overall_all_points": -0.6780303030303009,
+        "blimp_points": 0.9079601990049757,
+        "zorro_points": -2.312820512820512,
+        "paradigm_mean_points": 0.966111111111111,
+        "acc_P": 0.5337626262626263,
+        "acc_B": 0.5405429292929292,
+        "per_seed_gain_all": [
+          -4.821969696969697,
+          1.799242424242431,
+          0.9886363636363638
+        ]
+      },
+      "D2": {
+        "r2_critical_forward": -0.06867173479513422,
+        "r2_all_forward": 0.019061241506783122,
+        "r2_critical_reverse": -0.1583555354443229,
+        "r2_all_reverse": -0.024911145495133624,
+        "r2_critical_sym": -0.10803502415189259,
+        "r2_all_sym": 0.008145957222777334,
+        "n_critical_paradigms": 20,
+        "r2_critical_forward_by_seed": [
+          0.24260197865838828,
+          -0.10768302493819593,
+          -0.5142422037042662
+        ]
+      },
+      "D3": {
+        "n_decided_paradigms": 16,
+        "n_toward_unigram": 4,
+        "mean": -0.12634375,
+        "mean_points": -12.634375,
+        "ci_paradigms": [
+          -0.24162647204152896,
+          -0.011061027958471054
+        ],
+        "per_seed": [
+          -0.17071875,
+          -0.09571874999999999,
+          -0.11259374999999999
+        ],
+        "ci_seeds": [
+          -0.22408271176774078,
+          -0.02860478823225923
+        ],
+        "ci_used": "seeds",
+        "ci": [
+          -0.22408271176774078,
+          -0.02860478823225923
+        ]
+      },
+      "D4": {
+        "n_paradigms": 10,
+        "mean_points": 3.7299999999999978,
+        "paradigms": [
+          "blimp/adjunct_island",
+          "blimp/complex_NP_island",
+          "blimp/coordinate_structure_constraint_complex_left_branch",
+          "blimp/ellipsis_n_bar_1",
+          "blimp/left_branch_island_simple_question",
+          "blimp/principle_A_reconstruction",
+          "blimp/sentential_negation_npi_scope",
+          "blimp/sentential_subject_island",
+          "zorro/ellipsis-n_bar",
+          "zorro/island-effects-adjunct_island"
+        ]
+      },
+      "D5": {
+        "rest_gain_points": 1.5353535353535357,
+        "slor_gain_points": 2.681818181818185,
+        "raw_gain_points": -0.6780303030303009,
+        "slor_paradigm_mean_points": 3.6144444444444437,
+        "rest_paradigm_mean_points": 2.7874074074074064
+      },
+      "A1": false,
+      "A2": false,
+      "A3": false,
+      "structural_criterion": true,
+      "class": "no gain",
+      "n_freq_decided": 16,
+      "n_token_tie_pairs": 3039,
+      "unigram_table": "<repo>\\results\\exposure\\external\\unigram\\yang.npz",
+      "tokenizer": "xiulinyang/linear_only_chunk_0"
+    },
+    "Y2": {
+      "name": "Y2",
+      "n_seeds": 2,
+      "P": [
+        "TPT_10Mf_96",
+        "TPT_10Mf_128"
+      ],
+      "B": [
+        "linear_only_96",
+        "linear_only_128"
+      ],
+      "D1": {
+        "overall_all_points": 22.602272727272727,
+        "blimp_points": 13.660447761194028,
+        "zorro_points": 31.819230769230767,
+        "paradigm_mean_points": 17.384166666666665,
+        "acc_P": 0.7684280303030303,
+        "acc_B": 0.5424053030303031,
+        "per_seed_gain_all": [
+          23.553030303030297,
+          21.651515151515156
+        ]
+      },
+      "D2": {
+        "r2_critical_forward": -0.18045840670784408,
+        "r2_all_forward": -0.08242627613682618,
+        "r2_critical_reverse": -0.45913516999217374,
+        "r2_all_reverse": -0.27488902888445477,
+        "r2_critical_sym": -0.24778680396266473,
+        "r2_all_sym": -0.1363012043284617,
+        "n_critical_paradigms": 20,
+        "r2_critical_forward_by_seed": [
+          -0.14853658050430796,
+          0.07943754772675815
+        ]
+      },
+      "D3": {
+        "n_decided_paradigms": 16,
+        "n_toward_unigram": 9,
+        "mean": 0.09920312499999999,
+        "mean_points": 9.9203125,
+        "ci_paradigms": [
+          -0.008191046866449253,
+          0.20659729686644923
+        ],
+        "per_seed": [
+          0.08274999999999999,
+          0.11565625
+        ],
+        "ci_seeds": null,
+        "ci_used": "paradigms",
+        "ci": [
+          -0.008191046866449253,
+          0.20659729686644923
+        ]
+      },
+      "D4": {
+        "n_paradigms": 10,
+        "mean_points": 12.465000000000002,
+        "paradigms": [
+          "blimp/adjunct_island",
+          "blimp/complex_NP_island",
+          "blimp/coordinate_structure_constraint_complex_left_branch",
+          "blimp/ellipsis_n_bar_1",
+          "blimp/left_branch_island_simple_question",
+          "blimp/principle_A_reconstruction",
+          "blimp/sentential_negation_npi_scope",
+          "blimp/sentential_subject_island",
+          "zorro/ellipsis-n_bar",
+          "zorro/island-effects-adjunct_island"
+        ]
+      },
+      "D5": {
+        "rest_gain_points": 18.549242424242422,
+        "slor_gain_points": 23.32575757575757,
+        "raw_gain_points": 22.602272727272727,
+        "slor_paradigm_mean_points": 17.624444444444446,
+        "rest_paradigm_mean_points": 13.77972222222222
+      },
+      "A1": false,
+      "A2": false,
+      "A3": false,
+      "structural_criterion": true,
+      "class": "structural",
+      "n_freq_decided": 16,
+      "n_token_tie_pairs": 3039,
+      "unigram_table": "<repo>\\results\\exposure\\external\\unigram\\yang.npz",
+      "tokenizer": "xiulinyang/linear_only_chunk_0"
+    },
+    "Mita_Dyck": {
+      "name": "Mita_Dyck",
+      "status": "excluded (AUDIT_DEVIATIONS D3)"
+    },
+    "Mita_MPstruct": {
+      "name": "Mita_MPstruct",
+      "status": "excluded (AUDIT_DEVIATIONS D3)"
+    },
+    "Mita_BCC": {
+      "name": "Mita_BCC",
+      "status": "excluded (AUDIT_DEVIATIONS D3)"
+    },
+    "PC_targeted_vs_random": {
+      "name": "PC_targeted_vs_random",
+      "status": "excluded; replaced by nudge-study arms (AUDIT_DEVIATIONS D4)"
+    }
+  }
+}

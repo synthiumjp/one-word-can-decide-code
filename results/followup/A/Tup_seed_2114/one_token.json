@@ -1,0 +1,29 @@
+{
+  "run": "Tup_seed_2114",
+  "object": {
+    "n_pairs": 2000,
+    "one_token_term": 2.029096742153168,
+    "that_logprob": -4.708568188071251,
+    "wh_logprob": -6.737664930224419,
+    "margin": 2.4102553780227898,
+    "rest_of_margin": 0.38115863586962223,
+    "accuracy": 0.8415,
+    "wh_word": "what",
+    "paradigm": "filler-gap-wh_question_object",
+    "official_accuracy": 0.8415
+  },
+  "subject": {
+    "n_pairs": 2000,
+    "one_token_term": 4.674682496309281,
+    "that_logprob": -3.248958993911743,
+    "wh_logprob": -7.923641490221024,
+    "margin": 4.832057833641768,
+    "rest_of_margin": 0.1573753373324871,
+    "accuracy": 0.9855,
+    "wh_word": "who",
+    "paradigm": "filler-gap-wh_question_subject",
+    "official_accuracy": 0.9855
+  },
+  "max_accuracy_difference_from_zorro_eval": 0.0,
+  "matches_zorro_eval": true
+}

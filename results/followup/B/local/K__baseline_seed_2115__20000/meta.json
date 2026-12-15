@@ -1,0 +1,11 @@
+{
+  "name": "K__baseline_seed_2115__20000",
+  "model_dir": "<repo>\\results\\nudge\\grid\\baseline_seed_2115\\checkpoint-20000",
+  "items_sha256": "dde361f2448951cc49777884c631e1f9eb6091d9d2bda0f9074b4dfaaecb3c22",
+  "n_pairs": 8000,
+  "check": {
+    "done": false
+  },
+  "device": "cuda",
+  "seconds": 32.3
+}

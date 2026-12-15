@@ -1,0 +1,73 @@
+{
+  "name": "causal_benchtuned_high_seed_2101",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 2,
+    "bos_token": "[CLS]",
+    "tokenizer_adds_special": [
+      "[CLS]",
+      "[UNK]",
+      "he",
+      "cat",
+      "sat",
+      ".",
+      "[SEP]"
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.6835227272727272,
+      "per_bench_pairs": {
+        "zorro": 0.7807692307692308,
+        "blimp": 0.5891791044776119
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.752304347826087,
+        "blimp": 0.589179104477612
+      }
+    }
+  },
+  "model_id": null,
+  "revision": null,
+  "model_dir": "<repo>\\results\\nudge\\causal\\causal_benchtuned_high_seed_2101\\final_model",
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 8002,
+    "mask_token": "[MASK]",
+    "mask_token_id": 4,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8000,
+      8001
+    ],
+    "adds_special": "tok(s) -> ['look', 'at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "gpt2"
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.6834469696969697,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.7705384615384615,
+    "blimp": 0.598955223880597
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.7407391304347826,
+    "blimp": 0.5989552238805971
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

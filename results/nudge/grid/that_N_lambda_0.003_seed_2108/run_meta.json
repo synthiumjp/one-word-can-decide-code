@@ -1,0 +1,8 @@
+﻿{
+    "arm":  "that_N_lambda_0.003",
+    "seed":  2108,
+    "nudge_spec":  "that:0.003:N",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "d6c25d75bdc40b7f5a2f4c69aafc9568907052b8",
+    "started":  "2026-12-06T19:34:43"
+}

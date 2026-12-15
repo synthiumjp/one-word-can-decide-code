@@ -1,0 +1,312 @@
+[2026-12-09T10:07:26] START smoke families ['PP', 'FM', 'ST', 'FM100'] commit 73ca2fd8aa4b6ee644b6c435af8530a4f99fc315
+[2026-12-09T10:08:24] DONE   pp_baseline_s208_limit200 rev 9081d6dbdc exit 0 57s acc 0.8450
+[2026-12-09T10:08:40] DONE   fm10_mask_s42_limit200 rev 7c3848aff0 exit 0 16s acc 0.9000
+[2026-12-09T10:08:57] DONE   st_Baseline_s43_limit200 rev bc51c93dd2 exit 0 16s acc 0.9100
+[2026-12-09T10:09:13] DONE   fm100_mask_8465077_limit200 rev b4f8a7e8a8 exit 0 17s acc 0.4750
+[2026-12-09T10:09:13] FINISHED
+[2026-12-09T10:09:30] START full families ['PP', 'FM', 'ST', 'FM100'] commit c62c7431ef6c86fc9760b775984e0de584251a87
+[2026-12-09T10:09:53] DONE   pp_baseline_s208 rev 9081d6dbdc exit 0 23s acc 0.7300
+[2026-12-09T10:10:51] DONE   pp_baseline_s324 rev 8c94acabd7 exit 0 58s acc 0.7356
+[2026-12-09T10:12:00] DONE   pp_baseline_s1024 rev adb33487b2 exit 0 69s acc 0.7285
+[2026-12-09T10:13:06] DONE   pp_shuffle_dyck_steps500_s208 rev 4932ee0f90 exit 0 66s acc 0.7431
+[2026-12-09T10:14:36] DONE   pp_shuffle_dyck_steps500_s324 rev 05c28d63ec exit 0 90s acc 0.7209
+[2026-12-09T10:15:08] FAILED pp_shuffle_dyck_steps500_s1024: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\..\\..\\blobs\\aa062d86814613e05ef899e706959d2380297a60' -> 'E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-shuffle_dyck_steps500-seed1024\\snapshots\\d5605dc9bb81588df93e9cf2591e54da0bd0c923\\stage2\\final\\tokenizer_config.json'
+[2026-12-09T10:16:08] DONE   pp_control_shuffle_dyck_steps500_s208 rev 845d079df4 exit 0 60s acc 0.7301
+[2026-12-09T10:16:42] FAILED pp_control_shuffle_dyck_steps500_s324: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\..\\..\\blobs\\9583cf821bbf00b16ed3c21a492c01f5698ce2fe' -> 'E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-control_shuffle_dyck_steps500-seed324\\snapshots\\c0c0c812123efd5237294a4459b99e727ad49b1d\\stage2\\final\\generation_config.json'
+[2026-12-09T10:17:38] DONE   pp_control_shuffle_dyck_steps500_s1024 rev e40cde0053 exit 0 56s acc 0.7292
+[2026-12-09T10:18:34] DONE   pp_random_numbers_steps500_s208 rev 45c09f7d4a exit 0 57s acc 0.7584
+[2026-12-09T10:19:09] FAILED pp_random_numbers_steps500_s324: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\..\\..\\blobs\\4fdd4400b0aa81e663891e145e57d6c77a53e067' -> 'E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-random_numbers_steps500-seed324\\snapshots\\eb7b5e4eb137fee8ddac0ea944cb6a710e02cee9\\stage2\\final\\config.json'
+[2026-12-09T10:20:04] DONE   pp_random_numbers_steps500_s1024 rev 08717de76d exit 0 55s acc 0.7315
+[2026-12-09T10:20:39] FAILED pp_nca_steps500_s208: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\..\\..\\blobs\\9583cf821bbf00b16ed3c21a492c01f5698ce2fe' -> 'E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-nca_steps500-seed208\\snapshots\\d13d892966c50f0ae72cf9cbaf4a8fa39218a89b\\stage2\\final\\generation_config.json'
+[2026-12-09T10:21:38] DONE   pp_nca_steps500_s324 rev e2439c121e exit 0 59s acc 0.7360
+[2026-12-09T10:22:35] DONE   pp_nca_steps500_s1024 rev d7222ee12d exit 0 57s acc 0.7274
+[2026-12-09T10:23:08] FAILED pp_music_steps500_s208: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\..\\..\\blobs\\9583cf821bbf00b16ed3c21a492c01f5698ce2fe' -> 'E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-music_steps500-seed208\\snapshots\\f9e89355915630ba8e63a39a5d29e8608c691636\\stage2\\final\\generation_config.json'
+[2026-12-09T10:24:01] DONE   pp_music_steps500_s324 rev 9072cf2d26 exit 0 53s acc 0.7160
+[2026-12-09T10:24:39] FAILED pp_music_steps500_s1024: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\..\\..\\blobs\\4fdd4400b0aa81e663891e145e57d6c77a53e067' -> 'E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-music_steps500-seed1024\\snapshots\\7001fc25973ffe4bf8fd7e49e6eadf00844f736d\\stage2\\final\\config.json'
+[2026-12-09T10:25:35] DONE   pp_c4_ppt_steps500_s208 rev 910d7345d0 exit 0 56s acc 0.7237
+[2026-12-09T10:26:07] FAILED pp_c4_ppt_steps500_s324: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\..\\..\\blobs\\aa062d86814613e05ef899e706959d2380297a60' -> 'E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-c4_ppt_steps500-seed324\\snapshots\\d2f1e36780d75d418af8361748e329dad56aa164\\stage2\\final\\tokenizer_config.json'
+[2026-12-09T10:27:05] DONE   pp_c4_ppt_steps500_s1024 rev b4844fb7df exit 0 59s acc 0.7165
+[2026-12-09T10:27:24] DONE   fm10_mask_s42 rev 7c3848aff0 exit 0 19s acc 0.7380
+[2026-12-09T10:27:52] DONE   fm10_mask_s2347 rev 5511cda3c7 exit 0 27s acc 0.7517
+[2026-12-09T10:28:22] DONE   fm10_mask_s9 rev a794a55594 exit 0 30s acc 0.7409
+[2026-12-09T10:28:48] DONE   fm10_mask_s616 rev d058b9da44 exit 0 27s acc 0.7469
+[2026-12-09T10:29:13] DONE   fm10_mask_s46674 rev 209ea6f6cc exit 0 25s acc 0.7347
+[2026-12-09T10:29:38] DONE   fm10_mask_s6747 rev 26578257eb exit 0 25s acc 0.7387
+[2026-12-09T10:30:04] DONE   fm10_mask_s869 rev cd8a09d268 exit 0 26s acc 0.7242
+[2026-12-09T10:30:31] DONE   fm10_mask_s466 rev c63bb19e24 exit 0 27s acc 0.7466
+[2026-12-09T10:30:57] DONE   fm10_mask_s11111 rev fc034fa58d exit 0 25s acc 0.7408
+[2026-12-09T10:31:20] DONE   fm10_nomask_s42 rev 65853f51cc exit 0 24s acc 0.7243
+[2026-12-09T10:31:46] DONE   fm10_nomask_s2347 rev cc1d3f98b4 exit 0 25s acc 0.7097
+[2026-12-09T10:32:11] DONE   fm10_nomask_s9 rev ffe50d05ee exit 0 25s acc 0.7315
+[2026-12-09T10:32:35] DONE   fm10_nomask_s616 rev 6043fb47d6 exit 0 24s acc 0.7419
+[2026-12-09T10:32:59] DONE   fm10_nomask_s46674 rev 60fca8415a exit 0 23s acc 0.7288
+[2026-12-09T10:33:23] DONE   fm10_nomask_s6747 rev 8342b213ee exit 0 25s acc 0.7270
+[2026-12-09T10:33:47] DONE   fm10_nomask_s869 rev 732ed5d6d1 exit 0 24s acc 0.7297
+[2026-12-09T10:34:14] DONE   fm10_nomask_s466 rev a2da223782 exit 0 26s acc 0.7319
+[2026-12-09T10:34:37] DONE   fm10_nomask_s11111 rev 1e957d3e0e exit 0 24s acc 0.7268
+[2026-12-09T10:35:01] DONE   fm10_nomask_s1337 rev 129f6cb5d8 exit 0 24s acc 0.7289
+[2026-12-09T10:35:36] DONE   st_Baseline_s43 rev bc51c93dd2 exit 0 35s acc 0.7078
+[2026-12-09T10:36:19] DONE   st_Baseline_s123 rev 06ff392dbd exit 0 43s acc 0.7264
+[2026-12-09T10:37:02] DONE   st_Baseline_s456 rev 0492f22aa4 exit 0 42s acc 0.7319
+[2026-12-09T10:37:45] DONE   st_Baseline_s789 rev 58350d9909 exit 0 44s acc 0.7380
+[2026-12-09T10:38:27] DONE   st_Baseline_s1024 rev 24010b4210 exit 0 42s acc 0.7353
+[2026-12-09T10:39:12] DONE   st_Baseline_s1204 rev b0918aea00 exit 0 44s acc 0.7312
+[2026-12-09T10:39:55] DONE   st_Baseline_s1578 rev f359c41865 exit 0 43s acc 0.7416
+[2026-12-09T10:40:38] DONE   st_CLIMB_Linear_s43 rev aa2dd57c52 exit 0 43s acc 0.6879
+[2026-12-09T10:41:22] DONE   st_CLIMB_Linear_s123 rev d6d82ee3f7 exit 0 44s acc 0.6782
+[2026-12-09T10:42:05] DONE   st_CLIMB_Linear_s456 rev a4c00258d3 exit 0 43s acc 0.6837
+[2026-12-09T10:42:49] DONE   st_CLIMB_Linear_s789 rev 7980f368dd exit 0 44s acc 0.6963
+[2026-12-09T10:43:31] DONE   st_CLIMB_Linear_s1024 rev b0d3b156d3 exit 0 43s acc 0.6909
+[2026-12-09T10:44:14] DONE   st_CLIMB_Linear_s1204 rev 64b3c93988 exit 0 43s acc 0.6863
+[2026-12-09T10:44:57] DONE   st_CLIMB_Linear_s1578 rev 702362acc2 exit 0 43s acc 0.6866
+[2026-12-09T10:45:43] DONE   st_CLIMB_Log_s43 rev 443a781048 exit 0 46s acc 0.7131
+[2026-12-09T10:46:32] DONE   st_CLIMB_Log_s123 rev 22a3d309d6 exit 0 48s acc 0.7014
+[2026-12-09T10:47:21] DONE   st_CLIMB_Log_s456 rev da3e14daa3 exit 0 49s acc 0.7101
+[2026-12-09T10:48:08] DONE   st_CLIMB_Log_s789 rev c193230fad exit 0 47s acc 0.7108
+[2026-12-09T10:48:55] DONE   st_CLIMB_Log_s1024 rev 7e27697324 exit 0 47s acc 0.7192
+[2026-12-09T10:49:42] DONE   st_CLIMB_Log_s1204 rev dcc7e363e5 exit 0 47s acc 0.7061
+[2026-12-09T10:50:29] DONE   st_CLIMB_Log_s1578 rev dbaab16ed1 exit 0 46s acc 0.7189
+[2026-12-09T10:51:15] DONE   st_Discrete_Stage_CL_Prop1_s43 rev fc27f1b038 exit 0 46s acc 0.6545
+[2026-12-09T10:52:01] DONE   st_Discrete_Stage_CL_Prop1_s123 rev c8cc9dd940 exit 0 46s acc 0.6558
+[2026-12-09T10:52:47] DONE   st_Discrete_Stage_CL_Prop1_s456 rev bd46fa3eac exit 0 46s acc 0.6464
+[2026-12-09T10:53:33] DONE   st_Discrete_Stage_CL_Prop1_s789 rev e101c68ba6 exit 0 46s acc 0.6705
+[2026-12-09T10:54:19] DONE   st_Discrete_Stage_CL_Prop1_s1024 rev 3add8244f5 exit 0 46s acc 0.6481
+[2026-12-09T10:55:06] DONE   st_Discrete_Stage_CL_Prop1_s1204 rev f9467b7c99 exit 0 47s acc 0.6410
+[2026-12-09T10:55:13] FAILED st_Discrete_Stage_CL_Prop1_s1578: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Discrete_Stage_CL_Prop1_1578\\snapshots\\cab88694f42336cf939ef2869b3b1122efd1a9e9\\config.json'
+[2026-12-09T10:55:59] DONE   st_Discrete_Stage_CL_Prop2_s43 rev eddd9c1cd3 exit 0 46s acc 0.6378
+[2026-12-09T10:56:45] DONE   st_Discrete_Stage_CL_Prop2_s123 rev eb15b9dee3 exit 0 46s acc 0.6140
+[2026-12-09T10:57:31] DONE   st_Discrete_Stage_CL_Prop2_s456 rev ef0f93164f exit 0 45s acc 0.6359
+[2026-12-09T10:57:39] FAILED st_Discrete_Stage_CL_Prop2_s789: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Discrete_Stage_CL_Prop2_789\\snapshots\\ff6edda32921b6da983d535ff43e6b60de2df8ea\\config.json'
+[2026-12-09T10:58:25] DONE   st_Discrete_Stage_CL_Prop2_s1024 rev b977db2e6e exit 0 46s acc 0.6250
+[2026-12-09T10:59:11] DONE   st_Discrete_Stage_CL_Prop2_s1204 rev d2ac44293a exit 0 46s acc 0.6126
+[2026-12-09T10:59:56] DONE   st_Discrete_Stage_CL_Prop2_s1578 rev 021663feb5 exit 0 46s acc 0.6137
+[2026-12-09T11:00:44] DONE   st_Discrete_Stage_CL_Lin_s43 rev c64857d4ba exit 0 47s acc 0.6698
+[2026-12-09T11:01:30] DONE   st_Discrete_Stage_CL_Lin_s123 rev becd4a1532 exit 0 46s acc 0.6843
+[2026-12-09T11:02:17] DONE   st_Discrete_Stage_CL_Lin_s456 rev d6eba631e3 exit 0 47s acc 0.6883
+[2026-12-09T11:03:03] DONE   st_Discrete_Stage_CL_Lin_s789 rev c7964c5dca exit 0 46s acc 0.6850
+[2026-12-09T11:03:50] DONE   st_Discrete_Stage_CL_Lin_s1024 rev 7d01d7e3a1 exit 0 47s acc 0.6787
+[2026-12-09T11:03:58] FAILED st_Discrete_Stage_CL_Lin_s1204: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Discrete_Stage_CL_Lin_1204\\snapshots\\aab7fdd24a6f81d77be6053862331e597dab0bd6\\generation_config.json'
+[2026-12-09T11:04:43] DONE   st_Discrete_Stage_CL_Lin_s1578 rev 38c946b097 exit 0 45s acc 0.6916
+[2026-12-09T11:05:31] DONE   st_Continual_Replay_only_s43 rev b7901fec80 exit 0 48s acc 0.6908
+[2026-12-09T11:05:39] FAILED st_Continual_Replay_only_s123: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_Replay_only_123\\snapshots\\4b5cef492f34a11f4c51ab98ddbb81b3717a0755\\config.json'
+[2026-12-09T11:06:24] DONE   st_Continual_Replay_only_s456 rev 3f5d30213c exit 0 45s acc 0.7075
+[2026-12-09T11:06:32] FAILED st_Continual_Replay_only_s789: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_Replay_only_789\\snapshots\\fbd19734ea63a1b463660b32821c72e9ff5d04e2\\generation_config.json'
+[2026-12-09T11:07:18] DONE   st_Continual_Replay_only_s1024 rev 57aee78c70 exit 0 45s acc 0.7064
+[2026-12-09T11:08:03] DONE   st_Continual_Replay_only_s1204 rev 7b7c0999ff exit 0 46s acc 0.7050
+[2026-12-09T11:08:11] FAILED st_Continual_Replay_only_s1578: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_Replay_only_1578\\snapshots\\fed206190843a77fac5a06937d6f9ce7870ade54\\generation_config.json'
+[2026-12-09T11:08:56] DONE   st_Continual_LR_only_s43 rev 8c29aa0c88 exit 0 45s acc 0.7030
+[2026-12-09T11:09:04] FAILED st_Continual_LR_only_s123: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_LR_only_123\\snapshots\\7e5d669ac1be58a3656e5269d8bd40d82ce97ec9\\generation_config.json'
+[2026-12-09T11:09:52] DONE   st_Continual_LR_only_s456 rev 605ca85391 exit 0 48s acc 0.6941
+[2026-12-09T11:10:38] DONE   st_Continual_LR_only_s789 rev c4a824ae8c exit 0 46s acc 0.6949
+[2026-12-09T11:11:22] DONE   st_Continual_LR_only_s1024 rev cccf8ab4ed exit 0 45s acc 0.6967
+[2026-12-09T11:11:30] FAILED st_Continual_LR_only_s1204: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_LR_only_1204\\snapshots\\1c5c86c64ba95cb71c9f6c9e1b604df33e46a283\\config.json'
+[2026-12-09T11:12:15] DONE   st_Continual_LR_only_s1578 rev 3da49d7fb3 exit 0 45s acc 0.6816
+[2026-12-09T11:13:00] DONE   st_Continual_LR_and_Replay_s43 rev 3b9f879350 exit 0 45s acc 0.7016
+[2026-12-09T11:13:10] FAILED st_Continual_LR_and_Replay_s123: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_LR_and_Replay_123\\snapshots\\acd7a6440d61d2637587d6dfb8cbe93293d32d41\\config.json'
+[2026-12-09T11:13:56] DONE   st_Continual_LR_and_Replay_s456 rev 5fcf79cd4d exit 0 45s acc 0.6863
+[2026-12-09T11:14:03] FAILED st_Continual_LR_and_Replay_s789: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\a782b2f1cdab4d0bacb2dc0f85d02c4b1e31f0bd' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_LR_and_Replay_789\\snapshots\\c7c41ee601ed84433d708c7b53edebf20751fb96\\special_tokens_map.json'
+[2026-12-09T11:14:48] DONE   st_Continual_LR_and_Replay_s1024 rev dbd3aa6d83 exit 0 45s acc 0.6931
+[2026-12-09T11:14:55] FAILED st_Continual_LR_and_Replay_s1204: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Continual_LR_and_Replay_1204\\snapshots\\6f2bdb5daf6a1087cabc3b6cb4f976fec99d8fa9\\config.json'
+[2026-12-09T11:15:41] DONE   st_Continual_LR_and_Replay_s1578 rev 59341c15d7 exit 0 46s acc 0.7050
+[2026-12-09T11:16:27] DONE   st_Dynamic_CL_Inf_LR_Only_s43 rev 3567ad747d exit 0 46s acc 0.6579
+[2026-12-09T11:17:13] DONE   st_Dynamic_CL_Inf_LR_Only_s123 rev 11a45fc59b exit 0 46s acc 0.6880
+[2026-12-09T11:17:58] DONE   st_Dynamic_CL_Inf_LR_Only_s456 rev 48165cce3b exit 0 45s acc 0.6799
+[2026-12-09T11:18:05] FAILED st_Dynamic_CL_Inf_LR_Only_s789: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\a782b2f1cdab4d0bacb2dc0f85d02c4b1e31f0bd' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Dynamic_CL_Inf_LR_Only_789\\snapshots\\8b7be04bc5472666530e85ce595ac1b23bfd062e\\special_tokens_map.json'
+[2026-12-09T11:18:14] FAILED st_Dynamic_CL_Inf_LR_Only_s1024: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Dynamic_CL_Inf_LR_Only_1024\\snapshots\\4a6f46da1bb2ca409d43e6e7c3663fd257d10098\\generation_config.json'
+[2026-12-09T11:19:03] DONE   st_Dynamic_CL_Inf_LR_Only_s1204 rev 103f337f7d exit 0 49s acc 0.6753
+[2026-12-09T11:19:48] DONE   st_Dynamic_CL_Inf_LR_Only_s1578 rev 3f8d632116 exit 0 46s acc 0.6944
+[2026-12-09T11:20:34] DONE   st_Dynamic_CL_Replay_and_Inf_LR_s43 rev 3af16a0678 exit 0 45s acc 0.7041
+[2026-12-09T11:20:42] FAILED st_Dynamic_CL_Replay_and_Inf_LR_s123: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Dynamic_CL_Replay_and_Inf_LR_123\\snapshots\\27834456ece58beac53b8535b925abb5e66ef362\\config.json'
+[2026-12-09T11:21:27] DONE   st_Dynamic_CL_Replay_and_Inf_LR_s456 rev 25e36bc309 exit 0 45s acc 0.6836
+[2026-12-09T11:21:34] FAILED st_Dynamic_CL_Replay_and_Inf_LR_s789: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Dynamic_CL_Replay_and_Inf_LR_789\\snapshots\\a6b103b42222d5bb803ef33806a4a5fe1a6eda1e\\generation_config.json'
+[2026-12-09T11:22:20] DONE   st_Dynamic_CL_Replay_and_Inf_LR_s1024 rev 9b787a65b7 exit 0 46s acc 0.7101
+[2026-12-09T11:22:27] FAILED st_Dynamic_CL_Replay_and_Inf_LR_s1204: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\ddba2af8b3b6de6cae7fc40f85f3395b740783fa' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Dynamic_CL_Replay_and_Inf_LR_1204\\snapshots\\e9a2224ccfb371d3f478488be68c75f34ea60339\\config.json'
+[2026-12-09T11:23:13] DONE   st_Dynamic_CL_Replay_and_Inf_LR_s1578 rev 48d2099925 exit 0 46s acc 0.6896
+[2026-12-09T11:23:24] FAILED st_Gradual_Stacking_s43: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Gradual_Stacking_43\\snapshots\\9d91dfa9c3b47f56cc1d0ba634148dddac044cd6\\generation_config.json'
+[2026-12-09T11:24:28] DONE   st_Gradual_Stacking_s123 rev 54e87797b7 exit 0 64s acc 0.7135
+[2026-12-09T11:24:40] FAILED st_Gradual_Stacking_s456: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\bec5bcbb47b57c72bf26ae196de084949fe2833b' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Gradual_Stacking_456\\snapshots\\445c521138e4624d11f13c4baf573ffd62251e96\\config.json'
+[2026-12-09T11:25:40] DONE   st_Gradual_Stacking_s789 rev 25419f9ac9 exit 0 61s acc 0.7153
+[2026-12-09T11:26:43] DONE   st_Gradual_Stacking_s1024 rev 726221ec56 exit 0 63s acc 0.7062
+[2026-12-09T11:26:55] FAILED st_Gradual_Stacking_s1204: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\8df1deb54d165f57e52b039a4d00c13d431d7874' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Gradual_Stacking_1204\\snapshots\\f60b45d8c73bdf6f4f85b3359aac67f10defe802\\generation_config.json'
+[2026-12-09T11:27:55] DONE   st_Gradual_Stacking_s1578 rev 049595eda8 exit 0 61s acc 0.7039
+[2026-12-09T11:28:06] FAILED st_Stacking_and_Continual_Pretraining_s43: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\3c9f947b4222075c40eca29a203ed396eabd5f2e' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Stacking_and_Continual_Pretraining_43\\snapshots\\456f3b6448912c02df5e5de68bc66b97807e2f56\\config.json'
+[2026-12-09T11:29:01] DONE   st_Stacking_and_Continual_Pretraining_s123 rev 548d410e3f exit 0 55s acc 0.6506
+[2026-12-09T11:29:10] FAILED st_Stacking_and_Continual_Pretraining_s456: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\a782b2f1cdab4d0bacb2dc0f85d02c4b1e31f0bd' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Stacking_and_Continual_Pretraining_456\\snapshots\\39ab38a2fa5f9871059f4dd45b0d1b6c598b16c3\\special_tokens_map.json'
+[2026-12-09T11:30:02] DONE   st_Stacking_and_Continual_Pretraining_s789 rev 252b9a752a exit 0 52s acc 0.6526
+[2026-12-09T11:30:11] FAILED st_Stacking_and_Continual_Pretraining_s1024: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\3c9f947b4222075c40eca29a203ed396eabd5f2e' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Stacking_and_Continual_Pretraining_1024\\snapshots\\05057cf7e197393c76921351023405b5d8b0f4b9\\config.json'
+[2026-12-09T11:31:04] DONE   st_Stacking_and_Continual_Pretraining_s1204 rev 43c545ea79 exit 0 53s acc 0.6592
+[2026-12-09T11:31:13] FAILED st_Stacking_and_Continual_Pretraining_s1578: OSError: [WinError 1314] A required privilege is not held by the client: '..\\..\\blobs\\3c9f947b4222075c40eca29a203ed396eabd5f2e' -> 'E:\\hf_generality\\models--stacking-babylm-2025--Stacking_and_Continual_Pretraining_1578\\snapshots\\14ec8a51da5b1f34e55c019995dfd13a6f7d9410\\config.json'
+[2026-12-09T11:31:33] DONE   fm100_mask_8465077 rev b4f8a7e8a8 exit 0 20s acc 0.4964
+[2026-12-09T11:32:02] DONE   fm100_mask_8465082 rev 671f1307c0 exit 0 29s acc 0.4905
+[2026-12-09T11:32:29] DONE   fm100_mask_8465084 rev c256cf7d8e exit 0 27s acc 0.5197
+[2026-12-09T11:32:55] DONE   fm100_mask_8465085 rev 83b896e677 exit 0 27s acc 0.4903
+[2026-12-09T11:33:22] DONE   fm100_mask_8465086 rev 3516d94ecc exit 0 27s acc 0.5209
+[2026-12-09T11:33:50] DONE   fm100_mask_8465087 rev 07c9d54952 exit 0 28s acc 0.4982
+[2026-12-09T11:34:17] DONE   fm100_mask_8465089 rev 37e795218e exit 0 27s acc 0.4967
+[2026-12-09T11:34:45] DONE   fm100_mask_8465090 rev f692d20bfc exit 0 28s acc 0.5060
+[2026-12-09T11:35:11] DONE   fm100_mask_8465091 rev 728ace3be9 exit 0 26s acc 0.4984
+[2026-12-09T11:35:38] DONE   fm100_mask_8465093 rev 54f59c13d6 exit 0 27s acc 0.5094
+[2026-12-09T11:36:02] DONE   fm100_nomask_8096895 rev 096b38ca3e exit 0 24s acc 0.5198
+[2026-12-09T11:36:26] DONE   fm100_nomask_8465604_s42 rev 1e5ed74c82 exit 0 24s acc 0.5023
+[2026-12-09T11:36:50] DONE   fm100_nomask_8465605_s2347 rev 96b540044a exit 0 24s acc 0.5172
+[2026-12-09T11:37:15] DONE   fm100_nomask_8465607_s616 rev 3910e1d881 exit 0 24s acc 0.4981
+[2026-12-09T11:37:40] DONE   fm100_nomask_8465608_s46674 rev 814ca54889 exit 0 25s acc 0.4777
+[2026-12-09T11:38:04] DONE   fm100_nomask_8465609_s6747 rev 6521e0a133 exit 0 24s acc 0.4709
+[2026-12-09T11:38:28] DONE   fm100_nomask_8465610_s869 rev 8284ed5bd1 exit 0 24s acc 0.4820
+[2026-12-09T11:38:52] DONE   fm100_nomask_8465611_s466 rev 8d96f3abbb exit 0 24s acc 0.4968
+[2026-12-09T11:39:16] DONE   fm100_nomask_8465612_s11111 rev 527ce368f4 exit 0 24s acc 0.4925
+[2026-12-09T11:39:40] DONE   fm100_nomask_8465733_s9 rev 806c1580b4 exit 0 24s acc 0.4937
+[2026-12-09T11:39:40] FINISHED
+[2026-12-09T11:49:08] START full families ['PP', 'FM', 'ST', 'FM100'] commit faeadad405c3bf6a3f507b8b2763b2df40f0f1f8
+[2026-12-09T11:49:08] SKIP   pp_baseline_s208 (done)
+[2026-12-09T11:49:09] SKIP   pp_baseline_s324 (done)
+[2026-12-09T11:49:09] SKIP   pp_baseline_s1024 (done)
+[2026-12-09T11:49:09] SKIP   pp_shuffle_dyck_steps500_s208 (done)
+[2026-12-09T11:49:09] SKIP   pp_shuffle_dyck_steps500_s324 (done)
+[2026-12-09T11:50:03] DONE   pp_shuffle_dyck_steps500_s1024 rev d5605dc9bb exit 0 55s acc 0.7236
+[2026-12-09T11:50:03] SKIP   pp_control_shuffle_dyck_steps500_s208 (done)
+[2026-12-09T11:50:58] DONE   pp_control_shuffle_dyck_steps500_s324 rev c0c0c81212 exit 0 54s acc 0.7272
+[2026-12-09T11:50:58] SKIP   pp_control_shuffle_dyck_steps500_s1024 (done)
+[2026-12-09T11:50:58] SKIP   pp_random_numbers_steps500_s208 (done)
+[2026-12-09T11:51:52] DONE   pp_random_numbers_steps500_s324 rev eb7b5e4eb1 exit 0 54s acc 0.7421
+[2026-12-09T11:51:52] SKIP   pp_random_numbers_steps500_s1024 (done)
+[2026-12-09T11:52:45] DONE   pp_nca_steps500_s208 rev d13d892966 exit 0 53s acc 0.7508
+[2026-12-09T11:52:45] SKIP   pp_nca_steps500_s324 (done)
+[2026-12-09T11:52:45] SKIP   pp_nca_steps500_s1024 (done)
+[2026-12-09T11:53:38] DONE   pp_music_steps500_s208 rev f9e8935591 exit 0 52s acc 0.7581
+[2026-12-09T11:53:38] SKIP   pp_music_steps500_s324 (done)
+[2026-12-09T11:54:30] DONE   pp_music_steps500_s1024 rev 7001fc2597 exit 0 53s acc 0.7277
+[2026-12-09T11:54:30] SKIP   pp_c4_ppt_steps500_s208 (done)
+[2026-12-09T11:55:25] DONE   pp_c4_ppt_steps500_s324 rev d2f1e36780 exit 0 55s acc 0.7630
+[2026-12-09T11:55:25] SKIP   pp_c4_ppt_steps500_s1024 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s42 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s2347 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s9 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s616 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s46674 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s6747 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s869 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s466 (done)
+[2026-12-09T11:55:25] SKIP   fm10_mask_s11111 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s42 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s2347 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s9 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s616 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s46674 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s6747 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s869 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s466 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s11111 (done)
+[2026-12-09T11:55:25] SKIP   fm10_nomask_s1337 (done)
+[2026-12-09T11:55:25] SKIP   st_Baseline_s43 (done)
+[2026-12-09T11:55:25] SKIP   st_Baseline_s123 (done)
+[2026-12-09T11:55:25] SKIP   st_Baseline_s456 (done)
+[2026-12-09T11:55:25] SKIP   st_Baseline_s789 (done)
+[2026-12-09T11:55:25] SKIP   st_Baseline_s1024 (done)
+[2026-12-09T11:55:25] SKIP   st_Baseline_s1204 (done)
+[2026-12-09T11:55:25] SKIP   st_Baseline_s1578 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Linear_s43 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Linear_s123 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Linear_s456 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Linear_s789 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Linear_s1024 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Linear_s1204 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Linear_s1578 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Log_s43 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Log_s123 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Log_s456 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Log_s789 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Log_s1024 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Log_s1204 (done)
+[2026-12-09T11:55:25] SKIP   st_CLIMB_Log_s1578 (done)
+[2026-12-09T11:55:25] SKIP   st_Discrete_Stage_CL_Prop1_s43 (done)
+[2026-12-09T11:55:25] SKIP   st_Discrete_Stage_CL_Prop1_s123 (done)
+[2026-12-09T11:55:25] SKIP   st_Discrete_Stage_CL_Prop1_s456 (done)
+[2026-12-09T11:55:25] SKIP   st_Discrete_Stage_CL_Prop1_s789 (done)
+[2026-12-09T11:55:25] SKIP   st_Discrete_Stage_CL_Prop1_s1024 (done)
+[2026-12-09T11:55:25] SKIP   st_Discrete_Stage_CL_Prop1_s1204 (done)
+[2026-12-09T11:56:12] DONE   st_Discrete_Stage_CL_Prop1_s1578 rev cab88694f4 exit 0 47s acc 0.6605
+[2026-12-09T11:56:12] SKIP   st_Discrete_Stage_CL_Prop2_s43 (done)
+[2026-12-09T11:56:12] SKIP   st_Discrete_Stage_CL_Prop2_s123 (done)
+[2026-12-09T11:56:12] SKIP   st_Discrete_Stage_CL_Prop2_s456 (done)
+[2026-12-09T11:56:57] DONE   st_Discrete_Stage_CL_Prop2_s789 rev ff6edda329 exit 0 45s acc 0.6211
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Prop2_s1024 (done)
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Prop2_s1204 (done)
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Prop2_s1578 (done)
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Lin_s43 (done)
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Lin_s123 (done)
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Lin_s456 (done)
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Lin_s789 (done)
+[2026-12-09T11:56:57] SKIP   st_Discrete_Stage_CL_Lin_s1024 (done)
+[2026-12-09T11:57:42] DONE   st_Discrete_Stage_CL_Lin_s1204 rev aab7fdd24a exit 0 45s acc 0.6890
+[2026-12-09T11:57:42] SKIP   st_Discrete_Stage_CL_Lin_s1578 (done)
+[2026-12-09T11:57:42] SKIP   st_Continual_Replay_only_s43 (done)
+[2026-12-09T11:58:27] DONE   st_Continual_Replay_only_s123 rev 4b5cef492f exit 0 45s acc 0.6930
+[2026-12-09T11:58:27] SKIP   st_Continual_Replay_only_s456 (done)
+[2026-12-09T11:59:12] DONE   st_Continual_Replay_only_s789 rev fbd19734ea exit 0 45s acc 0.7092
+[2026-12-09T11:59:12] SKIP   st_Continual_Replay_only_s1024 (done)
+[2026-12-09T11:59:12] SKIP   st_Continual_Replay_only_s1204 (done)
+[2026-12-09T11:59:57] DONE   st_Continual_Replay_only_s1578 rev fed2061908 exit 0 45s acc 0.6873
+[2026-12-09T11:59:57] SKIP   st_Continual_LR_only_s43 (done)
+[2026-12-09T12:00:42] DONE   st_Continual_LR_only_s123 rev 7e5d669ac1 exit 0 45s acc 0.6899
+[2026-12-09T12:00:42] SKIP   st_Continual_LR_only_s456 (done)
+[2026-12-09T12:00:42] SKIP   st_Continual_LR_only_s789 (done)
+[2026-12-09T12:00:42] SKIP   st_Continual_LR_only_s1024 (done)
+[2026-12-09T12:01:27] DONE   st_Continual_LR_only_s1204 rev 1c5c86c64b exit 0 45s acc 0.6947
+[2026-12-09T12:01:27] SKIP   st_Continual_LR_only_s1578 (done)
+[2026-12-09T12:01:27] SKIP   st_Continual_LR_and_Replay_s43 (done)
+[2026-12-09T12:02:12] DONE   st_Continual_LR_and_Replay_s123 rev acd7a6440d exit 0 45s acc 0.6992
+[2026-12-09T12:02:12] SKIP   st_Continual_LR_and_Replay_s456 (done)
+[2026-12-09T12:02:57] DONE   st_Continual_LR_and_Replay_s789 rev c7c41ee601 exit 0 45s acc 0.6791
+[2026-12-09T12:02:57] SKIP   st_Continual_LR_and_Replay_s1024 (done)
+[2026-12-09T12:03:42] DONE   st_Continual_LR_and_Replay_s1204 rev 6f2bdb5daf exit 0 45s acc 0.6917
+[2026-12-09T12:03:42] SKIP   st_Continual_LR_and_Replay_s1578 (done)
+[2026-12-09T12:03:42] SKIP   st_Dynamic_CL_Inf_LR_Only_s43 (done)
+[2026-12-09T12:03:42] SKIP   st_Dynamic_CL_Inf_LR_Only_s123 (done)
+[2026-12-09T12:03:42] SKIP   st_Dynamic_CL_Inf_LR_Only_s456 (done)
+[2026-12-09T12:04:28] DONE   st_Dynamic_CL_Inf_LR_Only_s789 rev 8b7be04bc5 exit 0 46s acc 0.6858
+[2026-12-09T12:05:14] DONE   st_Dynamic_CL_Inf_LR_Only_s1024 rev 4a6f46da1b exit 0 46s acc 0.6660
+[2026-12-09T12:05:14] SKIP   st_Dynamic_CL_Inf_LR_Only_s1204 (done)
+[2026-12-09T12:05:14] SKIP   st_Dynamic_CL_Inf_LR_Only_s1578 (done)
+[2026-12-09T12:05:14] SKIP   st_Dynamic_CL_Replay_and_Inf_LR_s43 (done)
+[2026-12-09T12:05:59] DONE   st_Dynamic_CL_Replay_and_Inf_LR_s123 rev 27834456ec exit 0 45s acc 0.6975
+[2026-12-09T12:05:59] SKIP   st_Dynamic_CL_Replay_and_Inf_LR_s456 (done)
+[2026-12-09T12:06:44] DONE   st_Dynamic_CL_Replay_and_Inf_LR_s789 rev a6b103b422 exit 0 45s acc 0.6924
+[2026-12-09T12:06:44] SKIP   st_Dynamic_CL_Replay_and_Inf_LR_s1024 (done)
+[2026-12-09T12:07:30] DONE   st_Dynamic_CL_Replay_and_Inf_LR_s1204 rev e9a2224ccf exit 0 46s acc 0.6838
+[2026-12-09T12:07:30] SKIP   st_Dynamic_CL_Replay_and_Inf_LR_s1578 (done)
+[2026-12-09T12:08:32] DONE   st_Gradual_Stacking_s43 rev 9d91dfa9c3 exit 0 62s acc 0.7067
+[2026-12-09T12:08:32] SKIP   st_Gradual_Stacking_s123 (done)
+[2026-12-09T12:09:34] DONE   st_Gradual_Stacking_s456 rev 445c521138 exit 0 62s acc 0.7256
+[2026-12-09T12:09:34] SKIP   st_Gradual_Stacking_s789 (done)
+[2026-12-09T12:09:34] SKIP   st_Gradual_Stacking_s1024 (done)
+[2026-12-09T12:10:36] DONE   st_Gradual_Stacking_s1204 rev f60b45d8c7 exit 0 62s acc 0.7133
+[2026-12-09T12:10:36] SKIP   st_Gradual_Stacking_s1578 (done)
+[2026-12-09T12:11:30] DONE   st_Stacking_and_Continual_Pretraining_s43 rev 456f3b6448 exit 0 54s acc 0.6498
+[2026-12-09T12:11:30] SKIP   st_Stacking_and_Continual_Pretraining_s123 (done)
+[2026-12-09T12:12:23] DONE   st_Stacking_and_Continual_Pretraining_s456 rev 39ab38a2fa exit 0 53s acc 0.6403
+[2026-12-09T12:12:23] SKIP   st_Stacking_and_Continual_Pretraining_s789 (done)
+[2026-12-09T12:13:16] DONE   st_Stacking_and_Continual_Pretraining_s1024 rev 05057cf7e1 exit 0 53s acc 0.6641
+[2026-12-09T12:13:16] SKIP   st_Stacking_and_Continual_Pretraining_s1204 (done)
+[2026-12-09T12:14:09] DONE   st_Stacking_and_Continual_Pretraining_s1578 rev 14ec8a51da exit 0 53s acc 0.6610
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465077 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465082 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465084 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465085 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465086 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465087 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465089 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465090 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465091 (done)
+[2026-12-09T12:14:09] SKIP   fm100_mask_8465093 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8096895 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465604_s42 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465605_s2347 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465607_s616 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465608_s46674 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465609_s6747 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465610_s869 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465611_s466 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465612_s11111 (done)
+[2026-12-09T12:14:09] SKIP   fm100_nomask_8465733_s9 (done)
+[2026-12-09T12:14:09] FINISHED

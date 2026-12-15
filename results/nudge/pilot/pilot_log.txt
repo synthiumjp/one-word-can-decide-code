@@ -1,0 +1,65 @@
+﻿[2026-12-02T21:38:55] PILOT START: 7 runs, seed 9001, commit b1b800b2bc098d0e78b69faa5775f1d8a032fba8
+[2026-12-02T21:38:56] TRAIN  baseline
+[2026-12-02T23:14:03]        trained in 95.1 min
+[2026-12-02T23:22:35] DONE   baseline
+[2026-12-02T23:22:35] TRAIN  that_N_lambda_0.25
+[2026-12-03T00:11:33]        trained in 49 min
+[2026-12-03T00:22:47] DONE   that_N_lambda_0.25
+[2026-12-03T00:22:47] TRAIN  that_N_lambda_0.5
+[2026-12-03T01:13:20]        trained in 50.6 min
+[2026-12-03T01:24:45] DONE   that_N_lambda_0.5
+[2026-12-03T01:24:45] TRAIN  that_N_lambda_1
+[2026-12-03T02:10:23]        trained in 45.6 min
+[2026-12-03T02:18:31] DONE   that_N_lambda_1
+[2026-12-03T02:18:32] TRAIN  that_N_lambda_2
+[2026-12-03T03:02:35]        trained in 44.1 min
+[2026-12-03T03:10:50] DONE   that_N_lambda_2
+[2026-12-03T03:10:50] TRAIN  that_N_lambda_4
+[2026-12-03T03:54:11]        trained in 43.4 min
+[2026-12-03T04:02:21] DONE   that_N_lambda_4
+[2026-12-03T04:02:21] TRAIN  that_N_lambda_-1
+[2026-12-03T04:45:12]        trained in 42.8 min
+[2026-12-03T04:53:22] DONE   that_N_lambda_-1
+[2026-12-03T04:53:22] PILOT FINISHED
+[2026-12-03T04:55:50] PILOT START: 5 runs, seed 9001, commit 757d1e7c2a467aa5455d99351bb7291645c08401
+[2026-12-03T04:55:50] SKIP   baseline (done)
+[2026-12-03T04:55:50] TRAIN  that_N_lambda_0.003
+[2026-12-03T05:39:10]        trained in 43.3 min
+[2026-12-03T05:47:21] DONE   that_N_lambda_0.003
+[2026-12-03T05:47:21] TRAIN  that_N_lambda_0.01
+[2026-12-03T06:31:14]        trained in 43.9 min
+[2026-12-03T06:39:33] DONE   that_N_lambda_0.01
+[2026-12-03T06:39:33] TRAIN  that_N_lambda_0.03
+[2026-12-03T07:22:54]        trained in 43.3 min
+[2026-12-03T07:31:03] DONE   that_N_lambda_0.03
+[2026-12-03T07:31:03] TRAIN  that_N_lambda_0.1
+[2026-12-03T08:14:24]        trained in 43.4 min
+[2026-12-03T08:22:45] DONE   that_N_lambda_0.1
+[2026-12-03T08:22:45] PILOT FINISHED
+[2026-12-03T08:42:18] PILOT START: 5 runs, seed 9001, commit 878852fdfa1952078b152865fbf86ab5663206d9
+[2026-12-03T08:42:18] SKIP   baseline (done)
+[2026-12-03T08:42:18] TRAIN  that_N_ul_lambda_-1
+[2026-12-03T09:26:26]        trained in 44.1 min
+[2026-12-03T09:34:36] DONE   that_N_ul_lambda_-1
+[2026-12-03T09:34:36] TRAIN  that_N_ul_lambda_-10
+[2026-12-03T10:18:45]        trained in 44.2 min
+[2026-12-03T10:26:53] DONE   that_N_ul_lambda_-10
+[2026-12-03T10:26:53] TRAIN  that_N_lambda_0.0003
+[2026-12-03T11:10:13]        trained in 43.3 min
+[2026-12-03T11:18:24] DONE   that_N_lambda_0.0003
+[2026-12-03T11:18:24] TRAIN  that_N_lambda_0.001
+[2026-12-03T12:01:40]        trained in 43.3 min
+[2026-12-03T12:09:49] DONE   that_N_lambda_0.001
+[2026-12-03T12:09:49] PILOT FINISHED
+[2026-12-03T12:11:20] PILOT START: 4 runs, seed 9001, commit 4d7796e9efc51b9b350d19c65a3aa378355ae908
+[2026-12-03T12:11:20] SKIP   baseline (done)
+[2026-12-03T12:11:20] TRAIN  twosided_wh_ul_-1
+[2026-12-03T12:58:18]        trained in 47 min
+[2026-12-03T13:06:26] DONE   twosided_wh_ul_-1
+[2026-12-03T13:06:26] TRAIN  twosided_wh_ul_-3
+[2026-12-03T13:53:33]        trained in 47.1 min
+[2026-12-03T14:01:53] DONE   twosided_wh_ul_-3
+[2026-12-03T14:01:53] TRAIN  that_N_ul_lambda_-0.5
+[2026-12-03T14:45:38]        trained in 43.8 min
+[2026-12-03T14:53:46] DONE   that_N_ul_lambda_-0.5
+[2026-12-03T14:53:46] PILOT FINISHED

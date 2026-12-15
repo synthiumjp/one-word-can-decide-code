@@ -1,0 +1,29 @@
+{
+  "run": "50pct_R_real_correct_seed_2105",
+  "object": {
+    "n_pairs": 2000,
+    "one_token_term": 1.5470956292152405,
+    "that_logprob": -4.7595480643510815,
+    "wh_logprob": -6.306643693566322,
+    "margin": 2.0554896176308395,
+    "rest_of_margin": 0.5083939884155989,
+    "accuracy": 0.769,
+    "wh_word": "what",
+    "paradigm": "filler-gap-wh_question_object",
+    "official_accuracy": 0.769
+  },
+  "subject": {
+    "n_pairs": 2000,
+    "one_token_term": 4.738128553777933,
+    "that_logprob": -2.877233004659414,
+    "wh_logprob": -7.615361558437347,
+    "margin": 4.932900603562594,
+    "rest_of_margin": 0.19477204978466034,
+    "accuracy": 0.9875,
+    "wh_word": "who",
+    "paradigm": "filler-gap-wh_question_subject",
+    "official_accuracy": 0.9875
+  },
+  "max_accuracy_difference_from_zorro_eval": 0.0,
+  "matches_zorro_eval": true
+}

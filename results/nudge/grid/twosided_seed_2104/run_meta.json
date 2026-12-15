@@ -1,0 +1,8 @@
+﻿{
+    "arm":  "twosided",
+    "seed":  2104,
+    "nudge_spec":  "that:0.003:N,what:-0.5:N,who:-0.5:N",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "da71661face342ca3d042b25a534d36d10fb1841",
+    "started":  "2026-12-04T20:44:36"
+}

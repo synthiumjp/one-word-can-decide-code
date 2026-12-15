@@ -1,0 +1,46 @@
+{
+  "name": "P__structformer_s2_final_with_pos",
+  "causal": false,
+  "causal_info": {},
+  "model_id": "omarmomen/structformer_s2_final_with_pos",
+  "revision": "369fd3f77c02e1507820c1348c96c7604b924d7c",
+  "model_dir": "C:\\Users\\anon\\AppData\\Local\\sf_models\\structformer_s2_final_with_pos",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 32000,
+    "mask_token": "<mask>",
+    "mask_token_id": 4,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "adds_special": "tok(s) -> ['<s>', 'p']..."
+  },
+  "load_info": {
+    "loader": "custom:structformer_as_hf.StructformerModel",
+    "missing": [],
+    "unexpected": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "dde361f2448951cc49777884c631e1f9eb6091d9d2bda0f9074b4dfaaecb3c22",
+  "n_pairs": 8000,
+  "limit": null,
+  "accuracy_overall": 0.538,
+  "accuracy_per_bench_pairs": {
+    "B": 0.538
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "B": 0.538
+  },
+  "n_pairs_per_bench": {
+    "B": 8000
+  }
+}

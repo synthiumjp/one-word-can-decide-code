@@ -1,0 +1,8 @@
+﻿{
+    "arm":  "benchtuned_ANY",
+    "seed":  2104,
+    "nudge_spec":  "even:-0.5:ANY,only:0.003:ANY,ever:-0.5:ANY,that:0.003:ANY,what:-0.5:ANY",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "da71661face342ca3d042b25a534d36d10fb1841",
+    "started":  "2026-12-04T21:39:16"
+}

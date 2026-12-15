@@ -1,0 +1,17 @@
+arm,seed,spec,run
+causal_baseline,2101,,causal_baseline_seed_2101
+causal_that_N,2101,that:0.003:N,causal_that_N_seed_2101
+causal_benchtuned_low,2101,"even:-0.5:ANY,only:0.003:ANY,ever:-0.5:ANY,that:0.003:ANY,what:-0.5:ANY",causal_benchtuned_low_seed_2101
+causal_benchtuned_high,2101,"even:-5:ANY,only:0.3:ANY,ever:-5:ANY,that:0.3:ANY,what:-5:ANY",causal_benchtuned_high_seed_2101
+causal_baseline,2102,,causal_baseline_seed_2102
+causal_that_N,2102,that:0.003:N,causal_that_N_seed_2102
+causal_benchtuned_low,2102,"even:-0.5:ANY,only:0.003:ANY,ever:-0.5:ANY,that:0.003:ANY,what:-0.5:ANY",causal_benchtuned_low_seed_2102
+causal_benchtuned_high,2102,"even:-5:ANY,only:0.3:ANY,ever:-5:ANY,that:0.3:ANY,what:-5:ANY",causal_benchtuned_high_seed_2102
+causal_baseline,2103,,causal_baseline_seed_2103
+causal_that_N,2103,that:0.003:N,causal_that_N_seed_2103
+causal_benchtuned_low,2103,"even:-0.5:ANY,only:0.003:ANY,ever:-0.5:ANY,that:0.003:ANY,what:-0.5:ANY",causal_benchtuned_low_seed_2103
+causal_benchtuned_high,2103,"even:-5:ANY,only:0.3:ANY,ever:-5:ANY,that:0.3:ANY,what:-5:ANY",causal_benchtuned_high_seed_2103
+causal_baseline,2104,,causal_baseline_seed_2104
+causal_that_N,2104,that:0.003:N,causal_that_N_seed_2104
+causal_benchtuned_low,2104,"even:-0.5:ANY,only:0.003:ANY,ever:-0.5:ANY,that:0.003:ANY,what:-0.5:ANY",causal_benchtuned_low_seed_2104
+causal_benchtuned_high,2104,"even:-5:ANY,only:0.3:ANY,ever:-5:ANY,that:0.3:ANY,what:-5:ANY",causal_benchtuned_high_seed_2104

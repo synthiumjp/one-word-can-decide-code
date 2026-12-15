@@ -1,0 +1,8038 @@
+{
+  "abe": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 221,
+      "JJ": 526,
+      "NN": 355,
+      "RB": 108,
+      "VB": 24,
+      "UH": 104,
+      "VBZ": 1
+    },
+    "majority_frac": 0.3928304705003734
+  },
+  "act": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 13,
+      "VB": 24,
+      "VBP": 10,
+      "NNP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "agra": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 11,
+      "NNP": 12,
+      "JJ": 2
+    },
+    "majority_frac": 0.48
+  },
+  "aim": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 2,
+      "VB": 6,
+      "NN": 7
+    },
+    "majority_frac": 0.4666666666666667
+  },
+  "aimee": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 8,
+      "VB": 4,
+      "NNP": 2,
+      "UH": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "aladdin": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "VBN": 4,
+      "NNP": 7,
+      "NN": 3,
+      "UH": 1
+    },
+    "majority_frac": 0.4666666666666667
+  },
+  "alec": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 16,
+      "NN": 25,
+      "VB": 1,
+      "JJ": 6,
+      "RB": 1
+    },
+    "majority_frac": 0.5102040816326531
+  },
+  "alexander": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 14,
+      "NNP": 13,
+      "UH": 1,
+      "JJ": 1
+    },
+    "majority_frac": 0.4827586206896552
+  },
+  "alice": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 40,
+      "NNP": 32,
+      "UH": 1,
+      "JJ": 2,
+      "RP": 1,
+      "VBP": 1,
+      "XX": 2
+    },
+    "majority_frac": 0.5063291139240507
+  },
+  "allison": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 12,
+      "NN": 12
+    },
+    "majority_frac": 0.5
+  },
+  "almond": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 23,
+      "JJ": 24,
+      "RB": 3,
+      "NNP": 30
+    },
+    "majority_frac": 0.375
+  },
+  "along": {
+    "primary": "Adv",
+    "secondary": "P",
+    "distribution": {
+      "IN": 149,
+      "RB": 159,
+      "RP": 61
+    },
+    "majority_frac": 0.43089430894308944
+  },
+  "amber": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 6,
+      "NNP": 5
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "amigo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 5,
+      "VB": 1,
+      "NNP": 3,
+      "JJ": 1
+    },
+    "majority_frac": 0.5
+  },
+  "amy": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "RB": 17,
+      "NN": 9,
+      "NNP": 9
+    },
+    "majority_frac": 0.4857142857142857
+  },
+  "anh": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 1,
+      "NNP": 2,
+      "JJ": 3,
+      "UH": 4,
+      "VBN": 1
+    },
+    "majority_frac": 0.36363636363636365
+  },
+  "answer": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 74,
+      "VB": 96,
+      "VBP": 4
+    },
+    "majority_frac": 0.5517241379310345
+  },
+  "ant": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 1,
+      "NN": 47,
+      "JJ": 67,
+      "NNP": 2
+    },
+    "majority_frac": 0.5726495726495726
+  },
+  "ar": {
+    "primary": "Name",
+    "secondary": "P",
+    "distribution": {
+      "UH": 2,
+      "IN": 4,
+      "NNP": 11,
+      "NN": 1,
+      "RP": 3
+    },
+    "majority_frac": 0.5238095238095238
+  },
+  "ari": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "XX": 1,
+      "NN": 14,
+      "RB": 12,
+      "NNP": 29,
+      "JJR": 4,
+      "JJ": 1,
+      "FW": 1
+    },
+    "majority_frac": 0.46774193548387094
+  },
+  "ariel": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 124,
+      "NN": 82,
+      "JJ": 8,
+      "VB": 2,
+      "IN": 1
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "around": {
+    "primary": "Adv",
+    "secondary": "P",
+    "distribution": {
+      "RB": 1774,
+      "IN": 923,
+      "RP": 387
+    },
+    "majority_frac": 0.5752269779507133
+  },
+  "arr": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "VB": 5,
+      "NNP": 6,
+      "XX": 1
+    },
+    "majority_frac": 0.5
+  },
+  "asparagus": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 8,
+      "NN": 11,
+      "NNP": 3
+    },
+    "majority_frac": 0.5
+  },
+  "aurora": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 14,
+      "NNP": 9,
+      "VB": 1
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "avocado": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 30,
+      "JJ": 12,
+      "VB": 9,
+      "NNP": 2,
+      "VBP": 4
+    },
+    "majority_frac": 0.5263157894736842
+  },
+  "avril": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 19,
+      "NNP": 13
+    },
+    "majority_frac": 0.59375
+  },
+  "b": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 187,
+      "LS": 138,
+      "FW": 3,
+      "NN": 269,
+      "XX": 12,
+      "CD": 11,
+      "DT": 2,
+      "$": 4,
+      "VBN": 1,
+      "UH": 1,
+      "IN": 1
+    },
+    "majority_frac": 0.4276629570747218
+  },
+  "baaaa": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "VB": 1,
+      "NN": 2,
+      "NNP": 5,
+      "RB": 1,
+      "JJ": 1
+    },
+    "majority_frac": 0.5
+  },
+  "backward": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 9,
+      "JJ": 7,
+      "NN": 1
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "badada": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 11,
+      "NNP": 12
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "bah": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "UH": 77,
+      "VB": 10,
+      "NNP": 7,
+      "NN": 39,
+      "JJ": 5
+    },
+    "majority_frac": 0.5579710144927537
+  },
+  "baked": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VBD": 8,
+      "VBN": 12,
+      "JJ": 12,
+      "NN": 1
+    },
+    "majority_frac": 0.36363636363636365
+  },
+  "baker": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 29,
+      "NN": 24
+    },
+    "majority_frac": 0.5471698113207547
+  },
+  "baldy": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 2,
+      "NN": 2,
+      "JJ": 5,
+      "NNP": 2,
+      "RB": 2,
+      "VB": 2
+    },
+    "majority_frac": 0.3333333333333333
+  },
+  "ballerina": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 21,
+      "NNP": 18,
+      "FW": 1
+    },
+    "majority_frac": 0.525
+  },
+  "bandana": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 5,
+      "NNP": 5
+    },
+    "majority_frac": 0.5
+  },
+  "barefoot": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 1,
+      "RB": 5,
+      "JJ": 5
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "barks": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBZ": 6,
+      "NNS": 6
+    },
+    "majority_frac": 0.5
+  },
+  "barry": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 6,
+      "JJ": 4,
+      "NN": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "bawk": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 7,
+      "NNP": 11,
+      "NN": 12
+    },
+    "majority_frac": 0.4
+  },
+  "beat": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 31,
+      "VBD": 24,
+      "NN": 40,
+      "VBN": 5,
+      "VBP": 7
+    },
+    "majority_frac": 0.37383177570093457
+  },
+  "becca": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "VBN": 9,
+      "NN": 27,
+      "VB": 4,
+      "NNP": 29,
+      "VBD": 2
+    },
+    "majority_frac": 0.4084507042253521
+  },
+  "beddie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 6,
+      "NNP": 5,
+      "VB": 2
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "belle": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 49,
+      "NN": 27,
+      "FW": 15,
+      "PRP": 1,
+      "VB": 1,
+      "JJ": 4,
+      "VBP": 2
+    },
+    "majority_frac": 0.494949494949495
+  },
+  "benjamin": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 13,
+      "NN": 11,
+      "VB": 2
+    },
+    "majority_frac": 0.5
+  },
+  "benny": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 7,
+      "NN": 10,
+      "VB": 2
+    },
+    "majority_frac": 0.5263157894736842
+  },
+  "bent": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 20,
+      "VBP": 8,
+      "VB": 6,
+      "VBD": 4
+    },
+    "majority_frac": 0.5263157894736842
+  },
+  "bertie": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 4,
+      "NN": 7,
+      "VB": 1,
+      "NNP": 2
+    },
+    "majority_frac": 0.5
+  },
+  "better": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 189,
+      "RBR": 1253,
+      "JJR": 1325,
+      "VB": 1
+    },
+    "majority_frac": 0.4786849710982659
+  },
+  "bing": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 10,
+      "NN": 8,
+      "NNP": 3
+    },
+    "majority_frac": 0.47619047619047616
+  },
+  "bingo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 12,
+      "NNP": 10,
+      "FW": 1
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "bite": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 546,
+      "VB": 466,
+      "VBP": 34,
+      "NNP": 1
+    },
+    "majority_frac": 0.5214899713467048
+  },
+  "bitty": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 9,
+      "NNP": 14,
+      "XX": 1,
+      "VBP": 1,
+      "NN": 6
+    },
+    "majority_frac": 0.45161290322580644
+  },
+  "blast": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 8,
+      "NN": 6,
+      "VBP": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "bleat": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 4,
+      "NNP": 3,
+      "VBP": 4
+    },
+    "majority_frac": 0.36363636363636365
+  },
+  "bleep": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 36,
+      "NN": 30,
+      "JJ": 19
+    },
+    "majority_frac": 0.4235294117647059
+  },
+  "blink": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 18,
+      "NNP": 16,
+      "NN": 4
+    },
+    "majority_frac": 0.47368421052631576
+  },
+  "bo": {
+    "primary": "P",
+    "secondary": "Name",
+    "distribution": {
+      "IN": 7,
+      "UH": 1,
+      "JJ": 1,
+      "NNP": 2,
+      "NN": 1
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "bobbie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 15,
+      "VB": 3,
+      "NNP": 18
+    },
+    "majority_frac": 0.5
+  },
+  "bobby": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 32,
+      "NNP": 44,
+      "NN": 3
+    },
+    "majority_frac": 0.5569620253164557
+  },
+  "bobo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 31,
+      "NNP": 31,
+      "VB": 2
+    },
+    "majority_frac": 0.484375
+  },
+  "bonk": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "VB": 28,
+      "NNP": 62,
+      "NN": 42,
+      "JJ": 5,
+      "VBD": 8,
+      "VBP": 2,
+      "RB": 3,
+      "UH": 1
+    },
+    "majority_frac": 0.4105960264900662
+  },
+  "bookshelf": {
+    "primary": "N",
+    "secondary": "Pro",
+    "distribution": {
+      "NN": 9,
+      "PRP": 8
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "boop": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "RB": 8,
+      "NNP": 126,
+      "NN": 90,
+      "UH": 12,
+      "VB": 2,
+      "JJ": 1,
+      "IN": 1
+    },
+    "majority_frac": 0.525
+  },
+  "bop": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 10,
+      "NN": 20,
+      "NNP": 5,
+      "UH": 1
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "bouillon": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 8,
+      "NNP": 8
+    },
+    "majority_frac": 0.5
+  },
+  "bounce": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 173,
+      "NN": 174,
+      "VBP": 34
+    },
+    "majority_frac": 0.4566929133858268
+  },
+  "bout": {
+    "primary": "Adj",
+    "secondary": "P",
+    "distribution": {
+      "JJ": 185,
+      "IN": 183,
+      "NN": 27,
+      "VBP": 10,
+      "RB": 11,
+      "VBN": 2,
+      "XX": 1,
+      "NNP": 1
+    },
+    "majority_frac": 0.44047619047619047
+  },
+  "bowling": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 37,
+      "VBG": 28
+    },
+    "majority_frac": 0.5692307692307692
+  },
+  "bowwow": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 11,
+      "NN": 10
+    },
+    "majority_frac": 0.5238095238095238
+  },
+  "bozo": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 39,
+      "NN": 20,
+      "VB": 5,
+      "JJ": 4
+    },
+    "majority_frac": 0.5735294117647058
+  },
+  "bravo": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 4,
+      "NN": 3,
+      "VBD": 1,
+      "UH": 5,
+      "VB": 1
+    },
+    "majority_frac": 0.35714285714285715
+  },
+  "brrm": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 8,
+      "NN": 6,
+      "NNP": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "brush": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 358,
+      "NN": 445,
+      "VBP": 82,
+      "NNP": 27
+    },
+    "majority_frac": 0.48793859649122806
+  },
+  "brushu": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 10,
+      "NN": 8
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "bryce": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 4,
+      "JJ": 2,
+      "NNP": 4
+    },
+    "majority_frac": 0.4
+  },
+  "bubbly": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "RB": 9,
+      "NN": 6,
+      "JJ": 1
+    },
+    "majority_frac": 0.5625
+  },
+  "bud": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 19,
+      "NN": 44,
+      "JJ": 4,
+      "VB": 13,
+      "VBP": 1
+    },
+    "majority_frac": 0.5432098765432098
+  },
+  "buffalo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 16,
+      "NNP": 9,
+      "VB": 2,
+      "JJ": 2
+    },
+    "majority_frac": 0.5517241379310345
+  },
+  "building": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 188,
+      "NN": 164
+    },
+    "majority_frac": 0.5340909090909091
+  },
+  "bum": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 35,
+      "NN": 52
+    },
+    "majority_frac": 0.5977011494252874
+  },
+  "burp": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 32,
+      "VB": 17,
+      "VBP": 9
+    },
+    "majority_frac": 0.5517241379310345
+  },
+  "butch": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 16,
+      "NNP": 13,
+      "VB": 1,
+      "JJ": 2
+    },
+    "majority_frac": 0.5
+  },
+  "buzz": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 73,
+      "VB": 25,
+      "JJ": 11,
+      "VBN": 11,
+      "NNP": 1,
+      "RB": 2,
+      "VBD": 1
+    },
+    "majority_frac": 0.5887096774193549
+  },
+  "c": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 196,
+      "NN": 302,
+      "XX": 31,
+      "IN": 7,
+      "UH": 6,
+      "LS": 22,
+      ".": 1,
+      "VBP": 5,
+      "VB": 3,
+      "TO": 1,
+      "DT": 1,
+      "CD": 1
+    },
+    "majority_frac": 0.5243055555555556
+  },
+  "cantaloupe": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 5,
+      "NNP": 5,
+      "JJ": 2,
+      "UH": 3
+    },
+    "majority_frac": 0.3333333333333333
+  },
+  "cara": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "PRP": 1,
+      "NNP": 12,
+      "NN": 16,
+      "UH": 3
+    },
+    "majority_frac": 0.5
+  },
+  "carrie": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 4,
+      "NNP": 2,
+      "NN": 5
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "carwin": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 6,
+      "VB": 3,
+      "NNP": 5
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "cassowary": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 4,
+      "NNP": 5,
+      "RB": 1,
+      "NN": 1
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "catherine": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 166,
+      "NNP": 166,
+      "RB": 51,
+      "JJ": 7,
+      "UH": 2,
+      "VB": 1
+    },
+    "majority_frac": 0.4223918575063613
+  },
+  "cause": {
+    "primary": "V",
+    "secondary": "P",
+    "distribution": {
+      "VB": 344,
+      "IN": 291,
+      "VBP": 65,
+      "NN": 74,
+      "UH": 2,
+      "NNP": 1
+    },
+    "majority_frac": 0.44272844272844275
+  },
+  "celia": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 8,
+      "NNP": 11,
+      "JJ": 2
+    },
+    "majority_frac": 0.5238095238095238
+  },
+  "chaos": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 8,
+      "NNP": 8
+    },
+    "majority_frac": 0.5
+  },
+  "charge": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 22,
+      "VB": 22,
+      "VBP": 1
+    },
+    "majority_frac": 0.4888888888888889
+  },
+  "charlie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 115,
+      "NN": 118,
+      "UH": 2
+    },
+    "majority_frac": 0.502127659574468
+  },
+  "chase": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 10,
+      "VB": 54,
+      "NN": 61
+    },
+    "majority_frac": 0.488
+  },
+  "chat": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 6,
+      "NN": 6
+    },
+    "majority_frac": 0.5
+  },
+  "cheeky": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 6,
+      "JJ": 7,
+      "NN": 2
+    },
+    "majority_frac": 0.4666666666666667
+  },
+  "cheep": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 29,
+      "NN": 38,
+      "JJ": 2,
+      "VB": 2,
+      "VBG": 3,
+      "VBP": 1
+    },
+    "majority_frac": 0.5066666666666667
+  },
+  "cheer": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 10,
+      "VB": 11,
+      "VBP": 1,
+      "NNP": 3
+    },
+    "majority_frac": 0.44
+  },
+  "chewy": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NN": 8,
+      "JJ": 12,
+      "NNS": 8
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "chick": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 179,
+      "NNP": 104,
+      "JJ": 21
+    },
+    "majority_frac": 0.5888157894736842
+  },
+  "chickadee": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 13,
+      "VBN": 2,
+      "NNP": 3,
+      "NN": 6
+    },
+    "majority_frac": 0.5416666666666666
+  },
+  "chicky": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 8,
+      "JJ": 8,
+      "NNP": 2
+    },
+    "majority_frac": 0.4444444444444444
+  },
+  "chop": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 31,
+      "NN": 6,
+      "VB": 32,
+      "VBP": 6,
+      "JJ": 1
+    },
+    "majority_frac": 0.42105263157894735
+  },
+  "chrissy": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 7,
+      "JJ": 2,
+      "NN": 4,
+      "RB": 1
+    },
+    "majority_frac": 0.5
+  },
+  "chubby": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 13,
+      "JJ": 8,
+      "VB": 2,
+      "NN": 6
+    },
+    "majority_frac": 0.4482758620689655
+  },
+  "chuckie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 9,
+      "VB": 1,
+      "NN": 10
+    },
+    "majority_frac": 0.5
+  },
+  "chug": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 24,
+      "VBD": 16,
+      "NN": 110,
+      "JJ": 9,
+      "NNP": 73,
+      "VBP": 4,
+      "UH": 2,
+      "RP": 1
+    },
+    "majority_frac": 0.4602510460251046
+  },
+  "cinnamon": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 27,
+      "NNP": 15,
+      "JJ": 26
+    },
+    "majority_frac": 0.39705882352941174
+  },
+  "claire": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 9,
+      "VB": 2,
+      "NNP": 7,
+      "JJ": 5
+    },
+    "majority_frac": 0.391304347826087
+  },
+  "clapping": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 21,
+      "NN": 16
+    },
+    "majority_frac": 0.5675675675675675
+  },
+  "clean": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 626,
+      "VB": 700,
+      "NNP": 13,
+      "NN": 4,
+      "VBP": 53,
+      "VBD": 1,
+      "VBN": 1
+    },
+    "majority_frac": 0.5007153075822603
+  },
+  "cleo": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 5,
+      "NN": 4,
+      "NNP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "clop": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 1,
+      "NN": 18,
+      "NNP": 14
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "coco": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 11,
+      "JJ": 16,
+      "NN": 3
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "colored": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "VBN": 23,
+      "VBD": 21,
+      "JJ": 39
+    },
+    "majority_frac": 0.46987951807228917
+  },
+  "comb": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 139,
+      "NN": 202,
+      "JJ": 1,
+      "NNP": 34,
+      "VBP": 19
+    },
+    "majority_frac": 0.5113924050632911
+  },
+  "combs": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBZ": 10,
+      "NNS": 8
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "comfy": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 22,
+      "VBN": 21,
+      "NN": 2,
+      "VBP": 1,
+      "VBD": 3
+    },
+    "majority_frac": 0.4489795918367347
+  },
+  "connecticut": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 8,
+      "VB": 5,
+      "JJ": 1,
+      "NNP": 3
+    },
+    "majority_frac": 0.47058823529411764
+  },
+  "copy": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 18,
+      "VB": 15,
+      "VBP": 9
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "corduroy": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "VBP": 8,
+      "VB": 37,
+      "JJ": 4,
+      "NNP": 21,
+      "NN": 12
+    },
+    "majority_frac": 0.45121951219512196
+  },
+  "cornmeal": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "VB": 1,
+      "NN": 5,
+      "RB": 3,
+      "JJ": 1
+    },
+    "majority_frac": 0.5
+  },
+  "cost": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBD": 10,
+      "VB": 67,
+      "NN": 23,
+      "VBP": 13
+    },
+    "majority_frac": 0.5929203539823009
+  },
+  "cover": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 182,
+      "VB": 204,
+      "VBP": 21
+    },
+    "majority_frac": 0.5012285012285013
+  },
+  "crack": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 26,
+      "VB": 92,
+      "NN": 57
+    },
+    "majority_frac": 0.5257142857142857
+  },
+  "crashes": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBZ": 5,
+      "NNS": 5
+    },
+    "majority_frac": 0.5
+  },
+  "creepy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 6,
+      "JJ": 7,
+      "NN": 1
+    },
+    "majority_frac": 0.5
+  },
+  "croak": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 4,
+      "NN": 7,
+      "VB": 1
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "cross": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 47,
+      "VB": 75,
+      "VBP": 8,
+      "NNP": 4,
+      "JJ": 2
+    },
+    "majority_frac": 0.5514705882352942
+  },
+  "cucumber": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 15,
+      "NNP": 10,
+      "JJ": 1
+    },
+    "majority_frac": 0.5769230769230769
+  },
+  "curl": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 1,
+      "NNS": 6,
+      "VBZ": 2,
+      "VBP": 3,
+      "NN": 6,
+      "VB": 7
+    },
+    "majority_frac": 0.28
+  },
+  "dadada": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 31,
+      "NN": 25
+    },
+    "majority_frac": 0.5535714285714286
+  },
+  "dadaji": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 17,
+      "NNP": 26,
+      "VB": 1
+    },
+    "majority_frac": 0.5909090909090909
+  },
+  "dadda": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 9,
+      "JJ": 3,
+      "NNP": 9
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "daddys": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 3,
+      "UH": 1,
+      "JJ": 6,
+      "VB": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "dale": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 13,
+      "RB": 7,
+      "NN": 12,
+      "NNP": 7,
+      "VBP": 1
+    },
+    "majority_frac": 0.325
+  },
+  "dance": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 247,
+      "VB": 251,
+      "VBP": 37,
+      "NNP": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.46741154562383613
+  },
+  "darn": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "JJ": 11,
+      "RB": 3,
+      "UH": 7,
+      "VBD": 1,
+      "VB": 1,
+      "NN": 1,
+      "NNP": 1
+    },
+    "majority_frac": 0.44
+  },
+  "dat": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 25,
+      "NN": 9,
+      "VB": 2,
+      "VBZ": 11,
+      "JJ": 16,
+      "NNS": 1,
+      "VBD": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.3787878787878788
+  },
+  "dayja": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 10,
+      "NN": 9,
+      "VB": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.47619047619047616
+  },
+  "dean": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 15,
+      "NNP": 19,
+      "VB": 1,
+      "JJ": 2
+    },
+    "majority_frac": 0.5135135135135135
+  },
+  "dear": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 175,
+      "NN": 164,
+      "JJ": 176,
+      "VB": 6,
+      "VBP": 1,
+      "NNP": 2
+    },
+    "majority_frac": 0.33587786259541985
+  },
+  "debbie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 28,
+      "NNP": 47,
+      "VB": 4,
+      "JJ": 1
+    },
+    "majority_frac": 0.5875
+  },
+  "dede": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NNS": 13,
+      "VBP": 2,
+      "VB": 8,
+      "NN": 5
+    },
+    "majority_frac": 0.4642857142857143
+  },
+  "deedle": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 9,
+      "JJ": 2,
+      "NN": 6
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "dialing": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBG": 4,
+      "NN": 5,
+      "VBP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "dick": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 16,
+      "NN": 26,
+      "VB": 3
+    },
+    "majority_frac": 0.5777777777777777
+  },
+  "digby": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 5,
+      "JJ": 1,
+      "NN": 3,
+      "VB": 1
+    },
+    "majority_frac": 0.5
+  },
+  "dijou": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 4,
+      "JJ": 3,
+      "NN": 7
+    },
+    "majority_frac": 0.5
+  },
+  "dinnertime": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 5,
+      "NN": 6,
+      "UH": 1
+    },
+    "majority_frac": 0.5
+  },
+  "dip": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 28,
+      "NN": 24,
+      "VBP": 7,
+      "NNP": 5
+    },
+    "majority_frac": 0.4375
+  },
+  "dipsy": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 20,
+      "VB": 15,
+      "NNP": 6,
+      "JJ": 1
+    },
+    "majority_frac": 0.47619047619047616
+  },
+  "disneyland": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 16,
+      "VB": 12
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "doc": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 15,
+      "NN": 11,
+      "PRP": 2
+    },
+    "majority_frac": 0.5357142857142857
+  },
+  "doh": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 16,
+      "NN": 20
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "dong": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 35,
+      "NN": 27,
+      "JJ": 5
+    },
+    "majority_frac": 0.5223880597014925
+  },
+  "donna": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 1,
+      "NNP": 58,
+      "NN": 40,
+      "VB": 8,
+      "RB": 1,
+      "VBN": 1
+    },
+    "majority_frac": 0.5321100917431193
+  },
+  "doo": {
+    "primary": "Name",
+    "secondary": "Adv",
+    "distribution": {
+      "VB": 160,
+      "NNP": 209,
+      "UH": 185,
+      "NN": 133,
+      "VBP": 8,
+      "FW": 1,
+      "NNS": 1,
+      "XX": 2,
+      "VBZ": 1
+    },
+    "majority_frac": 0.2985714285714286
+  },
+  "dotty": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 6,
+      "NNP": 4,
+      "NN": 3
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "doug": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "NNP": 3,
+      "UH": 4,
+      "NN": 7,
+      "JJ": 1
+    },
+    "majority_frac": 0.4666666666666667
+  },
+  "drill": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 36,
+      "VB": 41,
+      "NNP": 1
+    },
+    "majority_frac": 0.5256410256410257
+  },
+  "drip": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 17,
+      "VB": 34,
+      "NNP": 18
+    },
+    "majority_frac": 0.4927536231884058
+  },
+  "drool": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 10,
+      "VBP": 2,
+      "NNP": 3,
+      "VB": 6
+    },
+    "majority_frac": 0.47619047619047616
+  },
+  "dry": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 260,
+      "VB": 276,
+      "VBP": 15,
+      "RB": 2
+    },
+    "majority_frac": 0.49909584086799275
+  },
+  "du": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 24,
+      "UH": 27,
+      "XX": 4,
+      "IN": 1
+    },
+    "majority_frac": 0.48214285714285715
+  },
+  "dub": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 28,
+      "JJ": 8,
+      "VBP": 1,
+      "VB": 12,
+      "NNP": 8
+    },
+    "majority_frac": 0.49122807017543857
+  },
+  "dumbo": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 44,
+      "JJ": 17,
+      "VB": 5,
+      "NNP": 6,
+      "RB": 2,
+      "JJR": 2
+    },
+    "majority_frac": 0.5789473684210527
+  },
+  "dune": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 7,
+      "FW": 1,
+      "JJ": 4,
+      "NNP": 1
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "duper": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 8,
+      "JJR": 8,
+      "VBN": 1
+    },
+    "majority_frac": 0.47058823529411764
+  },
+  "e": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "LS": 49,
+      "XX": 38,
+      "NNP": 268,
+      "NN": 256,
+      "FW": 2,
+      "VBP": 1,
+      "DT": 1
+    },
+    "majority_frac": 0.43577235772357725
+  },
+  "east": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 9,
+      "RB": 3,
+      "NN": 8,
+      "JJ": 2
+    },
+    "majority_frac": 0.4090909090909091
+  },
+  "eddy": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 11,
+      "NN": 11,
+      "JJ": 5,
+      "VBD": 1
+    },
+    "majority_frac": 0.39285714285714285
+  },
+  "eeat": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 15,
+      "VB": 8,
+      "VBP": 2,
+      "NN": 1
+    },
+    "majority_frac": 0.5769230769230769
+  },
+  "eee": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 5,
+      "NNP": 8,
+      "NN": 7,
+      "UH": 1
+    },
+    "majority_frac": 0.38095238095238093
+  },
+  "eggy": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 7,
+      "NN": 8,
+      "NNP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "ehrm": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 16,
+      "VB": 3,
+      "NNP": 7,
+      "UH": 1,
+      "NNS": 1,
+      "VBP": 2
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "eighteenth": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 13,
+      "JJ": 3,
+      "NN": 9
+    },
+    "majority_frac": 0.52
+  },
+  "elaine": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 3,
+      "JJ": 9,
+      "NNP": 4,
+      "VB": 1
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "eleventh": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 5,
+      "NN": 9,
+      "NNP": 3
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "ellen": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "VBD": 5,
+      "JJ": 11,
+      "NNP": 3,
+      "RB": 1,
+      "NN": 2
+    },
+    "majority_frac": 0.5
+  },
+  "elliot": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 31,
+      "NN": 27,
+      "UH": 1
+    },
+    "majority_frac": 0.5254237288135594
+  },
+  "elmo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNS": 226,
+      "NNP": 151,
+      "NN": 1,
+      "JJ": 15
+    },
+    "majority_frac": 0.5750636132315522
+  },
+  "ema": {
+    "primary": "Name",
+    "secondary": "Wh",
+    "distribution": {
+      "NNP": 19,
+      "WRB": 10,
+      "RB": 4,
+      "JJ": 1,
+      "FW": 1
+    },
+    "majority_frac": 0.5428571428571428
+  },
+  "emerson": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 7,
+      "NNP": 6
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "emma": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 87,
+      "NN": 67,
+      "UH": 3,
+      "JJ": 9,
+      "VB": 1
+    },
+    "majority_frac": 0.5209580838323353
+  },
+  "emmy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 5,
+      "NN": 3,
+      "JJ": 7,
+      "VB": 1
+    },
+    "majority_frac": 0.4375
+  },
+  "ends": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NNS": 26,
+      "VBZ": 19
+    },
+    "majority_frac": 0.5777777777777777
+  },
+  "english": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 25,
+      "NN": 2,
+      "JJ": 20
+    },
+    "majority_frac": 0.5319148936170213
+  },
+  "ericka": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 6,
+      "NNP": 6,
+      "VB": 11,
+      "VBP": 1
+    },
+    "majority_frac": 0.4583333333333333
+  },
+  "eskimo": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 6,
+      "VB": 6,
+      "NN": 4
+    },
+    "majority_frac": 0.375
+  },
+  "eve": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 267,
+      "NN": 288,
+      "JJ": 1,
+      "VB": 147,
+      "VBP": 9
+    },
+    "majority_frac": 0.4044943820224719
+  },
+  "ew": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "UH": 11,
+      "NNP": 44,
+      "JJ": 16,
+      "RB": 4,
+      "VB": 2,
+      "IN": 2,
+      "VBD": 1
+    },
+    "majority_frac": 0.55
+  },
+  "exhausted": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "VBN": 5,
+      "JJ": 10,
+      "VBD": 2
+    },
+    "majority_frac": 0.5882352941176471
+  },
+  "fart": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 9,
+      "JJ": 6,
+      "VB": 1
+    },
+    "majority_frac": 0.5625
+  },
+  "feeder": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJR": 19,
+      "NN": 18,
+      "RB": 1,
+      "JJ": 1
+    },
+    "majority_frac": 0.48717948717948717
+  },
+  "fella": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 3,
+      "NN": 8,
+      "NNS": 2,
+      "JJ": 1
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "fer": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 7,
+      "NN": 3,
+      "VBP": 3
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "feria": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 5,
+      "NNS": 6
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "feta": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 6,
+      "NN": 10,
+      "VB": 2
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "fiddler": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJR": 6,
+      "NNP": 14,
+      "NN": 6
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "fifth": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 23,
+      "NNP": 4,
+      "NN": 17
+    },
+    "majority_frac": 0.5227272727272727
+  },
+  "fisher": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 6,
+      "NNP": 3,
+      "JJ": 4
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "flicker": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "VBP": 1,
+      "NN": 4,
+      "JJ": 4,
+      "VB": 1
+    },
+    "majority_frac": 0.4
+  },
+  "float": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 12,
+      "VB": 22,
+      "NN": 15
+    },
+    "majority_frac": 0.4489795918367347
+  },
+  "floats": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBZ": 8,
+      "NNS": 6
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "floppity": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 8,
+      "VB": 6
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "flush": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VBP": 6,
+      "VB": 22,
+      "JJ": 9,
+      "NN": 2
+    },
+    "majority_frac": 0.5641025641025641
+  },
+  "foo": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 4,
+      "NNP": 6,
+      "VB": 2
+    },
+    "majority_frac": 0.5
+  },
+  "fozzie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 5,
+      "NNP": 6,
+      "NN": 4,
+      "JJ": 2
+    },
+    "majority_frac": 0.35294117647058826
+  },
+  "fraser": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 119,
+      "NNP": 142,
+      "JJR": 8,
+      "VB": 2
+    },
+    "majority_frac": 0.5239852398523985
+  },
+  "fred": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 31,
+      "NN": 18,
+      "JJ": 11,
+      "VBN": 17,
+      "VB": 2,
+      "VBD": 1
+    },
+    "majority_frac": 0.3875
+  },
+  "fried": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 6,
+      "VBN": 7,
+      "VBD": 1
+    },
+    "majority_frac": 0.5
+  },
+  "frightened": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 22,
+      "VBN": 3,
+      "VBD": 12
+    },
+    "majority_frac": 0.5945945945945946
+  },
+  "fritz": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 8,
+      "NN": 9
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "froggy": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 20,
+      "NN": 26,
+      "NNP": 1
+    },
+    "majority_frac": 0.5531914893617021
+  },
+  "fry": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 8,
+      "NN": 14,
+      "VB": 13,
+      "VBP": 2,
+      "JJ": 4,
+      "RB": 1
+    },
+    "majority_frac": 0.3333333333333333
+  },
+  "fun": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 886,
+      "JJ": 710,
+      "VB": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.5544430538172715
+  },
+  "fuss": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 15,
+      "NNP": 7,
+      "VB": 9,
+      "VBP": 1
+    },
+    "majority_frac": 0.46875
+  },
+  "g": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 87,
+      "VB": 3,
+      "XX": 4,
+      "NNP": 83,
+      "NN": 108,
+      "JJ": 4,
+      "RB": 2,
+      "NNS": 11,
+      "PRP": 8,
+      "VBP": 2,
+      "IN": 3
+    },
+    "majority_frac": 0.34285714285714286
+  },
+  "gail": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 47,
+      "VB": 39,
+      "NNP": 39,
+      "VBP": 3
+    },
+    "majority_frac": 0.3671875
+  },
+  "garfield": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 8,
+      "VBN": 1,
+      "NN": 5,
+      "JJ": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "garlic": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 23,
+      "JJ": 11,
+      "NNP": 6,
+      "VBP": 1
+    },
+    "majority_frac": 0.5609756097560976
+  },
+  "gary": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 7,
+      "NNP": 8
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "gaspard": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "JJ": 10,
+      "RB": 8,
+      "NN": 3,
+      "NNP": 6
+    },
+    "majority_frac": 0.37037037037037035
+  },
+  "geese": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 28,
+      "NNP": 18,
+      "NN": 2,
+      "NNS": 3,
+      "NNPS": 19
+    },
+    "majority_frac": 0.4
+  },
+  "gerald": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 11,
+      "NNP": 17,
+      "UH": 1
+    },
+    "majority_frac": 0.5862068965517241
+  },
+  "german": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 10,
+      "NN": 5,
+      "NNP": 4
+    },
+    "majority_frac": 0.5263157894736842
+  },
+  "gerry": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "VB": 29,
+      "NN": 35,
+      "NNP": 53,
+      "JJ": 11,
+      "VBP": 2,
+      "UH": 1,
+      "RB": 1
+    },
+    "majority_frac": 0.4015151515151515
+  },
+  "gespard": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 5,
+      "NN": 5,
+      "JJ": 2
+    },
+    "majority_frac": 0.4166666666666667
+  },
+  "giggle": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 3,
+      "NN": 13,
+      "VB": 12,
+      "JJ": 9
+    },
+    "majority_frac": 0.35135135135135137
+  },
+  "givin": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 6,
+      "VBP": 4,
+      "NNP": 3,
+      "VB": 1
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "glenmae": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "UH": 7,
+      "NN": 7,
+      "JJ": 3,
+      "VB": 1,
+      "VBN": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.35
+  },
+  "gluing": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 11,
+      "NN": 9
+    },
+    "majority_frac": 0.55
+  },
+  "goat": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 136,
+      "NNP": 92,
+      "VB": 6,
+      "FW": 1
+    },
+    "majority_frac": 0.5787234042553191
+  },
+  "gobble": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 27,
+      "FW": 8,
+      "JJ": 88,
+      "NN": 13,
+      "VB": 11,
+      "VBP": 6
+    },
+    "majority_frac": 0.5751633986928104
+  },
+  "goldie": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 13,
+      "VB": 21,
+      "NN": 6,
+      "NNP": 6
+    },
+    "majority_frac": 0.45652173913043476
+  },
+  "gonzo": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 6,
+      "NNS": 5,
+      "NN": 1
+    },
+    "majority_frac": 0.5
+  },
+  "goo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 2,
+      "NN": 22,
+      "NNP": 18
+    },
+    "majority_frac": 0.5238095238095238
+  },
+  "goodness": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "UH": 684,
+      "NN": 441,
+      "VB": 16,
+      "NNP": 1
+    },
+    "majority_frac": 0.5989492119089317
+  },
+  "googey": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 19,
+      "PRP": 5,
+      "NN": 11,
+      "NNS": 2,
+      "FW": 1
+    },
+    "majority_frac": 0.5
+  },
+  "gotcha": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 33,
+      "NN": 29,
+      "JJ": 2,
+      "NNP": 3,
+      "UH": 2
+    },
+    "majority_frac": 0.4782608695652174
+  },
+  "grant": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 2,
+      "NN": 6,
+      "NNP": 3
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "grey": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 48,
+      "VB": 7,
+      "NN": 28,
+      "NNP": 4
+    },
+    "majority_frac": 0.5517241379310345
+  },
+  "groundhog": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 3,
+      "NN": 3,
+      "NNP": 4
+    },
+    "majority_frac": 0.4
+  },
+  "growl": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 3,
+      "VB": 6,
+      "NN": 8
+    },
+    "majority_frac": 0.47058823529411764
+  },
+  "gruff": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 6,
+      "NN": 1,
+      "NNP": 6
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "guide": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 6,
+      "NN": 5
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "gus": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "VB": 1,
+      "NNP": 11,
+      "NN": 11,
+      "JJ": 10,
+      "UH": 1
+    },
+    "majority_frac": 0.3235294117647059
+  },
+  "gymboree": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 19,
+      "VB": 8,
+      "JJ": 5,
+      "NNP": 1
+    },
+    "majority_frac": 0.5757575757575758
+  },
+  "h": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 123,
+      "NNP": 24,
+      "NN": 125,
+      "XX": 3,
+      "IN": 1,
+      "VB": 2,
+      "JJ": 1
+    },
+    "majority_frac": 0.44802867383512546
+  },
+  "handed": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 6,
+      "VBN": 12,
+      "VBD": 6
+    },
+    "majority_frac": 0.5
+  },
+  "harvey": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 29,
+      "VB": 13,
+      "VBP": 5,
+      "NNP": 8
+    },
+    "majority_frac": 0.5272727272727272
+  },
+  "hasta": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 2,
+      "VBP": 4,
+      "NN": 4
+    },
+    "majority_frac": 0.4
+  },
+  "heat": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 46,
+      "VB": 29,
+      "VBP": 5
+    },
+    "majority_frac": 0.575
+  },
+  "her": {
+    "primary": "Det",
+    "secondary": "Pro",
+    "distribution": {
+      "PRP": 4274,
+      "PRP$": 4597
+    },
+    "majority_frac": 0.5182053883440424
+  },
+  "hiss": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 8,
+      "NNP": 4,
+      "NN": 1,
+      "VB": 1,
+      "VBP": 2
+    },
+    "majority_frac": 0.5
+  },
+  "hitch": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 4,
+      "NN": 5,
+      "VBD": 1
+    },
+    "majority_frac": 0.5
+  },
+  "holy": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 19,
+      "JJ": 19
+    },
+    "majority_frac": 0.5
+  },
+  "hon": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "JJ": 67,
+      "NN": 32,
+      "UH": 33,
+      "RB": 5,
+      "NNP": 17,
+      "PRP": 2,
+      "VB": 1
+    },
+    "majority_frac": 0.4267515923566879
+  },
+  "hondo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 6,
+      "NN": 7
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "honk": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 57,
+      "NN": 33,
+      "JJ": 5,
+      "PRP": 1,
+      "VBP": 4,
+      "NNP": 6
+    },
+    "majority_frac": 0.5377358490566038
+  },
+  "hoof": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 5,
+      "NNP": 4,
+      "JJ": 1
+    },
+    "majority_frac": 0.5
+  },
+  "hook": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 135,
+      "NN": 108,
+      "VBP": 18
+    },
+    "majority_frac": 0.5172413793103449
+  },
+  "hoot": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 17,
+      "VBP": 3,
+      "JJ": 4,
+      "VB": 2,
+      "NNP": 3
+    },
+    "majority_frac": 0.5862068965517241
+  },
+  "hop": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 203,
+      "NN": 108,
+      "VB": 103,
+      "VBP": 17,
+      "XX": 1
+    },
+    "majority_frac": 0.4699074074074074
+  },
+  "huggie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 5,
+      "VB": 5,
+      "NN": 7,
+      "UH": 1
+    },
+    "majority_frac": 0.3888888888888889
+  },
+  "hula": {
+    "primary": "Adj",
+    "secondary": "P",
+    "distribution": {
+      "JJ": 10,
+      "IN": 4,
+      "CD": 2,
+      "NFP": 1,
+      "NNP": 4,
+      "NNS": 3,
+      "VBD": 1,
+      "NN": 1
+    },
+    "majority_frac": 0.38461538461538464
+  },
+  "humm": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 7,
+      "NN": 16,
+      "VB": 6,
+      "JJ": 2
+    },
+    "majority_frac": 0.5161290322580645
+  },
+  "hungarian": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 13,
+      "NNP": 5,
+      "NN": 9
+    },
+    "majority_frac": 0.48148148148148145
+  },
+  "hush": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 39,
+      "VB": 9,
+      "NN": 20,
+      "VBP": 1,
+      "VBD": 1
+    },
+    "majority_frac": 0.5571428571428572
+  },
+  "hyper": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 6,
+      "NN": 8,
+      "NNP": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "ian": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 8,
+      "NN": 13,
+      "NNP": 10
+    },
+    "majority_frac": 0.41935483870967744
+  },
+  "icing": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 21,
+      "NN": 15
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "indian": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 33,
+      "NN": 29,
+      "NNP": 34
+    },
+    "majority_frac": 0.3541666666666667
+  },
+  "inez": {
+    "primary": "Name",
+    "secondary": "Pro",
+    "distribution": {
+      "NNP": 9,
+      "JJ": 1,
+      "PRP": 9,
+      "NN": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "insect": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 5,
+      "NN": 8,
+      "JJ": 1
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "inside": {
+    "primary": "Adv",
+    "secondary": "P",
+    "distribution": {
+      "RB": 737,
+      "IN": 515,
+      "NN": 53,
+      "JJ": 22,
+      "RP": 3
+    },
+    "majority_frac": 0.5541353383458647
+  },
+  "ivy": {
+    "primary": "N",
+    "secondary": "Pro",
+    "distribution": {
+      "NNP": 4,
+      "NN": 7,
+      "UH": 3,
+      "PRP": 6
+    },
+    "majority_frac": 0.35
+  },
+  "jack": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 192,
+      "NNP": 189,
+      "VB": 3
+    },
+    "majority_frac": 0.5
+  },
+  "jamie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 4,
+      "NN": 45,
+      "NNP": 76,
+      "UH": 1,
+      "RB": 1,
+      "VBP": 2,
+      "VB": 3
+    },
+    "majority_frac": 0.5757575757575758
+  },
+  "jane": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 39,
+      "VB": 1,
+      "NNP": 39,
+      "JJ": 15
+    },
+    "majority_frac": 0.4148936170212766
+  },
+  "jason": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 11,
+      "NNP": 15
+    },
+    "majority_frac": 0.5769230769230769
+  },
+  "jedi": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 7,
+      "JJ": 2,
+      "NNP": 4
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "jello": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "UH": 21,
+      "NNP": 27,
+      "RB": 3,
+      "NN": 22,
+      "RBR": 1,
+      "JJR": 1,
+      "XX": 1
+    },
+    "majority_frac": 0.35526315789473684
+  },
+  "jelly": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NN": 63,
+      "JJ": 107,
+      "RB": 52,
+      "NNP": 1,
+      "JJR": 1
+    },
+    "majority_frac": 0.47767857142857145
+  },
+  "jenell": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 35,
+      "NNP": 36
+    },
+    "majority_frac": 0.5070422535211268
+  },
+  "jenessa": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 7,
+      "NN": 8,
+      "VB": 2
+    },
+    "majority_frac": 0.47058823529411764
+  },
+  "jenko": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "VB": 2,
+      "JJ": 5,
+      "NNP": 14,
+      "RB": 3
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "jiggle": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 4,
+      "NNP": 5,
+      "NN": 1,
+      "VB": 3
+    },
+    "majority_frac": 0.38461538461538464
+  },
+  "jingle": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 10,
+      "NN": 26,
+      "JJ": 36,
+      "VBP": 1,
+      "XX": 4,
+      "VB": 3
+    },
+    "majority_frac": 0.45
+  },
+  "joanna": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 35,
+      "UH": 4,
+      "NN": 27,
+      "NNS": 16,
+      "VB": 1
+    },
+    "majority_frac": 0.42168674698795183
+  },
+  "jose": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 9,
+      "JJ": 5,
+      "NNP": 2
+    },
+    "majority_frac": 0.5625
+  },
+  "junior": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 6,
+      "JJ": 5
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "junky": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 10,
+      "VB": 1,
+      "NN": 7,
+      "NNP": 1
+    },
+    "majority_frac": 0.5263157894736842
+  },
+  "kaaee": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 3,
+      "NNP": 9,
+      "NN": 4
+    },
+    "majority_frac": 0.5625
+  },
+  "karate": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 3,
+      "NN": 3,
+      "VB": 4
+    },
+    "majority_frac": 0.4
+  },
+  "kate": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 14,
+      "VB": 34,
+      "RB": 16,
+      "NN": 32,
+      "NNP": 14,
+      "VBP": 2,
+      "UH": 1
+    },
+    "majority_frac": 0.3008849557522124
+  },
+  "kathy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 31,
+      "JJ": 37,
+      "NN": 14,
+      "VB": 1
+    },
+    "majority_frac": 0.4457831325301205
+  },
+  "katie": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 80,
+      "UH": 18,
+      "NN": 29,
+      "VB": 39,
+      "VBN": 4,
+      "JJ": 4,
+      "RP": 1,
+      "RB": 2,
+      "TO": 1
+    },
+    "majority_frac": 0.449438202247191
+  },
+  "kicks": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBZ": 7,
+      "NNS": 7
+    },
+    "majority_frac": 0.5
+  },
+  "kiddo": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 4,
+      "NNS": 9,
+      "VB": 2,
+      "UH": 2,
+      "FW": 4,
+      "NNP": 20
+    },
+    "majority_frac": 0.4878048780487805
+  },
+  "kiki": {
+    "primary": "Name",
+    "secondary": "Adv",
+    "distribution": {
+      "NNP": 12,
+      "JJ": 4,
+      "RB": 7,
+      "NN": 1
+    },
+    "majority_frac": 0.5
+  },
+  "kissy": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "VB": 4,
+      "UH": 11,
+      "NNP": 1,
+      "NN": 5,
+      "JJ": 2
+    },
+    "majority_frac": 0.4782608695652174
+  },
+  "kit": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 59,
+      "NNP": 39,
+      "VB": 4,
+      "JJ": 1
+    },
+    "majority_frac": 0.5728155339805825
+  },
+  "kitten": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 88,
+      "JJ": 38,
+      "NNP": 31,
+      "RB": 9,
+      "VBP": 1,
+      "VBD": 1,
+      "VB": 3,
+      "VBN": 1
+    },
+    "majority_frac": 0.5116279069767442
+  },
+  "klunk": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "UH": 1,
+      "NNP": 5,
+      "FW": 1,
+      "NN": 4,
+      "VB": 1
+    },
+    "majority_frac": 0.4166666666666667
+  },
+  "knack": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 13,
+      "NN": 22,
+      "VB": 2
+    },
+    "majority_frac": 0.5945945945945946
+  },
+  "koalas": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNS": 6,
+      "NN": 4,
+      "NNP": 6
+    },
+    "majority_frac": 0.375
+  },
+  "kool": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 7,
+      "NN": 5
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "koolaid": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 6,
+      "NNP": 4,
+      "VBN": 1,
+      "NN": 2
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "krystal": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 9,
+      "VB": 3,
+      "NNP": 11,
+      "JJ": 11
+    },
+    "majority_frac": 0.3235294117647059
+  },
+  "la": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "UH": 223,
+      "NNP": 124,
+      "FW": 111,
+      "PRP": 1,
+      "XX": 10,
+      "DT": 4,
+      "JJ": 1,
+      "NN": 1
+    },
+    "majority_frac": 0.4694736842105263
+  },
+  "ladybug": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 55,
+      "NNP": 67,
+      "NNS": 13,
+      "UH": 2,
+      "VB": 1
+    },
+    "majority_frac": 0.4855072463768116
+  },
+  "ladys": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 5,
+      "JJ": 4,
+      "NNP": 1,
+      "RB": 1
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "laka": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 4,
+      "VBP": 6,
+      "JJ": 2,
+      "NN": 1
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "lala": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 8,
+      "NN": 10,
+      "VB": 2,
+      "JJ": 1
+    },
+    "majority_frac": 0.47619047619047616
+  },
+  "lamb": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 170,
+      "NNP": 120,
+      "JJ": 2
+    },
+    "majority_frac": 0.5821917808219178
+  },
+  "lasagne": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 9,
+      "NN": 4,
+      "JJ": 3,
+      "VBN": 1
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "late": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 129,
+      "JJ": 179
+    },
+    "majority_frac": 0.5811688311688312
+  },
+  "laura": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "UH": 5,
+      "NN": 1192,
+      "NNP": 850,
+      "VB": 16
+    },
+    "majority_frac": 0.5777993213766359
+  },
+  "lauren": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 7,
+      "NNP": 10,
+      "RB": 1
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "laurie": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 63,
+      "JJ": 35,
+      "UH": 1,
+      "NN": 11
+    },
+    "majority_frac": 0.5727272727272728
+  },
+  "leah": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "UH": 5,
+      "NN": 3,
+      "NNP": 5,
+      "JJ": 3
+    },
+    "majority_frac": 0.3125
+  },
+  "leap": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "VBP": 6,
+      "NN": 7,
+      "NNP": 7,
+      "VB": 4
+    },
+    "majority_frac": 0.2916666666666667
+  },
+  "leslie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 24,
+      "NN": 24,
+      "VB": 7,
+      "VBP": 1
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "liberty": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 12,
+      "NNP": 11
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "like": {
+    "primary": "P",
+    "secondary": "V",
+    "distribution": {
+      "IN": 11902,
+      "VBP": 2858,
+      "VB": 7683,
+      "UH": 1881,
+      "JJ": 18
+    },
+    "majority_frac": 0.48894914140169254
+  },
+  "lise": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 15,
+      "NN": 6,
+      "NNP": 3,
+      "VB": 2
+    },
+    "majority_frac": 0.5769230769230769
+  },
+  "littler": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJR": 1,
+      "JJ": 14,
+      "NN": 20
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "liz": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 12,
+      "NN": 10
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "liza": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 20,
+      "NNP": 17,
+      "VB": 1
+    },
+    "majority_frac": 0.5263157894736842
+  },
+  "lizzie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 10,
+      "JJ": 3,
+      "NNP": 4
+    },
+    "majority_frac": 0.5882352941176471
+  },
+  "llamas": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 11,
+      "NNS": 10,
+      "NNPS": 1,
+      "JJ": 2
+    },
+    "majority_frac": 0.4583333333333333
+  },
+  "load": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 25,
+      "VB": 27,
+      "VBP": 6
+    },
+    "majority_frac": 0.46551724137931033
+  },
+  "lock": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 26,
+      "VBP": 10,
+      "VB": 51
+    },
+    "majority_frac": 0.5862068965517241
+  },
+  "lois": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 75,
+      "NNP": 117,
+      "JJ": 28
+    },
+    "majority_frac": 0.5318181818181819
+  },
+  "loo": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 31,
+      "NNP": 34
+    },
+    "majority_frac": 0.5230769230769231
+  },
+  "lotsa": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 6,
+      "VBZ": 1,
+      "NN": 3,
+      "JJ": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.5
+  },
+  "louie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 6,
+      "NN": 5
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "lovey": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 10,
+      "JJ": 2,
+      "NNP": 3,
+      "UH": 1,
+      "VB": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "lowly": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "JJ": 23,
+      "NNP": 11,
+      "RB": 19,
+      "VBP": 1
+    },
+    "majority_frac": 0.42592592592592593
+  },
+  "lunchtime": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 13,
+      "JJ": 10,
+      "UH": 1
+    },
+    "majority_frac": 0.5416666666666666
+  },
+  "maam": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "NN": 6,
+      "JJ": 1,
+      "UH": 8,
+      "NNP": 5,
+      "VB": 1
+    },
+    "majority_frac": 0.38095238095238093
+  },
+  "macaque": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 4,
+      "NN": 7,
+      "NNP": 1
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "maggie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 68,
+      "NNP": 93
+    },
+    "majority_frac": 0.577639751552795
+  },
+  "maid": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBD": 5,
+      "NN": 7
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "maisy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 85,
+      "JJ": 96,
+      "NN": 14
+    },
+    "majority_frac": 0.49230769230769234
+  },
+  "male": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 8,
+      "NN": 6
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "malik": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 12,
+      "JJ": 1,
+      "NNP": 10,
+      "VBP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "mam": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 17,
+      "NNP": 15,
+      "UH": 11
+    },
+    "majority_frac": 0.3953488372093023
+  },
+  "manny": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 8,
+      "NNP": 5,
+      "JJ": 3
+    },
+    "majority_frac": 0.5
+  },
+  "marching": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 19,
+      "NN": 12,
+      "NNP": 1
+    },
+    "majority_frac": 0.59375
+  },
+  "maria": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 8,
+      "NNP": 9
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "marissa": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NN": 8,
+      "JJ": 13,
+      "NNP": 8
+    },
+    "majority_frac": 0.4482758620689655
+  },
+  "married": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VBN": 36,
+      "VBD": 8,
+      "JJ": 20
+    },
+    "majority_frac": 0.5625
+  },
+  "marvin": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 7,
+      "NNP": 9
+    },
+    "majority_frac": 0.5625
+  },
+  "mash": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 37,
+      "VB": 59,
+      "VBP": 9,
+      "NNP": 3
+    },
+    "majority_frac": 0.5462962962962963
+  },
+  "matches": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 37,
+      "VBZ": 46
+    },
+    "majority_frac": 0.5542168674698795
+  },
+  "mathilda": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 7,
+      "NNP": 10,
+      "VB": 1
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "matt": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 55,
+      "NN": 42,
+      "JJ": 2,
+      "VB": 2
+    },
+    "majority_frac": 0.5445544554455446
+  },
+  "matty": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 93,
+      "JJ": 65,
+      "NN": 123,
+      "VB": 3,
+      "RB": 1
+    },
+    "majority_frac": 0.43157894736842106
+  },
+  "matzo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 7,
+      "NNP": 4,
+      "NNS": 1
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "mavis": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 5,
+      "JJ": 4,
+      "NNS": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "mazy": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NN": 4,
+      "JJ": 9,
+      "UH": 2,
+      "RB": 1
+    },
+    "majority_frac": 0.5625
+  },
+  "mcdonald": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 55,
+      "NN": 38,
+      "VB": 1,
+      "JJ": 3
+    },
+    "majority_frac": 0.5670103092783505
+  },
+  "meaning": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 7,
+      "VBG": 7
+    },
+    "majority_frac": 0.5
+  },
+  "measure": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 52,
+      "NN": 31,
+      "VBP": 7
+    },
+    "majority_frac": 0.5777777777777777
+  },
+  "melissa": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "UH": 145,
+      "JJ": 123,
+      "RB": 18,
+      "VB": 7,
+      "NNP": 38,
+      "NN": 26
+    },
+    "majority_frac": 0.4061624649859944
+  },
+  "memorial": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 2,
+      "JJ": 5,
+      "NN": 3
+    },
+    "majority_frac": 0.5
+  },
+  "messes": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 8,
+      "VBZ": 9
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "mic": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 16,
+      "NN": 21,
+      "VB": 1
+    },
+    "majority_frac": 0.5526315789473685
+  },
+  "micah": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VB": 5,
+      "JJ": 4,
+      "NN": 3,
+      "UH": 3,
+      "XX": 1,
+      "NNP": 3,
+      "VBP": 1
+    },
+    "majority_frac": 0.25
+  },
+  "michelle": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 17,
+      "VB": 9,
+      "NN": 7,
+      "JJ": 1
+    },
+    "majority_frac": 0.5
+  },
+  "mickey": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 140,
+      "NN": 143,
+      "VB": 2,
+      "JJ": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.49825783972125437
+  },
+  "miffy": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 116,
+      "NNP": 53,
+      "JJ": 25,
+      "UH": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.5918367346938775
+  },
+  "mighty": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 12,
+      "JJ": 9
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "milkman": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 8,
+      "NN": 7
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "mind": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 141,
+      "NN": 127,
+      "VBP": 11
+    },
+    "majority_frac": 0.5053763440860215
+  },
+  "mindy": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 7,
+      "JJ": 5
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "miss": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 150,
+      "VB": 237,
+      "JJ": 51,
+      "VBP": 74,
+      "NN": 30
+    },
+    "majority_frac": 0.43726937269372695
+  },
+  "missus": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 60,
+      "JJ": 54,
+      "NN": 1
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "mixed": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VBN": 59,
+      "VBD": 20,
+      "JJ": 27
+    },
+    "majority_frac": 0.5566037735849056
+  },
+  "moly": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 6,
+      "JJ": 6
+    },
+    "majority_frac": 0.5
+  },
+  "mop": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 38,
+      "VB": 25,
+      "NNP": 2,
+      "VBP": 3
+    },
+    "majority_frac": 0.5588235294117647
+  },
+  "mormor": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 7,
+      "VB": 3,
+      "NN": 8,
+      "UH": 1,
+      "JJ": 2
+    },
+    "majority_frac": 0.38095238095238093
+  },
+  "mosquito": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 8,
+      "NNP": 8,
+      "JJ": 6
+    },
+    "majority_frac": 0.36363636363636365
+  },
+  "mousie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 18,
+      "NNP": 9,
+      "VB": 3,
+      "JJ": 2,
+      "VBD": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "ms": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 7,
+      "DT": 3,
+      "NNP": 17,
+      "JJ": 5
+    },
+    "majority_frac": 0.53125
+  },
+  "much": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 1117,
+      "RB": 1208
+    },
+    "majority_frac": 0.5195698924731182
+  },
+  "mumma": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 15,
+      "JJ": 9,
+      "NNP": 1,
+      "RB": 2,
+      "VB": 1
+    },
+    "majority_frac": 0.5357142857142857
+  },
+  "mummie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 9,
+      "NN": 16,
+      "JJ": 8
+    },
+    "majority_frac": 0.48484848484848486
+  },
+  "munch": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 11,
+      "VB": 2,
+      "NN": 6
+    },
+    "majority_frac": 0.5789473684210527
+  },
+  "murphy": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 13,
+      "NNP": 22,
+      "VB": 2
+    },
+    "majority_frac": 0.5945945945945946
+  },
+  "murray": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 7,
+      "NN": 5,
+      "VB": 2
+    },
+    "majority_frac": 0.5
+  },
+  "mush": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 22,
+      "NN": 21,
+      "VBP": 2
+    },
+    "majority_frac": 0.4888888888888889
+  },
+  "n": {
+    "primary": "N",
+    "secondary": "Comp",
+    "distribution": {
+      "CC": 122,
+      "RB": 56,
+      "NN": 133,
+      "NNP": 76,
+      "UH": 23,
+      "XX": 10,
+      "FW": 3,
+      "JJ": 2,
+      "DT": 3,
+      "NNS": 2,
+      "IN": 2
+    },
+    "majority_frac": 0.30787037037037035
+  },
+  "nat": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "UH": 21,
+      "NN": 28,
+      "NNP": 29,
+      "VBP": 2,
+      "PRP": 1,
+      "JJ": 4
+    },
+    "majority_frac": 0.3411764705882353
+  },
+  "naw": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "VB": 1,
+      "NNS": 9,
+      "UH": 8,
+      "VBP": 1
+    },
+    "majority_frac": 0.47368421052631576
+  },
+  "nearby": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 10,
+      "JJ": 8
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "nee": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "NN": 6,
+      "UH": 2,
+      "VBP": 1,
+      "JJ": 1,
+      "NNP": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "neigh": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 45,
+      "NN": 29,
+      "JJ": 11,
+      "VBP": 2
+    },
+    "majority_frac": 0.5172413793103449
+  },
+  "neither": {
+    "primary": "Det",
+    "secondary": "Comp",
+    "distribution": {
+      "RB": 10,
+      "DT": 27,
+      "CC": 11
+    },
+    "majority_frac": 0.5625
+  },
+  "nick": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 17,
+      "NN": 14
+    },
+    "majority_frac": 0.5483870967741935
+  },
+  "nicky": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 14,
+      "JJ": 12,
+      "RB": 7
+    },
+    "majority_frac": 0.42424242424242425
+  },
+  "nicole": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 8,
+      "NN": 6,
+      "VB": 2
+    },
+    "majority_frac": 0.5
+  },
+  "nina": {
+    "primary": "Pro",
+    "secondary": "Name",
+    "distribution": {
+      "PRP": 331,
+      "JJ": 200,
+      "NNP": 322,
+      "VBP": 2,
+      "NN": 6,
+      "VB": 4,
+      "UH": 16
+    },
+    "majority_frac": 0.3757094211123723
+  },
+  "nip": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 5,
+      "NNP": 3,
+      "NN": 2
+    },
+    "majority_frac": 0.5
+  },
+  "nn": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 21,
+      "VBN": 8,
+      "CC": 7,
+      "IN": 2,
+      "RB": 2,
+      "DT": 1
+    },
+    "majority_frac": 0.5121951219512195
+  },
+  "noodle": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 21,
+      "NN": 42,
+      "VB": 8
+    },
+    "majority_frac": 0.5915492957746479
+  },
+  "nuh": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 15,
+      "NN": 17
+    },
+    "majority_frac": 0.53125
+  },
+  "nursie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 30,
+      "NN": 31,
+      "UH": 2,
+      "JJ": 15,
+      "RB": 1,
+      "VB": 2,
+      "NNS": 1
+    },
+    "majority_frac": 0.3780487804878049
+  },
+  "nursing": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBG": 38,
+      "NN": 39
+    },
+    "majority_frac": 0.5064935064935064
+  },
+  "nyum": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 4,
+      "VBZ": 4,
+      "NNS": 4
+    },
+    "majority_frac": 0.3333333333333333
+  },
+  "o": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 145,
+      "XX": 35,
+      "NN": 322,
+      "NNP": 107,
+      "NNS": 1,
+      "LS": 3
+    },
+    "majority_frac": 0.5252854812398042
+  },
+  "oatie": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 8,
+      "JJ": 7
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "oatmeal": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 71,
+      "NNP": 8,
+      "NN": 105,
+      "JJ": 104,
+      "VB": 5,
+      "VBN": 4
+    },
+    "majority_frac": 0.35353535353535354
+  },
+  "oboe": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 4,
+      "NN": 4,
+      "JJ": 2
+    },
+    "majority_frac": 0.4
+  },
+  "obsessed": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 5,
+      "VBN": 6,
+      "VBD": 1
+    },
+    "majority_frac": 0.5
+  },
+  "ohp": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "UH": 18,
+      "NNP": 3,
+      "NN": 7,
+      "RB": 7,
+      "JJ": 1
+    },
+    "majority_frac": 0.5
+  },
+  "ole": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 9,
+      "NN": 10,
+      "VBP": 2,
+      "NNP": 2
+    },
+    "majority_frac": 0.43478260869565216
+  },
+  "oliver": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "RB": 67,
+      "JJ": 16,
+      "NNP": 50,
+      "VB": 1,
+      "NN": 7,
+      "UH": 1
+    },
+    "majority_frac": 0.47183098591549294
+  },
+  "omelette": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 6,
+      "NNP": 4,
+      "VB": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "oof": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "RB": 2,
+      "NN": 14,
+      "UH": 22,
+      "JJ": 9,
+      "NNP": 6,
+      "XX": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.4
+  },
+  "ope": {
+    "primary": "Adv",
+    "secondary": "N",
+    "distribution": {
+      "UH": 27,
+      "NN": 18,
+      "VBP": 1,
+      "XX": 1,
+      "VB": 2
+    },
+    "majority_frac": 0.5510204081632653
+  },
+  "orange": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 541,
+      "NN": 412,
+      "NNP": 500,
+      "VB": 24,
+      "UH": 11,
+      "VBP": 4,
+      "VBN": 6
+    },
+    "majority_frac": 0.36114819759679573
+  },
+  "orangutan": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 3,
+      "JJ": 4,
+      "NNP": 8
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "ouch": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "UH": 135,
+      "NN": 29,
+      "JJ": 46,
+      "RB": 26,
+      "NNP": 5,
+      "VB": 4
+    },
+    "majority_frac": 0.5510204081632653
+  },
+  "ours": {
+    "primary": "N",
+    "secondary": "Pro",
+    "distribution": {
+      "NNS": 29,
+      "PRP": 28,
+      "PRP$": 18,
+      "JJ": 4
+    },
+    "majority_frac": 0.3670886075949367
+  },
+  "outta": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 9,
+      "NN": 44,
+      "VBP": 1,
+      "VB": 41,
+      "NNP": 1
+    },
+    "majority_frac": 0.4583333333333333
+  },
+  "over": {
+    "primary": "Adv",
+    "secondary": "P",
+    "distribution": {
+      "RB": 4356,
+      "RP": 2443,
+      "IN": 1890,
+      "JJ": 1,
+      "NN": 2
+    },
+    "majority_frac": 0.5011504832029452
+  },
+  "owie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 35,
+      "NN": 35,
+      "UH": 1
+    },
+    "majority_frac": 0.49295774647887325
+  },
+  "p": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 229,
+      "NN": 153,
+      "FW": 19,
+      "XX": 32,
+      "VBP": 2,
+      "JJ": 3,
+      "UH": 2,
+      "HYPH": 1,
+      "VB": 1,
+      "DT": 1
+    },
+    "majority_frac": 0.5169300225733634
+  },
+  "paint": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 245,
+      "VB": 151,
+      "NNP": 4,
+      "VBP": 14
+    },
+    "majority_frac": 0.5917874396135265
+  },
+  "painting": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 113,
+      "NN": 79
+    },
+    "majority_frac": 0.5885416666666666
+  },
+  "panacka": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 12,
+      "NNP": 10
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "pardon": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 54,
+      "NNP": 30,
+      "NN": 8
+    },
+    "majority_frac": 0.5869565217391305
+  },
+  "parrot": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 14,
+      "NNP": 35,
+      "UH": 2,
+      "NN": 39,
+      "RB": 3
+    },
+    "majority_frac": 0.41935483870967744
+  },
+  "parsley": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 11,
+      "NN": 16
+    },
+    "majority_frac": 0.5925925925925926
+  },
+  "past": {
+    "primary": "P",
+    "secondary": "Adj",
+    "distribution": {
+      "IN": 51,
+      "JJ": 38,
+      "RB": 11,
+      "VB": 1,
+      "NN": 12
+    },
+    "majority_frac": 0.45132743362831856
+  },
+  "pat": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "VB": 68,
+      "NNP": 138,
+      "NN": 36,
+      "VBP": 11,
+      "UH": 4,
+      "VBD": 2
+    },
+    "majority_frac": 0.5328185328185329
+  },
+  "patient": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 33,
+      "NN": 36
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "patrick": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 64,
+      "VB": 17,
+      "NN": 30,
+      "JJ": 49,
+      "FW": 3,
+      "UH": 5
+    },
+    "majority_frac": 0.38095238095238093
+  },
+  "paula": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 10,
+      "RB": 1,
+      "NNP": 11
+    },
+    "majority_frac": 0.5
+  },
+  "pause": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 12,
+      "NN": 19,
+      "VBP": 2,
+      "UH": 1
+    },
+    "majority_frac": 0.5588235294117647
+  },
+  "peach": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 26,
+      "NN": 38,
+      "VB": 3,
+      "JJ": 6,
+      "VBP": 1
+    },
+    "majority_frac": 0.5135135135135135
+  },
+  "pedal": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 2,
+      "NN": 11,
+      "VB": 7
+    },
+    "majority_frac": 0.55
+  },
+  "peel": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 56,
+      "NN": 52,
+      "VBP": 6,
+      "NNP": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.4827586206896552
+  },
+  "penne": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 4,
+      "NNP": 6,
+      "NN": 2
+    },
+    "majority_frac": 0.5
+  },
+  "perro": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 8,
+      "NNP": 10,
+      "JJ": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.5
+  },
+  "pet": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NN": 69,
+      "VB": 35,
+      "VBP": 7,
+      "JJ": 80
+    },
+    "majority_frac": 0.418848167539267
+  },
+  "pew": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 8,
+      "FW": 4,
+      "NN": 5,
+      "VB": 1,
+      "JJ": 1,
+      "UH": 1,
+      "VBG": 1
+    },
+    "majority_frac": 0.38095238095238093
+  },
+  "pf": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "UH": 4,
+      "FW": 2,
+      "NNP": 4
+    },
+    "majority_frac": 0.4
+  },
+  "piglet": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 50,
+      "NN": 55,
+      "VBP": 6,
+      "NNP": 3
+    },
+    "majority_frac": 0.4824561403508772
+  },
+  "pikachu": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 9,
+      "NNS": 8
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "pinch": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 8,
+      "NN": 39,
+      "VB": 45
+    },
+    "majority_frac": 0.4891304347826087
+  },
+  "pine": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 14,
+      "NN": 11,
+      "NNP": 9,
+      "VB": 4
+    },
+    "majority_frac": 0.3684210526315789
+  },
+  "ping": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 6,
+      "NN": 8,
+      "FW": 2
+    },
+    "majority_frac": 0.5
+  },
+  "pinky": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 4,
+      "NNP": 5,
+      "JJ": 12,
+      "VB": 3
+    },
+    "majority_frac": 0.5
+  },
+  "piper": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 19,
+      "NN": 25
+    },
+    "majority_frac": 0.5681818181818182
+  },
+  "pipo": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 8,
+      "NN": 5,
+      "VBP": 2
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "pitch": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 11,
+      "VB": 8
+    },
+    "majority_frac": 0.5789473684210527
+  },
+  "pitter": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 8,
+      "VB": 8
+    },
+    "majority_frac": 0.5
+  },
+  "plastic": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 78,
+      "NN": 92,
+      "NNP": 1
+    },
+    "majority_frac": 0.5380116959064327
+  },
+  "plug": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 30,
+      "NN": 46,
+      "VBP": 7
+    },
+    "majority_frac": 0.5542168674698795
+  },
+  "pluto": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 22,
+      "NN": 35,
+      "JJ": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.5932203389830508
+  },
+  "po": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "UH": 13,
+      "NN": 34,
+      "NNP": 21,
+      "XX": 4
+    },
+    "majority_frac": 0.4722222222222222
+  },
+  "polly": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 54,
+      "JJ": 47,
+      "VB": 2,
+      "NN": 5,
+      "UH": 1
+    },
+    "majority_frac": 0.4954128440366973
+  },
+  "poopy": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 1,
+      "NN": 7,
+      "UH": 1,
+      "JJ": 3,
+      "VBP": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.5
+  },
+  "popping": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 42,
+      "NN": 28,
+      "JJ": 1
+    },
+    "majority_frac": 0.5915492957746479
+  },
+  "pose": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 3,
+      "VB": 5,
+      "NN": 6
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "potatohead": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "NNP": 5,
+      "NN": 14,
+      "RB": 8,
+      "VB": 2,
+      "JJ": 3
+    },
+    "majority_frac": 0.4375
+  },
+  "pout": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 8,
+      "VB": 4,
+      "VBP": 1,
+      "RB": 1,
+      "TO": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "practice": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 35,
+      "VB": 45,
+      "VBP": 4
+    },
+    "majority_frac": 0.5357142857142857
+  },
+  "press": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 217,
+      "VBP": 67,
+      "NN": 107,
+      "NNP": 1
+    },
+    "majority_frac": 0.5535714285714286
+  },
+  "professor": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 6,
+      "NNP": 8
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "psst": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 14,
+      "NN": 22,
+      "VBP": 1,
+      "NNP": 1
+    },
+    "majority_frac": 0.5789473684210527
+  },
+  "pu": {
+    "primary": "Name",
+    "secondary": "Adv",
+    "distribution": {
+      "IN": 3,
+      "RB": 4,
+      "NNP": 8
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "puddy": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 26,
+      "NNP": 30,
+      "NN": 5
+    },
+    "majority_frac": 0.4918032786885246
+  },
+  "puff": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 11,
+      "VB": 17,
+      "NN": 31,
+      "VBP": 1
+    },
+    "majority_frac": 0.5166666666666667
+  },
+  "punch": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 28,
+      "VB": 45,
+      "NNP": 6,
+      "VBP": 9
+    },
+    "majority_frac": 0.5113636363636364
+  },
+  "racquet": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 4,
+      "VB": 1,
+      "JJ": 2,
+      "NNP": 3
+    },
+    "majority_frac": 0.4
+  },
+  "raffi": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 17,
+      "NN": 11,
+      "VB": 3
+    },
+    "majority_frac": 0.5483870967741935
+  },
+  "raggedy": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 4,
+      "NN": 10,
+      "VB": 24,
+      "NNP": 12,
+      "VBP": 10
+    },
+    "majority_frac": 0.4
+  },
+  "randall": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 3,
+      "NN": 2,
+      "VB": 1,
+      "RB": 4,
+      "NNP": 1
+    },
+    "majority_frac": 0.36363636363636365
+  },
+  "randy": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 5,
+      "NN": 4,
+      "VB": 1
+    },
+    "majority_frac": 0.5
+  },
+  "rap": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 7,
+      "NNP": 3,
+      "VB": 3,
+      "VBP": 1,
+      "VBN": 1
+    },
+    "majority_frac": 0.4666666666666667
+  },
+  "rapunzel": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 8,
+      "NNP": 12,
+      "NN": 1,
+      "RB": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "rascal": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 6,
+      "NN": 5
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "real": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 504,
+      "JJ": 705,
+      "NN": 3,
+      "VB": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.5807248764415156
+  },
+  "rear": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 13,
+      "JJ": 10
+    },
+    "majority_frac": 0.5652173913043478
+  },
+  "recycle": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 5,
+      "VB": 6
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "remote": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NN": 10,
+      "JJ": 11
+    },
+    "majority_frac": 0.5238095238095238
+  },
+  "rent": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 10,
+      "NN": 7,
+      "VBP": 1
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "rescue": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 30,
+      "NN": 27
+    },
+    "majority_frac": 0.5263157894736842
+  },
+  "reva": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "VBN": 6,
+      "NNP": 5,
+      "UH": 1,
+      "VBD": 1,
+      "JJ": 1
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "rex": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 53,
+      "NN": 32,
+      "RB": 1,
+      "UH": 2,
+      "JJ": 1
+    },
+    "majority_frac": 0.5955056179775281
+  },
+  "rhino": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 16,
+      "NNP": 4,
+      "VB": 4,
+      "JJ": 4
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "ricky": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 10,
+      "NNP": 7,
+      "NN": 1
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "ride": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 546,
+      "VB": 772,
+      "VBP": 80
+    },
+    "majority_frac": 0.5522174535050072
+  },
+  "right": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 9986,
+      "JJ": 9900,
+      "NN": 355,
+      "UH": 3036,
+      "VB": 4,
+      "NNP": 10,
+      "IN": 2
+    },
+    "majority_frac": 0.4287124887305199
+  },
+  "rinny": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 2,
+      "NN": 7,
+      "NNP": 7,
+      "VBP": 1
+    },
+    "majority_frac": 0.4117647058823529
+  },
+  "rise": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 17,
+      "NN": 11,
+      "VBP": 1
+    },
+    "majority_frac": 0.5862068965517241
+  },
+  "roar": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 58,
+      "NNP": 44,
+      "VB": 19,
+      "VBP": 4
+    },
+    "majority_frac": 0.464
+  },
+  "roars": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 9,
+      "VBZ": 12
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "robin": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 113,
+      "NNP": 140,
+      "JJ": 4,
+      "VB": 3
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "rogers": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNS": 10,
+      "NNP": 7
+    },
+    "majority_frac": 0.5882352941176471
+  },
+  "rolf": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 9,
+      "JJ": 1,
+      "NN": 11
+    },
+    "majority_frac": 0.5238095238095238
+  },
+  "rolie": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 6,
+      "NN": 8,
+      "NNP": 2
+    },
+    "majority_frac": 0.5
+  },
+  "rollie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 8,
+      "NNP": 5,
+      "VB": 2
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "rolls": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBZ": 34,
+      "NNS": 25
+    },
+    "majority_frac": 0.576271186440678
+  },
+  "roo": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 20,
+      "JJ": 19,
+      "NN": 11,
+      "UH": 1,
+      "VB": 1,
+      "FW": 1
+    },
+    "majority_frac": 0.37735849056603776
+  },
+  "rose": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBD": 35,
+      "NN": 25,
+      "VBN": 3,
+      "NNP": 1,
+      "JJ": 3
+    },
+    "majority_frac": 0.5223880597014925
+  },
+  "rosie": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 75,
+      "NN": 38,
+      "JJ": 15,
+      "VBD": 1,
+      "UH": 2
+    },
+    "majority_frac": 0.5725190839694656
+  },
+  "rosita": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 3,
+      "NNS": 8,
+      "NNP": 5
+    },
+    "majority_frac": 0.5
+  },
+  "rossy": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 14,
+      "NN": 15,
+      "VBD": 1,
+      "VB": 4,
+      "JJ": 4
+    },
+    "majority_frac": 0.39473684210526316
+  },
+  "round": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 328,
+      "JJ": 412,
+      "NN": 106,
+      "VBP": 11,
+      "VB": 29,
+      "NNP": 3,
+      "IN": 10,
+      "RP": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.4572697003329634
+  },
+  "rub": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 89,
+      "NN": 39,
+      "VBP": 23,
+      "NNP": 4,
+      "XX": 3
+    },
+    "majority_frac": 0.5632911392405063
+  },
+  "rudolph": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 13,
+      "VB": 9,
+      "NNP": 4
+    },
+    "majority_frac": 0.5
+  },
+  "ruff": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 127,
+      "NN": 100,
+      "JJ": 15,
+      "UH": 1,
+      "VB": 2
+    },
+    "majority_frac": 0.5183673469387755
+  },
+  "rufus": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 8,
+      "NN": 6,
+      "NNS": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "rumble": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "VBP": 2,
+      "JJ": 8,
+      "NN": 9,
+      "NNP": 2,
+      "VB": 2
+    },
+    "majority_frac": 0.391304347826087
+  },
+  "rush": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 12,
+      "NN": 12,
+      "VBP": 1
+    },
+    "majority_frac": 0.48
+  },
+  "ruth": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 6,
+      "NN": 11,
+      "VB": 3
+    },
+    "majority_frac": 0.55
+  },
+  "safari": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 9,
+      "NNP": 10,
+      "NN": 2
+    },
+    "majority_frac": 0.47619047619047616
+  },
+  "saint": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 6,
+      "NNP": 4,
+      "VB": 4
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "salley": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 21,
+      "NNP": 20,
+      "VB": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.4883720930232558
+  },
+  "sally": {
+    "primary": "Name",
+    "secondary": "Adv",
+    "distribution": {
+      "JJ": 51,
+      "RB": 140,
+      "NNP": 218,
+      "NN": 56,
+      "VB": 2
+    },
+    "majority_frac": 0.4668094218415418
+  },
+  "samantha": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 12,
+      "JJ": 4,
+      "NN": 2,
+      "VBN": 2,
+      "VB": 2,
+      "VBD": 1
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "sammy": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 21,
+      "NN": 21,
+      "NNP": 10,
+      "UH": 1
+    },
+    "majority_frac": 0.39622641509433965
+  },
+  "sandy": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 58,
+      "NNP": 15,
+      "JJ": 35,
+      "VBD": 1
+    },
+    "majority_frac": 0.5321100917431193
+  },
+  "santa": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 284,
+      "NN": 228,
+      "VB": 7,
+      "JJ": 4
+    },
+    "majority_frac": 0.5430210325047801
+  },
+  "sara": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 29,
+      "NNP": 15,
+      "JJ": 7,
+      "UH": 1,
+      "RP": 1
+    },
+    "majority_frac": 0.5471698113207547
+  },
+  "scarry": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 17,
+      "NNP": 15
+    },
+    "majority_frac": 0.53125
+  },
+  "schmutz": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 9,
+      "JJ": 2,
+      "VBN": 2,
+      "VB": 3
+    },
+    "majority_frac": 0.5625
+  },
+  "scoop": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 63,
+      "VBP": 8,
+      "NNP": 1,
+      "NN": 52,
+      "JJ": 1
+    },
+    "majority_frac": 0.504
+  },
+  "scotty": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 4,
+      "UH": 3,
+      "JJ": 3,
+      "NN": 4,
+      "RB": 1
+    },
+    "majority_frac": 0.26666666666666666
+  },
+  "scrambled": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "VBN": 25,
+      "JJ": 37,
+      "VBD": 3
+    },
+    "majority_frac": 0.5692307692307692
+  },
+  "scrape": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 1,
+      "NN": 8,
+      "VB": 10,
+      "VBP": 2,
+      "NNP": 1
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "scratch": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 6,
+      "VB": 74,
+      "NNP": 14,
+      "NN": 57
+    },
+    "majority_frac": 0.4900662251655629
+  },
+  "scrub": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 66,
+      "NNP": 3,
+      "VB": 53,
+      "VBP": 1
+    },
+    "majority_frac": 0.5365853658536586
+  },
+  "scuffy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 17,
+      "VB": 3,
+      "NNP": 10
+    },
+    "majority_frac": 0.5666666666666667
+  },
+  "sean": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 44,
+      "NNP": 22,
+      "JJ": 7,
+      "VB": 2
+    },
+    "majority_frac": 0.5866666666666667
+  },
+  "search": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 1,
+      "NN": 14,
+      "VB": 11
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "sebastian": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 4,
+      "JJ": 4,
+      "NNP": 5
+    },
+    "majority_frac": 0.38461538461538464
+  },
+  "second": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 450,
+      "JJ": 298,
+      "NNP": 1,
+      "RB": 6
+    },
+    "majority_frac": 0.5960264900662252
+  },
+  "sergeant": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 17,
+      "NN": 12
+    },
+    "majority_frac": 0.5862068965517241
+  },
+  "sesame": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 57,
+      "NNP": 58,
+      "NN": 32,
+      "VB": 2,
+      "VBN": 1,
+      "UH": 2
+    },
+    "majority_frac": 0.3815789473684211
+  },
+  "seth": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 17,
+      "JJ": 32,
+      "NNS": 38,
+      "NNP": 62,
+      "VB": 1
+    },
+    "majority_frac": 0.41333333333333333
+  },
+  "sets": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NNS": 14,
+      "VBZ": 10
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "sewing": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 20,
+      "NN": 16,
+      "JJ": 1
+    },
+    "majority_frac": 0.5405405405405406
+  },
+  "sews": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 6,
+      "VBZ": 8
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "sh": {
+    "primary": "Name",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 15,
+      "NNP": 23,
+      "NN": 7
+    },
+    "majority_frac": 0.5111111111111111
+  },
+  "shake": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 321,
+      "VBP": 74,
+      "NN": 337
+    },
+    "majority_frac": 0.4603825136612022
+  },
+  "shaky": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 14,
+      "NNPS": 6,
+      "JJ": 28
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "shamu": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 7,
+      "JJ": 3,
+      "VB": 6,
+      "VBN": 3,
+      "NNP": 3,
+      "VBP": 1,
+      "RB": 1
+    },
+    "majority_frac": 0.2916666666666667
+  },
+  "sharon": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 21,
+      "NN": 22
+    },
+    "majority_frac": 0.5116279069767442
+  },
+  "shaun": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 6,
+      "JJ": 13,
+      "NN": 3,
+      "VB": 5
+    },
+    "majority_frac": 0.48148148148148145
+  },
+  "shaving": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBG": 18,
+      "NN": 29,
+      "JJ": 2,
+      "NNP": 1
+    },
+    "majority_frac": 0.58
+  },
+  "shishi": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 12,
+      "VB": 9,
+      "NN": 5
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "shocked": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 7,
+      "VBD": 1,
+      "VBN": 4
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "shoo": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 15,
+      "VB": 24,
+      "UH": 2,
+      "NN": 5
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "shoots": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 8,
+      "VBZ": 10
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "shopping": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 140,
+      "NN": 105
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "shoulda": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 2,
+      "JJ": 7,
+      "NN": 2,
+      "VBP": 1
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "shrek": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 6,
+      "RBR": 2,
+      "JJ": 3
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "shrunk": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBN": 4,
+      "VBD": 2,
+      "VBP": 1,
+      "NN": 4,
+      "VB": 2
+    },
+    "majority_frac": 0.3076923076923077
+  },
+  "si": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 1,
+      "NN": 4,
+      "UH": 3,
+      "NNP": 8,
+      "XX": 1
+    },
+    "majority_frac": 0.47058823529411764
+  },
+  "simba": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 65,
+      "NN": 44,
+      "NNP": 8,
+      "UH": 3,
+      "VB": 1,
+      "RB": 1
+    },
+    "majority_frac": 0.5327868852459017
+  },
+  "sixteenth": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 1,
+      "NN": 6,
+      "JJ": 11,
+      "VB": 3
+    },
+    "majority_frac": 0.5238095238095238
+  },
+  "sizzle": {
+    "primary": "V",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 7,
+      "NN": 3,
+      "VB": 11,
+      "VBP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "ski": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 12,
+      "VB": 13,
+      "VBP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "skip": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 34,
+      "NN": 19,
+      "JJ": 1,
+      "VBP": 6,
+      "NNP": 12
+    },
+    "majority_frac": 0.4722222222222222
+  },
+  "sled": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 44,
+      "VBN": 21,
+      "VBD": 9
+    },
+    "majority_frac": 0.5945945945945946
+  },
+  "sleep": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 528,
+      "VB": 847,
+      "VBP": 56,
+      "JJ": 4
+    },
+    "majority_frac": 0.5902439024390244
+  },
+  "sleeper": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 10,
+      "NN": 9,
+      "NNP": 3
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "slimy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 2,
+      "VBP": 4,
+      "NN": 3,
+      "VBN": 1,
+      "JJ": 9,
+      "NNP": 7
+    },
+    "majority_frac": 0.34615384615384615
+  },
+  "smiles": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBZ": 8,
+      "NNS": 9
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "smokes": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 8,
+      "NNP": 1,
+      "VBZ": 11
+    },
+    "majority_frac": 0.55
+  },
+  "snaps": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 13,
+      "VBZ": 14
+    },
+    "majority_frac": 0.5185185185185185
+  },
+  "sneeze": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 36,
+      "NN": 18,
+      "VBP": 8
+    },
+    "majority_frac": 0.5806451612903226
+  },
+  "sneezes": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 6,
+      "VBZ": 7
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "sneezy": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBN": 10,
+      "NN": 6,
+      "VBD": 1
+    },
+    "majority_frac": 0.5882352941176471
+  },
+  "sniff": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 5,
+      "VB": 4,
+      "NN": 2
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "snip": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 8,
+      "VB": 10,
+      "NNS": 6,
+      "JJ": 2,
+      "NN": 3
+    },
+    "majority_frac": 0.3448275862068966
+  },
+  "snore": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 6,
+      "NN": 3,
+      "JJ": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "snuffle": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 6,
+      "NNP": 6
+    },
+    "majority_frac": 0.5
+  },
+  "snuggle": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "VB": 12,
+      "NNP": 22,
+      "NN": 9,
+      "RB": 12,
+      "JJ": 9,
+      "VBP": 4
+    },
+    "majority_frac": 0.3235294117647059
+  },
+  "sound": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 315,
+      "VB": 198,
+      "VBP": 55,
+      "JJ": 13,
+      "RB": 4,
+      "NNP": 1
+    },
+    "majority_frac": 0.537542662116041
+  },
+  "south": {
+    "primary": "Name",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 17,
+      "JJ": 16,
+      "NNP": 21,
+      "NN": 4
+    },
+    "majority_frac": 0.3620689655172414
+  },
+  "spanish": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 25,
+      "NN": 27,
+      "NNP": 1
+    },
+    "majority_frac": 0.5094339622641509
+  },
+  "spelling": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 18,
+      "VBG": 13
+    },
+    "majority_frac": 0.5806451612903226
+  },
+  "spike": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 4,
+      "JJ": 8,
+      "NN": 1,
+      "NNP": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "spills": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBZ": 16,
+      "NNS": 18
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "spin": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 87,
+      "VB": 118,
+      "VBP": 8
+    },
+    "majority_frac": 0.5539906103286385
+  },
+  "splash": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 19,
+      "NN": 65,
+      "VB": 97,
+      "NNP": 1
+    },
+    "majority_frac": 0.532967032967033
+  },
+  "splish": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 5,
+      "VBP": 2,
+      "VB": 3
+    },
+    "majority_frac": 0.5
+  },
+  "split": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 12,
+      "VBD": 6,
+      "NN": 11,
+      "NNP": 1,
+      "VBP": 2,
+      "JJ": 1
+    },
+    "majority_frac": 0.36363636363636365
+  },
+  "spoonful": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 5,
+      "NN": 7
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "spray": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 28,
+      "VB": 33,
+      "VBP": 5,
+      "JJ": 1
+    },
+    "majority_frac": 0.4925373134328358
+  },
+  "sprinkle": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 14,
+      "NN": 13,
+      "NNP": 5,
+      "JJ": 3,
+      "VBP": 1
+    },
+    "majority_frac": 0.3888888888888889
+  },
+  "sprouts": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NNS": 24,
+      "VBZ": 17
+    },
+    "majority_frac": 0.5853658536585366
+  },
+  "squash": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 41,
+      "VBP": 6,
+      "NNP": 1,
+      "NN": 22,
+      "JJ": 1
+    },
+    "majority_frac": 0.5774647887323944
+  },
+  "squeaky": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 35,
+      "NNP": 16,
+      "NN": 9,
+      "RB": 2
+    },
+    "majority_frac": 0.5645161290322581
+  },
+  "squeal": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 3,
+      "NN": 3,
+      "VB": 1,
+      "JJ": 2,
+      "NNP": 2
+    },
+    "majority_frac": 0.2727272727272727
+  },
+  "squish": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 18,
+      "NN": 46,
+      "VB": 114,
+      "VBP": 24
+    },
+    "majority_frac": 0.5643564356435643
+  },
+  "stamford": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NNP": 2,
+      "VB": 3,
+      "NN": 4,
+      "JJ": 2,
+      "UH": 1
+    },
+    "majority_frac": 0.3333333333333333
+  },
+  "standard": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 5,
+      "NN": 5,
+      "NNP": 2
+    },
+    "majority_frac": 0.4166666666666667
+  },
+  "starfish": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 42,
+      "JJ": 30,
+      "NNP": 1,
+      "RB": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.56
+  },
+  "steamed": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VBN": 8,
+      "VBD": 1,
+      "JJ": 5
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "stef": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 14,
+      "NN": 14
+    },
+    "majority_frac": 0.5
+  },
+  "step": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 124,
+      "VB": 131,
+      "VBP": 12
+    },
+    "majority_frac": 0.49063670411985016
+  },
+  "steven": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 11,
+      "NNP": 24,
+      "VB": 1,
+      "JJ": 3,
+      "VBN": 4
+    },
+    "majority_frac": 0.5581395348837209
+  },
+  "stick": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 345,
+      "NN": 252,
+      "VBP": 70,
+      "NNP": 29
+    },
+    "majority_frac": 0.4956896551724138
+  },
+  "sting": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 17,
+      "VBG": 24,
+      "VB": 4
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "stings": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NNS": 5,
+      "VBZ": 6
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "stomp": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "RB": 11,
+      "JJ": 2,
+      "VBP": 2,
+      "NNP": 11,
+      "NN": 6,
+      "VB": 1
+    },
+    "majority_frac": 0.3333333333333333
+  },
+  "straight": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 189,
+      "JJ": 134,
+      "NN": 6
+    },
+    "majority_frac": 0.574468085106383
+  },
+  "stretch": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 29,
+      "NN": 30,
+      "VBP": 7
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "stretchy": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "UH": 3,
+      "JJ": 5,
+      "RB": 1,
+      "NN": 1
+    },
+    "majority_frac": 0.5
+  },
+  "strike": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 8,
+      "VBP": 1,
+      "VB": 6
+    },
+    "majority_frac": 0.5333333333333333
+  },
+  "stripy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 6,
+      "NNP": 2,
+      "RB": 2,
+      "NN": 1
+    },
+    "majority_frac": 0.5454545454545454
+  },
+  "stromboli": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 1,
+      "NN": 6,
+      "NNP": 5
+    },
+    "majority_frac": 0.5
+  },
+  "stuck": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "JJ": 494,
+      "VBD": 118,
+      "VBN": 363,
+      "NN": 1,
+      "NNP": 1
+    },
+    "majority_frac": 0.5056294779938587
+  },
+  "suck": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 12,
+      "VB": 28,
+      "VBP": 7
+    },
+    "majority_frac": 0.5957446808510638
+  },
+  "sucks": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBZ": 5,
+      "NNS": 7
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "sue": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 62,
+      "VB": 27,
+      "NNP": 21,
+      "JJ": 6,
+      "VBP": 4,
+      "UH": 5
+    },
+    "majority_frac": 0.496
+  },
+  "super": {
+    "primary": "Adj",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 82,
+      "JJ": 98,
+      "NNP": 13,
+      "NN": 1
+    },
+    "majority_frac": 0.5051546391752577
+  },
+  "susie": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 5,
+      "VB": 7,
+      "UH": 9,
+      "JJ": 10,
+      "NNP": 16,
+      "NN": 8,
+      "VBN": 1
+    },
+    "majority_frac": 0.2857142857142857
+  },
+  "swing": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 168,
+      "NN": 260,
+      "VBP": 26
+    },
+    "majority_frac": 0.5726872246696035
+  },
+  "swipe": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 6,
+      "NN": 6,
+      "VBP": 1
+    },
+    "majority_frac": 0.46153846153846156
+  },
+  "swiper": {
+    "primary": "N",
+    "secondary": "Adv",
+    "distribution": {
+      "RB": 11,
+      "NN": 28,
+      "RP": 3,
+      "NNP": 4,
+      "JJR": 2,
+      "JJ": 2
+    },
+    "majority_frac": 0.56
+  },
+  "swish": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 58,
+      "NN": 39,
+      "NNP": 77,
+      "VB": 5,
+      "VBP": 2
+    },
+    "majority_frac": 0.425414364640884
+  },
+  "switch": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 80,
+      "NN": 91,
+      "VBP": 13
+    },
+    "majority_frac": 0.4945652173913043
+  },
+  "swoosh": {
+    "primary": "V",
+    "secondary": "Adv",
+    "distribution": {
+      "VB": 5,
+      "UH": 2,
+      "NN": 1,
+      "JJ": 1,
+      "RB": 2,
+      "NNP": 1
+    },
+    "majority_frac": 0.4166666666666667
+  },
+  "tammy": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 5,
+      "NN": 2,
+      "NNP": 7
+    },
+    "majority_frac": 0.5
+  },
+  "tata": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 7,
+      "NN": 9
+    },
+    "majority_frac": 0.5625
+  },
+  "tattooed": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 5,
+      "NN": 5,
+      "JJ": 1
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "ted": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "NNP": 26,
+      "VBN": 8,
+      "JJ": 15,
+      "NN": 4,
+      "VBD": 3
+    },
+    "majority_frac": 0.4642857142857143
+  },
+  "teeny": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 32,
+      "VB": 17,
+      "NNP": 15,
+      "JJ": 1
+    },
+    "majority_frac": 0.49230769230769234
+  },
+  "thanksgiving": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 26,
+      "NN": 25,
+      "VB": 1,
+      "NNP": 12,
+      "JJ": 4
+    },
+    "majority_frac": 0.38235294117647056
+  },
+  "thatza": {
+    "primary": "Det",
+    "secondary": "Adj",
+    "distribution": {
+      "JJR": 2,
+      "NNP": 2,
+      "IN": 2,
+      "DT": 5,
+      "CC": 1
+    },
+    "majority_frac": 0.4166666666666667
+  },
+  "theresa": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 15,
+      "NNP": 16
+    },
+    "majority_frac": 0.5161290322580645
+  },
+  "thingy": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 2,
+      "NN": 9,
+      "NNP": 5,
+      "VBD": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "thrilled": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VBN": 7,
+      "JJ": 7
+    },
+    "majority_frac": 0.5
+  },
+  "ti": {
+    "primary": "N",
+    "secondary": "Pro",
+    "distribution": {
+      "UH": 2,
+      "NN": 3,
+      "PRP": 3,
+      "VBP": 1,
+      "JJ": 1
+    },
+    "majority_frac": 0.3
+  },
+  "tickle": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 209,
+      "NN": 434,
+      "VBP": 42,
+      "NNP": 80
+    },
+    "majority_frac": 0.5673202614379085
+  },
+  "tickly": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 7,
+      "UH": 1,
+      "NN": 18,
+      "RB": 1,
+      "VBP": 4
+    },
+    "majority_frac": 0.5806451612903226
+  },
+  "tie": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 115,
+      "VB": 203,
+      "VBP": 25
+    },
+    "majority_frac": 0.5918367346938775
+  },
+  "ties": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBZ": 7,
+      "NNS": 9
+    },
+    "majority_frac": 0.5625
+  },
+  "tig": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 9,
+      "NN": 14,
+      "FW": 1,
+      "JJ": 1
+    },
+    "majority_frac": 0.56
+  },
+  "timmy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 10,
+      "JJ": 14,
+      "NN": 2
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "tinkerbell": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 5,
+      "NN": 8,
+      "VBD": 2,
+      "VBP": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.47058823529411764
+  },
+  "tinkle": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 7,
+      "NN": 6,
+      "JJ": 1
+    },
+    "majority_frac": 0.5
+  },
+  "tip": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 1,
+      "VB": 57,
+      "NN": 36,
+      "NNP": 3
+    },
+    "majority_frac": 0.5876288659793815
+  },
+  "tippy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 12,
+      "JJ": 28,
+      "NNP": 18
+    },
+    "majority_frac": 0.4827586206896552
+  },
+  "titus": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 18,
+      "NNP": 12,
+      "UH": 1
+    },
+    "majority_frac": 0.5806451612903226
+  },
+  "toby": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 34,
+      "UH": 10,
+      "NNP": 14,
+      "VB": 1
+    },
+    "majority_frac": 0.576271186440678
+  },
+  "tock": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 44,
+      "NNP": 32
+    },
+    "majority_frac": 0.5789473684210527
+  },
+  "tony": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 15,
+      "NN": 20,
+      "JJ": 9
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "toot": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 170,
+      "NN": 83,
+      "JJ": 40,
+      "NNP": 14,
+      "VBP": 3
+    },
+    "majority_frac": 0.5483870967741935
+  },
+  "toss": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 6,
+      "VBP": 3,
+      "NN": 5
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "total": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "JJ": 9,
+      "NN": 6,
+      "VB": 4,
+      "VBP": 2
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "travis": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 78,
+      "UH": 102,
+      "JJ": 63,
+      "NN": 21,
+      "FW": 9,
+      "RB": 1,
+      "VB": 2,
+      "TO": 2,
+      "IN": 2,
+      "DT": 1
+    },
+    "majority_frac": 0.36298932384341637
+  },
+  "treat": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 48,
+      "VB": 45,
+      "VBP": 3,
+      "JJ": 1
+    },
+    "majority_frac": 0.4948453608247423
+  },
+  "trim": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 9,
+      "VBP": 2,
+      "NN": 7,
+      "JJ": 2
+    },
+    "majority_frac": 0.45
+  },
+  "trot": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "VB": 1,
+      "VBP": 2,
+      "JJ": 13,
+      "NN": 10
+    },
+    "majority_frac": 0.5
+  },
+  "ts": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 4,
+      "IN": 1,
+      "LS": 2,
+      "NN": 3
+    },
+    "majority_frac": 0.4
+  },
+  "tubby": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 3,
+      "UH": 1,
+      "NNP": 6,
+      "JJ": 5,
+      "NN": 1
+    },
+    "majority_frac": 0.375
+  },
+  "tucson": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 11,
+      "NN": 9
+    },
+    "majority_frac": 0.55
+  },
+  "tulip": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 8,
+      "NN": 15,
+      "JJ": 3,
+      "VBP": 1
+    },
+    "majority_frac": 0.5555555555555556
+  },
+  "tumble": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VBP": 3,
+      "NN": 13,
+      "JJ": 6,
+      "VB": 8,
+      "NNP": 1
+    },
+    "majority_frac": 0.41935483870967744
+  },
+  "tupty": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 10,
+      "NN": 5,
+      "VB": 1,
+      "NNP": 6
+    },
+    "majority_frac": 0.45454545454545453
+  },
+  "turkey": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 174,
+      "NNP": 100,
+      "UH": 4,
+      "VBP": 19,
+      "JJ": 9
+    },
+    "majority_frac": 0.5686274509803921
+  },
+  "turkle": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 2,
+      "JJ": 4,
+      "VB": 1,
+      "NN": 3
+    },
+    "majority_frac": 0.4
+  },
+  "twist": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 31,
+      "VBP": 8,
+      "JJ": 3,
+      "NN": 11,
+      "NNP": 1
+    },
+    "majority_frac": 0.5740740740740741
+  },
+  "twisted": {
+    "primary": "Adj",
+    "secondary": "V",
+    "distribution": {
+      "VBN": 13,
+      "JJ": 16,
+      "VBD": 3,
+      "NNP": 1
+    },
+    "majority_frac": 0.48484848484848486
+  },
+  "tyler": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 18,
+      "VB": 6,
+      "NNP": 13
+    },
+    "majority_frac": 0.4864864864864865
+  },
+  "tyranosaurus": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 8,
+      "VB": 3,
+      "NN": 9,
+      "NNS": 2
+    },
+    "majority_frac": 0.4090909090909091
+  },
+  "u": {
+    "primary": "N",
+    "secondary": "Pro",
+    "distribution": {
+      "PRP": 69,
+      "NN": 70,
+      "IN": 1,
+      "NNP": 42,
+      "XX": 1,
+      "FW": 1
+    },
+    "majority_frac": 0.3804347826086957
+  },
+  "uhh": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 7,
+      "VB": 5,
+      "NNP": 1,
+      "UH": 2
+    },
+    "majority_frac": 0.4666666666666667
+  },
+  "uhhh": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 4,
+      "JJ": 4,
+      "UH": 5,
+      "NN": 1
+    },
+    "majority_frac": 0.35714285714285715
+  },
+  "uncle": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 193,
+      "NN": 174,
+      "VB": 5
+    },
+    "majority_frac": 0.5188172043010753
+  },
+  "undone": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "VBN": 9,
+      "JJ": 6,
+      "VBP": 2
+    },
+    "majority_frac": 0.5294117647058824
+  },
+  "unh": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 5,
+      "NNP": 3,
+      "RB": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.5
+  },
+  "unscrew": {
+    "primary": "V",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 18,
+      "VB": 36,
+      "UH": 1,
+      "JJ": 23,
+      "NN": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.45
+  },
+  "unstuck": {
+    "primary": "Adj",
+    "secondary": "N",
+    "distribution": {
+      "NN": 6,
+      "JJ": 7,
+      "VBN": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.4666666666666667
+  },
+  "ursula": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "PRP": 4,
+      "JJ": 19,
+      "NNP": 177,
+      "NN": 139,
+      "VBG": 13,
+      "``": 1,
+      "_SP": 2,
+      "NNS": 4,
+      "VBN": 4,
+      "VBD": 3
+    },
+    "majority_frac": 0.48360655737704916
+  },
+  "ush": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 15,
+      "JJ": 2,
+      "NNP": 16
+    },
+    "majority_frac": 0.48484848484848486
+  },
+  "vacuuming": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 7,
+      "VBG": 9
+    },
+    "majority_frac": 0.5625
+  },
+  "venus": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 10,
+      "NNP": 7
+    },
+    "majority_frac": 0.5882352941176471
+  },
+  "vim": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 5,
+      "VB": 13,
+      "JJ": 2,
+      "RB": 2,
+      "NNP": 1
+    },
+    "majority_frac": 0.5652173913043478
+  },
+  "violet": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 178,
+      "NN": 286,
+      "JJ": 14,
+      "VB": 2
+    },
+    "majority_frac": 0.5958333333333333
+  },
+  "w": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "RP": 1,
+      "IN": 34,
+      "NN": 157,
+      "NNP": 129,
+      "RB": 5,
+      "LS": 14,
+      "FW": 1,
+      "XX": 1,
+      "VBP": 1
+    },
+    "majority_frac": 0.4577259475218659
+  },
+  "wan": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 23,
+      "VBD": 11,
+      "VB": 3,
+      "NNP": 23,
+      "VBP": 1
+    },
+    "majority_frac": 0.3770491803278688
+  },
+  "wanta": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "NN": 7,
+      "JJ": 3,
+      "VBP": 1,
+      "NNP": 1
+    },
+    "majority_frac": 0.5833333333333334
+  },
+  "washing": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 95,
+      "VBG": 131
+    },
+    "majority_frac": 0.5796460176991151
+  },
+  "waste": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 23,
+      "NN": 24,
+      "VBP": 2,
+      "NNP": 4
+    },
+    "majority_frac": 0.4528301886792453
+  },
+  "wave": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 68,
+      "NN": 59,
+      "NNP": 1,
+      "VBP": 10
+    },
+    "majority_frac": 0.4927536231884058
+  },
+  "wavy": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 4,
+      "JJ": 8,
+      "VBN": 1,
+      "VB": 1
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "wee": {
+    "primary": "Adj",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 332,
+      "NNP": 208,
+      "RB": 43,
+      "UH": 9,
+      "NN": 10
+    },
+    "majority_frac": 0.5514950166112956
+  },
+  "wendy": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 23,
+      "NN": 29
+    },
+    "majority_frac": 0.5576923076923077
+  },
+  "west": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 13,
+      "RB": 1,
+      "NNP": 14,
+      "JJ": 1
+    },
+    "majority_frac": 0.4827586206896552
+  },
+  "while": {
+    "primary": "P",
+    "secondary": "N",
+    "distribution": {
+      "NN": 662,
+      "IN": 845,
+      "RB": 1
+    },
+    "majority_frac": 0.5603448275862069
+  },
+  "whine": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "NN": 15,
+      "VB": 19,
+      "VBP": 2,
+      "VBN": 1
+    },
+    "majority_frac": 0.5135135135135135
+  },
+  "wide": {
+    "primary": "Adv",
+    "secondary": "Adj",
+    "distribution": {
+      "RB": 89,
+      "JJ": 63,
+      "NNP": 2,
+      "VB": 1
+    },
+    "majority_frac": 0.5741935483870968
+  },
+  "wiggle": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 79,
+      "NN": 73,
+      "VBP": 25,
+      "NNP": 2
+    },
+    "majority_frac": 0.441340782122905
+  },
+  "wilbur": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 32,
+      "NNP": 23
+    },
+    "majority_frac": 0.5818181818181818
+  },
+  "willie": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 19,
+      "NNP": 7,
+      "VB": 7
+    },
+    "majority_frac": 0.5757575757575758
+  },
+  "winky": {
+    "primary": "N",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 9,
+      "NN": 21,
+      "RB": 6,
+      "NNP": 3
+    },
+    "majority_frac": 0.5384615384615384
+  },
+  "winnie": {
+    "primary": "Name",
+    "secondary": "V",
+    "distribution": {
+      "VB": 19,
+      "NNP": 36,
+      "NN": 3,
+      "WRB": 2,
+      "VBP": 1,
+      "RB": 2
+    },
+    "majority_frac": 0.5714285714285714
+  },
+  "woa": {
+    "primary": "V",
+    "secondary": "Name",
+    "distribution": {
+      "VB": 4,
+      "NNP": 3,
+      "NN": 3
+    },
+    "majority_frac": 0.4
+  },
+  "woo": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "VB": 209,
+      "NN": 372,
+      "NNP": 125,
+      "VBP": 6
+    },
+    "majority_frac": 0.5224719101123596
+  },
+  "work": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 1027,
+      "NN": 725,
+      "VBP": 83
+    },
+    "majority_frac": 0.5596730245231608
+  },
+  "wound": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBP": 3,
+      "NN": 5,
+      "VBN": 7,
+      "VBD": 1,
+      "VB": 2
+    },
+    "majority_frac": 0.3888888888888889
+  },
+  "wrapping": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VBG": 39,
+      "NN": 31
+    },
+    "majority_frac": 0.5571428571428572
+  },
+  "wreck": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 18,
+      "NN": 17,
+      "VBP": 1
+    },
+    "majority_frac": 0.5
+  },
+  "wuzzy": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "JJ": 1,
+      "NNP": 7,
+      "NN": 8
+    },
+    "majority_frac": 0.5
+  },
+  "yah": {
+    "primary": "Adv",
+    "secondary": "Pro",
+    "distribution": {
+      "PRP": 12,
+      "UH": 30,
+      "NNP": 8,
+      ".": 2,
+      "NN": 2,
+      "VB": 2
+    },
+    "majority_frac": 0.5357142857142857
+  },
+  "yak": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 7,
+      "NN": 7
+    },
+    "majority_frac": 0.5
+  },
+  "yaya": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 20,
+      "JJ": 2,
+      "NN": 25,
+      "UH": 1,
+      "VB": 3
+    },
+    "majority_frac": 0.49019607843137253
+  },
+  "ye": {
+    "primary": "Pro",
+    "secondary": "Adv",
+    "distribution": {
+      "PRP": 4,
+      "PDT": 1,
+      "UH": 4,
+      "NNP": 4,
+      "NN": 1
+    },
+    "majority_frac": 0.2857142857142857
+  },
+  "yer": {
+    "primary": "Det",
+    "secondary": "N",
+    "distribution": {
+      "NN": 84,
+      "PRP$": 112,
+      "CD": 19,
+      "NNP": 48,
+      "PRP": 20,
+      "UH": 1
+    },
+    "majority_frac": 0.39436619718309857
+  },
+  "yippee": {
+    "primary": "Pro",
+    "secondary": "Name",
+    "distribution": {
+      "PRP": 6,
+      "NN": 1,
+      "NNP": 5,
+      "UH": 2
+    },
+    "majority_frac": 0.42857142857142855
+  },
+  "yoda": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NNP": 11,
+      "JJ": 4,
+      "RB": 1,
+      "NN": 5,
+      "PRP": 2,
+      "FW": 1
+    },
+    "majority_frac": 0.4583333333333333
+  },
+  "yoyo": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NN": 24,
+      "NNP": 15,
+      "JJ": 2
+    },
+    "majority_frac": 0.5853658536585366
+  },
+  "yum": {
+    "primary": "Adv",
+    "secondary": "Name",
+    "distribution": {
+      "UH": 279,
+      "NNP": 186,
+      "JJ": 5,
+      "XX": 1,
+      "VBZ": 1,
+      "NNS": 3,
+      "NN": 1,
+      "VB": 2
+    },
+    "majority_frac": 0.5836820083682008
+  },
+  "yumyum": {
+    "primary": "Name",
+    "secondary": "Adj",
+    "distribution": {
+      "JJ": 2,
+      "NNP": 5,
+      "PRP$": 1,
+      "FW": 1,
+      "NNS": 1
+    },
+    "majority_frac": 0.5
+  },
+  "zack": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 18,
+      "UH": 7,
+      "VB": 13,
+      "JJ": 6
+    },
+    "majority_frac": 0.4090909090909091
+  },
+  "zag": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 4,
+      "NNP": 5,
+      "XX": 1,
+      "RB": 3
+    },
+    "majority_frac": 0.38461538461538464
+  },
+  "zazu": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "NNP": 8,
+      "NN": 9,
+      "NNS": 2
+    },
+    "majority_frac": 0.47368421052631576
+  },
+  "zip": {
+    "primary": "V",
+    "secondary": "N",
+    "distribution": {
+      "VB": 74,
+      "NN": 69,
+      "VBP": 5
+    },
+    "majority_frac": 0.5
+  },
+  "zoom": {
+    "primary": "N",
+    "secondary": "Name",
+    "distribution": {
+      "VBP": 2,
+      "VB": 22,
+      "NNP": 37,
+      "NN": 59,
+      "JJ": 25,
+      "VBN": 1,
+      "JJR": 1,
+      "UH": 1
+    },
+    "majority_frac": 0.39864864864864863
+  },
+  "zoop": {
+    "primary": "Name",
+    "secondary": "N",
+    "distribution": {
+      "NN": 10,
+      "NNP": 12,
+      "VBP": 1
+    },
+    "majority_frac": 0.5217391304347826
+  },
+  "zuggle": {
+    "primary": "N",
+    "secondary": "V",
+    "distribution": {
+      "NN": 5,
+      "VB": 4,
+      "VBP": 1,
+      "NNP": 4
+    },
+    "majority_frac": 0.35714285714285715
+  }
+}

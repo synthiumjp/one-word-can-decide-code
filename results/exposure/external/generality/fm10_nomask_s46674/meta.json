@@ -1,0 +1,66 @@
+{
+  "name": "fm10_nomask_s46674",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<|endoftext|>",
+    "tokenizer_adds_special": [
+      "the",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.7152651515151515,
+      "per_bench_pairs": {
+        "zorro": 0.7944615384615384,
+        "blimp": 0.6384328358208955
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.7776304347826085,
+        "blimp": 0.6384328358208955
+      }
+    }
+  },
+  "model_id": "fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892217_s46674",
+  "revision": "60fca8415a79575bee109d185a1dbc1939457fb1",
+  "model_dir": "E:\\hf_generality\\models--fmtmodels--out-babylm_full_bpe_8k-6x6-nomask-6892217_s46674\\snapshots\\60fca8415a79575bee109d185a1dbc1939457fb1",
+  "tokenizer_dir": "<repo>\\exposure\\external\\tokenizers\\fmt_babylm_full_bpe_8k",
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 8000,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0
+    ],
+    "adds_special": "tok(s) -> ['look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "fmt:modeling_fleetingmemorytransformers.GPT (targets=input_ids for full logits)",
+    "wm_mask": false,
+    "missing_buffers": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.7287878787878788,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.8003076923076923,
+    "blimp": 0.6594029850746269
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.7842391304347825,
+    "blimp": 0.6594029850746268
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

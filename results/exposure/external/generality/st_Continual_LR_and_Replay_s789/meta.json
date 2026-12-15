@@ -1,0 +1,70 @@
+{
+  "name": "st_Continual_LR_and_Replay_s789",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<s>",
+    "tokenizer_adds_special": [
+      "<s>",
+      "\u0120The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.6565530303030302,
+      "per_bench_pairs": {
+        "zorro": 0.718,
+        "blimp": 0.5969402985074627
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.6937391304347826,
+        "blimp": 0.5969402985074627
+      }
+    }
+  },
+  "model_id": "stacking-babylm-2025/Continual_LR_and_Replay_789",
+  "revision": "c7c41ee601ed84433d708c7b53edebf20751fb96",
+  "model_dir": "E:\\hf_generality\\local\\stacking-babylm-2025__Continual_LR_and_Replay_789",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 3072,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "adds_special": "tok(s) -> ['\u0120look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "llama",
+    "unexpected_keys": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.6791287878787878,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.7490769230769231,
+    "blimp": 0.611268656716418
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.7288695652173913,
+    "blimp": 0.611268656716418
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

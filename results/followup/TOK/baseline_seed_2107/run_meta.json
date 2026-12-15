@@ -1,0 +1,9 @@
+﻿{
+    "arm":  null,
+    "seed":  2107,
+    "nudge_spec":  null,
+    "tokenizer":  "followup/tokenizer_TOK",
+    "negative_loss":  "unlikelihood",
+    "git_commit":  "f6d19877416bd73b100a48dc503deed2277323bd",
+    "started":  "2026-12-14T12:37:48"
+}

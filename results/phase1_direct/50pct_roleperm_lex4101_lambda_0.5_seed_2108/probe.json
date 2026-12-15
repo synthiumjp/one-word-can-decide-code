@@ -1,0 +1,30 @@
+{
+ "run": "50pct_roleperm_lex4101_lambda_0.5_seed_2108",
+ "n_items": 1000,
+ "items_sha256": "20f93ed09097998157970d24c307140acb5b1d4f5fbda97735356c7c5569659c",
+ "check_object_accuracy": 0.658,
+ "official_object_accuracy": 0.658,
+ "factorial": {
+  "pll_mFmG": -67.24568638552725,
+  "pll_mFpG": -60.03577250495553,
+  "pll_pFmG": -68.02219451005757,
+  "pll_pFpG": -59.99336252292991,
+  "interaction": 0.8189181065559388,
+  "I_filler": 0.30726147055625913,
+  "I_rest": 0.5116566359996796,
+  "interaction_share_positive": 0.981,
+  "rest_share_positive": 0.975,
+  "filler_main": 0.36704907125234604,
+  "I_rest_by_verb": {
+   "bring": 0.5472610769448457,
+   "find": 0.35663357059801776,
+   "get": 0.6843576807257356,
+   "hold": 0.4209437461206748,
+   "make": 0.3055438114391578,
+   "take": 0.7748112799372615
+  }
+ },
+ "that_det": -4.30497774040699,
+ "that_comp": -2.8678789045810698,
+ "that_rel": -4.286057234287262
+}

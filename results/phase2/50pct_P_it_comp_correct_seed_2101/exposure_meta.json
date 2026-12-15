@@ -1,0 +1,13 @@
+{
+  "run": "50pct_P_it_comp_correct_seed_2101",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "check": {
+    "paradigm": "filler-gap-wh_question_object",
+    "n": 2000,
+    "accuracy": 0.788,
+    "official_accuracy": 0.788
+  },
+  "device": "cuda"
+}

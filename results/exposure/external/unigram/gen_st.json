@@ -1,0 +1,16 @@
+{
+  "corpus": "stacking-babylm-2025/babylm2025_text_data original/10M/*.train (training args: original_strict_small_gold)",
+  "tokenizer": "stacking-babylm-2025/llama_tokenizer_small_3072",
+  "family": "st",
+  "n_lines": 1165314,
+  "n_tokens": 17123436,
+  "vocab_size": 3072,
+  "special_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "smoothing": "add-one over non-special ids; special ids = -inf",
+  "truncation": "128 tokens per line, no special tokens added"
+}

@@ -1,0 +1,9 @@
+{
+  "word": "that",
+  "lambda": -0.254,
+  "context": "N",
+  "nudge_lexicon": "<repo>\\data\\lexicon\\lexicon.json",
+  "script": "followup/train_grammar_nudge.py",
+  "git_head": "1fec4eefd7a0034f29bc31a758c6f0ff97701ee9",
+  "git_dirty_followup_nudge_scripts": false
+}

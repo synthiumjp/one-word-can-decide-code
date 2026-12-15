@@ -1,0 +1,29 @@
+{
+  "run": "50pct_roleperm_lex4102_lambda_0.5_seed_2102",
+  "object": {
+    "n_pairs": 2000,
+    "one_token_term": -0.3112250590324402,
+    "that_logprob": -6.05885565507412,
+    "wh_logprob": -5.747630596041679,
+    "margin": -0.17432515404373408,
+    "rest_of_margin": 0.1368999049887061,
+    "accuracy": 0.4735,
+    "wh_word": "what",
+    "paradigm": "filler-gap-wh_question_object",
+    "official_accuracy": 0.4735
+  },
+  "subject": {
+    "n_pairs": 2000,
+    "one_token_term": 3.695613495528698,
+    "that_logprob": -3.8253851433396338,
+    "wh_logprob": -7.520998638868332,
+    "margin": 4.038771569728851,
+    "rest_of_margin": 0.3431580742001534,
+    "accuracy": 0.9325,
+    "wh_word": "who",
+    "paradigm": "filler-gap-wh_question_subject",
+    "official_accuracy": 0.9325
+  },
+  "max_accuracy_difference_from_zorro_eval": 0.0,
+  "matches_zorro_eval": true
+}

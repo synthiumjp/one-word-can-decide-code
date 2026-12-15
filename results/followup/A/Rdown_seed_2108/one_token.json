@@ -1,0 +1,29 @@
+{
+  "run": "Rdown_seed_2108",
+  "object": {
+    "n_pairs": 2000,
+    "one_token_term": 0.3481122433543205,
+    "that_logprob": -6.148767327308655,
+    "wh_logprob": -6.496879570662975,
+    "margin": 0.32026831041276455,
+    "rest_of_margin": -0.027843932941555977,
+    "accuracy": 0.5475,
+    "wh_word": "what",
+    "paradigm": "filler-gap-wh_question_object",
+    "official_accuracy": 0.5475
+  },
+  "subject": {
+    "n_pairs": 2000,
+    "one_token_term": 3.676556404709816,
+    "that_logprob": -4.154574545741081,
+    "wh_logprob": -7.8311309504508975,
+    "margin": 4.113709107510745,
+    "rest_of_margin": 0.43715270280092955,
+    "accuracy": 0.9615,
+    "wh_word": "who",
+    "paradigm": "filler-gap-wh_question_subject",
+    "official_accuracy": 0.9615
+  },
+  "max_accuracy_difference_from_zorro_eval": 0.0,
+  "matches_zorro_eval": true
+}

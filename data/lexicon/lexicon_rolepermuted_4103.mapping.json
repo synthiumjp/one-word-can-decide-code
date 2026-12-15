@@ -1,0 +1,15 @@
+{
+  "seed": 4103,
+  "mapping": {
+    "Det": "Adj",
+    "N": "Name",
+    "V": "N",
+    "Pro": "Wh",
+    "Name": "Aux",
+    "Adj": "Det",
+    "Aux": "Pro",
+    "P": "Comp",
+    "Comp": "V",
+    "Wh": "P"
+  }
+}

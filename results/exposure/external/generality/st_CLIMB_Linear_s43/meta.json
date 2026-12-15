@@ -1,0 +1,70 @@
+{
+  "name": "st_CLIMB_Linear_s43",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<s>",
+    "tokenizer_adds_special": [
+      "<s>",
+      "\u0120The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.6657954545454545,
+      "per_bench_pairs": {
+        "zorro": 0.7320769230769231,
+        "blimp": 0.6014925373134329
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.704304347826087,
+        "blimp": 0.6014925373134328
+      }
+    }
+  },
+  "model_id": "stacking-babylm-2025/CLIMB_Linear_43",
+  "revision": "aa2dd57c52afa4060e3c2249548315d5b9f42b7f",
+  "model_dir": "E:\\hf_generality\\models--stacking-babylm-2025--CLIMB_Linear_43\\snapshots\\aa2dd57c52afa4060e3c2249548315d5b9f42b7f",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 3072,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "adds_special": "tok(s) -> ['\u0120look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "llama",
+    "unexpected_keys": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.6878787878787879,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.7599230769230769,
+    "blimp": 0.6179850746268657
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.7357826086956522,
+    "blimp": 0.6179850746268657
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

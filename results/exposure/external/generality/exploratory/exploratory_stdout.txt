@@ -1,0 +1,16 @@
+﻿X1_FM1_planned_scoring mixed all 1.23 [0.25, 2.22] blimp 1.0 [0.51, 1.5] rest 1.17 exch 0.07 D4 2.87 null {'no gain': 252} gmax 0.95 LOO min 0.86 {'critical-token': -1.4861111111111112, 'order-only': 2.3555555555555556, 'other-lexical': 0.6328042328042328, 'symmetric/other': 2.1635416666666663}
+X2_FM1_bos_dot structural all 1.01 [0.16, 1.86] blimp 1.09 [0.61, 1.58] rest 0.97 exch 0.14 D4 2.04 null {'no gain': 249, 'structural': 2, 'mixed': 1} gmax 1.12 LOO min 0.69 {'critical-token': 1.091111111111111, 'order-only': 0.6444444444444445, 'other-lexical': 0.6312169312169307, 'symmetric/other': 1.2027777777777775}
+X3 CLIMB_Linear structural 4.32 R2 0.46 D4 2.77 rest 3.64
+X3 CLIMB_Log mixed 1.9 R2 0.62 D4 2.07 rest 1.74
+X3 Discrete_Stage_CL_Prop1 structural 7.65 R2 -0.16 D4 3.62 rest 5.9
+X3 Discrete_Stage_CL_Prop2 structural 10.75 R2 -0.77 D4 4.55 rest 8.24
+X3 Discrete_Stage_CL_Lin structural 4.65 R2 0.07 D4 2.87 rest 4.45
+X3 Continual_Replay_only structural 3.04 R2 -0.02 D4 2.44 rest 2.63
+X3 Continual_LR_only structural 3.68 R2 0.14 D4 4.39 rest 3.97
+X3 Continual_LR_and_Replay structural 3.66 R2 -0.13 D4 3.38 rest 3.3
+X3 Dynamic_CL_Inf_LR_Only structural 5.22 R2 -0.03 D4 3.14 rest 4.21
+X3 Dynamic_CL_Replay_and_Inf_LR structural 3.59 R2 -0.51 D4 3.02 rest 3.22
+X3 Gradual_Stacking mixed 1.82 R2 0.74 D4 2.38 rest 1.54
+X3 Stacking_and_Continual_Pretraining structural 7.64 R2 0.0 D4 5.58 rest 5.27
+X3 classes {'structural': 10, 'mixed': 2}
+written <repo>\results\exposure\external\generality\exploratory\exploratory.json

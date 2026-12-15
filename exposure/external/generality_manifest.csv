@@ -1,0 +1,152 @@
+name,family,repo,subfolder,extra
+pp_baseline_s208,PP,sashaboguraev/pythia-160m-ppt-baseline-seed208,stage2/final,--bos-id 0
+pp_baseline_s324,PP,sashaboguraev/pythia-160m-ppt-baseline-seed324,stage2/final,--bos-id 0
+pp_baseline_s1024,PP,sashaboguraev/pythia-160m-ppt-baseline-seed1024,stage2/final,--bos-id 0
+pp_shuffle_dyck_steps500_s208,PP,sashaboguraev/pythia-160m-ppt-shuffle_dyck_steps500-seed208,stage2/final,--bos-id 0
+pp_shuffle_dyck_steps500_s324,PP,sashaboguraev/pythia-160m-ppt-shuffle_dyck_steps500-seed324,stage2/final,--bos-id 0
+pp_shuffle_dyck_steps500_s1024,PP,sashaboguraev/pythia-160m-ppt-shuffle_dyck_steps500-seed1024,stage2/final,--bos-id 0
+pp_control_shuffle_dyck_steps500_s208,PP,sashaboguraev/pythia-160m-ppt-control_shuffle_dyck_steps500-seed208,stage2/final,--bos-id 0
+pp_control_shuffle_dyck_steps500_s324,PP,sashaboguraev/pythia-160m-ppt-control_shuffle_dyck_steps500-seed324,stage2/final,--bos-id 0
+pp_control_shuffle_dyck_steps500_s1024,PP,sashaboguraev/pythia-160m-ppt-control_shuffle_dyck_steps500-seed1024,stage2/final,--bos-id 0
+pp_random_numbers_steps500_s208,PP,sashaboguraev/pythia-160m-ppt-random_numbers_steps500-seed208,stage2/final,--bos-id 0
+pp_random_numbers_steps500_s324,PP,sashaboguraev/pythia-160m-ppt-random_numbers_steps500-seed324,stage2/final,--bos-id 0
+pp_random_numbers_steps500_s1024,PP,sashaboguraev/pythia-160m-ppt-random_numbers_steps500-seed1024,stage2/final,--bos-id 0
+pp_nca_steps500_s208,PP,sashaboguraev/pythia-160m-ppt-nca_steps500-seed208,stage2/final,--bos-id 0
+pp_nca_steps500_s324,PP,sashaboguraev/pythia-160m-ppt-nca_steps500-seed324,stage2/final,--bos-id 0
+pp_nca_steps500_s1024,PP,sashaboguraev/pythia-160m-ppt-nca_steps500-seed1024,stage2/final,--bos-id 0
+pp_music_steps500_s208,PP,sashaboguraev/pythia-160m-ppt-music_steps500-seed208,stage2/final,--bos-id 0
+pp_music_steps500_s324,PP,sashaboguraev/pythia-160m-ppt-music_steps500-seed324,stage2/final,--bos-id 0
+pp_music_steps500_s1024,PP,sashaboguraev/pythia-160m-ppt-music_steps500-seed1024,stage2/final,--bos-id 0
+pp_c4_ppt_steps500_s208,PP,sashaboguraev/pythia-160m-ppt-c4_ppt_steps500-seed208,stage2/final,--bos-id 0
+pp_c4_ppt_steps500_s324,PP,sashaboguraev/pythia-160m-ppt-c4_ppt_steps500-seed324,stage2/final,--bos-id 0
+pp_c4_ppt_steps500_s1024,PP,sashaboguraev/pythia-160m-ppt-c4_ppt_steps500-seed1024,stage2/final,--bos-id 0
+fm10_mask_s42,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839403_s42,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s2347,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839424_s2347,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s9,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839425_s9,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s616,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839426_s616,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s46674,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839427_s46674,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s6747,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839428_s6747,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s869,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839429_s869,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s466,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839430_s466,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_mask_s11111,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-mask_ee002_em10-6839431_s11111,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s42,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892212_s42,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s2347,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892213_s2347,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s9,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892214_s9,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s616,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892216_s616,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s46674,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892217_s46674,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s6747,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892218_s6747,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s869,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892219_s869,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s466,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892220_s466,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s11111,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892221_s11111,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm10_nomask_s1337,FM,fmtmodels/out-babylm_full_bpe_8k-6x6-nomask-6892222_s1337,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465077,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465077,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465082,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465082,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465084,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465084,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465085,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465085,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465086,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465086,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465087,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465087,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465089,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465089,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465090,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465090,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465091,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465091,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_mask_8465093,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465093,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8096895,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8096895,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465604_s42,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465604_s42,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465605_s2347,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465605_s2347,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465607_s616,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465607_s616,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465608_s46674,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465608_s46674,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465609_s6747,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465609_s6747,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465610_s869,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465610_s869,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465611_s466,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465611_s466,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465612_s11111,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465612_s11111,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+fm100_nomask_8465733_s9,FM100,fmtmodels/out-babylm_full_bpe_100M_8k-6x6-nomask-8465733_s9,,--loader fmt --bos-id 0 --tokenizer-dir FMT_TOK
+st_Baseline_s43,ST,stacking-babylm-2025/Baseline_43,,
+st_Baseline_s123,ST,stacking-babylm-2025/Baseline_123,,
+st_Baseline_s456,ST,stacking-babylm-2025/Baseline_456,,
+st_Baseline_s789,ST,stacking-babylm-2025/Baseline_789,,
+st_Baseline_s1024,ST,stacking-babylm-2025/Baseline_1024,,
+st_Baseline_s1204,ST,stacking-babylm-2025/Baseline_1204,,
+st_Baseline_s1578,ST,stacking-babylm-2025/Baseline_1578,,
+st_CLIMB_Linear_s43,ST,stacking-babylm-2025/CLIMB_Linear_43,,
+st_CLIMB_Linear_s123,ST,stacking-babylm-2025/CLIMB_Linear_123,,
+st_CLIMB_Linear_s456,ST,stacking-babylm-2025/CLIMB_Linear_456,,
+st_CLIMB_Linear_s789,ST,stacking-babylm-2025/CLIMB_Linear_789,,
+st_CLIMB_Linear_s1024,ST,stacking-babylm-2025/CLIMB_Linear_1024,,
+st_CLIMB_Linear_s1204,ST,stacking-babylm-2025/CLIMB_Linear_1204,,
+st_CLIMB_Linear_s1578,ST,stacking-babylm-2025/CLIMB_Linear_1578,,
+st_CLIMB_Log_s43,ST,stacking-babylm-2025/CLIMB_Log_43,,
+st_CLIMB_Log_s123,ST,stacking-babylm-2025/CLIMB_Log_123,,
+st_CLIMB_Log_s456,ST,stacking-babylm-2025/CLIMB_Log_456,,
+st_CLIMB_Log_s789,ST,stacking-babylm-2025/CLIMB_Log_789,,
+st_CLIMB_Log_s1024,ST,stacking-babylm-2025/CLIMB_Log_1024,,
+st_CLIMB_Log_s1204,ST,stacking-babylm-2025/CLIMB_Log_1204,,
+st_CLIMB_Log_s1578,ST,stacking-babylm-2025/CLIMB_Log_1578,,
+st_Discrete_Stage_CL_Prop1_s43,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop1_43,,
+st_Discrete_Stage_CL_Prop1_s123,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop1_123,,
+st_Discrete_Stage_CL_Prop1_s456,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop1_456,,
+st_Discrete_Stage_CL_Prop1_s789,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop1_789,,
+st_Discrete_Stage_CL_Prop1_s1024,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop1_1024,,
+st_Discrete_Stage_CL_Prop1_s1204,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop1_1204,,
+st_Discrete_Stage_CL_Prop1_s1578,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop1_1578,,
+st_Discrete_Stage_CL_Prop2_s43,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop2_43,,
+st_Discrete_Stage_CL_Prop2_s123,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop2_123,,
+st_Discrete_Stage_CL_Prop2_s456,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop2_456,,
+st_Discrete_Stage_CL_Prop2_s789,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop2_789,,
+st_Discrete_Stage_CL_Prop2_s1024,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop2_1024,,
+st_Discrete_Stage_CL_Prop2_s1204,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop2_1204,,
+st_Discrete_Stage_CL_Prop2_s1578,ST,stacking-babylm-2025/Discrete_Stage_CL_Prop2_1578,,
+st_Discrete_Stage_CL_Lin_s43,ST,stacking-babylm-2025/Discrete_Stage_CL_Lin_43,,
+st_Discrete_Stage_CL_Lin_s123,ST,stacking-babylm-2025/Discrete_Stage_CL_Lin_123,,
+st_Discrete_Stage_CL_Lin_s456,ST,stacking-babylm-2025/Discrete_Stage_CL_Lin_456,,
+st_Discrete_Stage_CL_Lin_s789,ST,stacking-babylm-2025/Discrete_Stage_CL_Lin_789,,
+st_Discrete_Stage_CL_Lin_s1024,ST,stacking-babylm-2025/Discrete_Stage_CL_Lin_1024,,
+st_Discrete_Stage_CL_Lin_s1204,ST,stacking-babylm-2025/Discrete_Stage_CL_Lin_1204,,
+st_Discrete_Stage_CL_Lin_s1578,ST,stacking-babylm-2025/Discrete_Stage_CL_Lin_1578,,
+st_Continual_Replay_only_s43,ST,stacking-babylm-2025/Continual_Replay_only_43,,
+st_Continual_Replay_only_s123,ST,stacking-babylm-2025/Continual_Replay_only_123,,
+st_Continual_Replay_only_s456,ST,stacking-babylm-2025/Continual_Replay_only_456,,
+st_Continual_Replay_only_s789,ST,stacking-babylm-2025/Continual_Replay_only_789,,
+st_Continual_Replay_only_s1024,ST,stacking-babylm-2025/Continual_Replay_only_1024,,
+st_Continual_Replay_only_s1204,ST,stacking-babylm-2025/Continual_Replay_only_1204,,
+st_Continual_Replay_only_s1578,ST,stacking-babylm-2025/Continual_Replay_only_1578,,
+st_Continual_LR_only_s43,ST,stacking-babylm-2025/Continual_LR_only_43,,
+st_Continual_LR_only_s123,ST,stacking-babylm-2025/Continual_LR_only_123,,
+st_Continual_LR_only_s456,ST,stacking-babylm-2025/Continual_LR_only_456,,
+st_Continual_LR_only_s789,ST,stacking-babylm-2025/Continual_LR_only_789,,
+st_Continual_LR_only_s1024,ST,stacking-babylm-2025/Continual_LR_only_1024,,
+st_Continual_LR_only_s1204,ST,stacking-babylm-2025/Continual_LR_only_1204,,
+st_Continual_LR_only_s1578,ST,stacking-babylm-2025/Continual_LR_only_1578,,
+st_Continual_LR_and_Replay_s43,ST,stacking-babylm-2025/Continual_LR_and_Replay_43,,
+st_Continual_LR_and_Replay_s123,ST,stacking-babylm-2025/Continual_LR_and_Replay_123,,
+st_Continual_LR_and_Replay_s456,ST,stacking-babylm-2025/Continual_LR_and_Replay_456,,
+st_Continual_LR_and_Replay_s789,ST,stacking-babylm-2025/Continual_LR_and_Replay_789,,
+st_Continual_LR_and_Replay_s1024,ST,stacking-babylm-2025/Continual_LR_and_Replay_1024,,
+st_Continual_LR_and_Replay_s1204,ST,stacking-babylm-2025/Continual_LR_and_Replay_1204,,
+st_Continual_LR_and_Replay_s1578,ST,stacking-babylm-2025/Continual_LR_and_Replay_1578,,
+st_Dynamic_CL_Inf_LR_Only_s43,ST,stacking-babylm-2025/Dynamic_CL_Inf_LR_Only_43,,
+st_Dynamic_CL_Inf_LR_Only_s123,ST,stacking-babylm-2025/Dynamic_CL_Inf_LR_Only_123,,
+st_Dynamic_CL_Inf_LR_Only_s456,ST,stacking-babylm-2025/Dynamic_CL_Inf_LR_Only_456,,
+st_Dynamic_CL_Inf_LR_Only_s789,ST,stacking-babylm-2025/Dynamic_CL_Inf_LR_Only_789,,
+st_Dynamic_CL_Inf_LR_Only_s1024,ST,stacking-babylm-2025/Dynamic_CL_Inf_LR_Only_1024,,
+st_Dynamic_CL_Inf_LR_Only_s1204,ST,stacking-babylm-2025/Dynamic_CL_Inf_LR_Only_1204,,
+st_Dynamic_CL_Inf_LR_Only_s1578,ST,stacking-babylm-2025/Dynamic_CL_Inf_LR_Only_1578,,
+st_Dynamic_CL_Replay_and_Inf_LR_s43,ST,stacking-babylm-2025/Dynamic_CL_Replay_and_Inf_LR_43,,
+st_Dynamic_CL_Replay_and_Inf_LR_s123,ST,stacking-babylm-2025/Dynamic_CL_Replay_and_Inf_LR_123,,
+st_Dynamic_CL_Replay_and_Inf_LR_s456,ST,stacking-babylm-2025/Dynamic_CL_Replay_and_Inf_LR_456,,
+st_Dynamic_CL_Replay_and_Inf_LR_s789,ST,stacking-babylm-2025/Dynamic_CL_Replay_and_Inf_LR_789,,
+st_Dynamic_CL_Replay_and_Inf_LR_s1024,ST,stacking-babylm-2025/Dynamic_CL_Replay_and_Inf_LR_1024,,
+st_Dynamic_CL_Replay_and_Inf_LR_s1204,ST,stacking-babylm-2025/Dynamic_CL_Replay_and_Inf_LR_1204,,
+st_Dynamic_CL_Replay_and_Inf_LR_s1578,ST,stacking-babylm-2025/Dynamic_CL_Replay_and_Inf_LR_1578,,
+st_Gradual_Stacking_s43,ST,stacking-babylm-2025/Gradual_Stacking_43,,
+st_Gradual_Stacking_s123,ST,stacking-babylm-2025/Gradual_Stacking_123,,
+st_Gradual_Stacking_s456,ST,stacking-babylm-2025/Gradual_Stacking_456,,
+st_Gradual_Stacking_s789,ST,stacking-babylm-2025/Gradual_Stacking_789,,
+st_Gradual_Stacking_s1024,ST,stacking-babylm-2025/Gradual_Stacking_1024,,
+st_Gradual_Stacking_s1204,ST,stacking-babylm-2025/Gradual_Stacking_1204,,
+st_Gradual_Stacking_s1578,ST,stacking-babylm-2025/Gradual_Stacking_1578,,
+st_Stacking_and_Continual_Pretraining_s43,ST,stacking-babylm-2025/Stacking_and_Continual_Pretraining_43,,
+st_Stacking_and_Continual_Pretraining_s123,ST,stacking-babylm-2025/Stacking_and_Continual_Pretraining_123,,
+st_Stacking_and_Continual_Pretraining_s456,ST,stacking-babylm-2025/Stacking_and_Continual_Pretraining_456,,
+st_Stacking_and_Continual_Pretraining_s789,ST,stacking-babylm-2025/Stacking_and_Continual_Pretraining_789,,
+st_Stacking_and_Continual_Pretraining_s1024,ST,stacking-babylm-2025/Stacking_and_Continual_Pretraining_1024,,
+st_Stacking_and_Continual_Pretraining_s1204,ST,stacking-babylm-2025/Stacking_and_Continual_Pretraining_1204,,
+st_Stacking_and_Continual_Pretraining_s1578,ST,stacking-babylm-2025/Stacking_and_Continual_Pretraining_1578,,

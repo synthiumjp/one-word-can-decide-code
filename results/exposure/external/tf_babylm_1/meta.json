@@ -1,0 +1,46 @@
+{
+  "name": "tf_babylm_1",
+  "model_id": "omarmomen/tf_babylm_1",
+  "revision": "6309b4ed9520948757f6a0779bbeffcbe6eaf74a",
+  "model_dir": "C:\\Users\\anon\\AppData\\Local\\sf_models\\tf_babylm_1",
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 16000,
+    "mask_token": "<mask>",
+    "mask_token_id": 4,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "adds_special": "tok(s) -> ['<s>', 'look']..."
+  },
+  "load_info": {
+    "loader": "custom:structformer.TransformerModel",
+    "missing": [],
+    "unexpected": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.7802272727272728,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.8856153846153846,
+    "blimp": 0.6779850746268656
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.8864130434782609,
+    "blimp": 0.6779850746268656
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

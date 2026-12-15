@@ -1,0 +1,22 @@
+{
+ "run": "50pct_baseline_seed_2102",
+ "step": 1000,
+ "n_items": 1000,
+ "items_sha256": "20f93ed09097998157970d24c307140acb5b1d4f5fbda97735356c7c5569659c",
+ "factorial": {
+  "pll_mFmG": -88.40514210867882,
+  "pll_mFpG": -74.04411314034462,
+  "pll_pFmG": -87.90900237703323,
+  "pll_pFpG": -73.54955323505402,
+  "interaction": -0.0015798263549804687,
+  "I_filler": -0.0023795647621154786,
+  "I_rest": 0.0007997384071350098,
+  "interaction_share_positive": 0.18,
+  "rest_share_positive": 0.809
+ },
+ "that_det": -5.989097230911255,
+ "that_comp": -5.993251656532288,
+ "that_rel": -6.011589720726013,
+ "zorro_object_accuracy": 0.0,
+ "zorro_subject_accuracy": 1.0
+}

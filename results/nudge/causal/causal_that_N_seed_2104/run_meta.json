@@ -1,0 +1,9 @@
+﻿{
+    "arm":  "causal_that_N",
+    "seed":  2104,
+    "nudge_spec":  "that:0.003:N",
+    "negative_loss":  "unlikelihood",
+    "model":  "causal GPT-2",
+    "git_commit":  "24d7826ed3e1f284c24b7bd844db5362889c9d93",
+    "started":  "2026-12-09T02:30:27"
+}

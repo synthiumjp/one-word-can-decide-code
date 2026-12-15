@@ -1,0 +1,62 @@
+{
+  "name": "P__pp_music_steps500_s1024",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<|endoftext|>",
+    "tokenizer_adds_special": [
+      "The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.5665,
+      "per_bench_pairs": {
+        "B": 0.5665
+      },
+      "per_bench_paradigm_mean": {
+        "B": 0.5665
+      }
+    }
+  },
+  "model_id": "sashaboguraev/pythia-160m-ppt-music_steps500-seed1024",
+  "revision": "7001fc25973ffe4bf8fd7e49e6eadf00844f736d",
+  "model_dir": "E:\\hf_generality\\local\\sashaboguraev__pythia-160m-ppt-music_steps500-seed1024\\stage2\\final",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "GPTNeoXTokenizer",
+    "vocab_size": 50277,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0,
+      1
+    ],
+    "adds_special": "tok(s) -> ['pa', 'ul']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "gpt_neox",
+    "unexpected_keys": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "dde361f2448951cc49777884c631e1f9eb6091d9d2bda0f9074b4dfaaecb3c22",
+  "n_pairs": 8000,
+  "limit": null,
+  "accuracy_overall": 0.5665,
+  "accuracy_per_bench_pairs": {
+    "B": 0.5665
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "B": 0.5665
+  },
+  "n_pairs_per_bench": {
+    "B": 8000
+  }
+}

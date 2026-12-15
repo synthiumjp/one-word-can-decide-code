@@ -1,0 +1,34 @@
+{
+ "B/what_familiar_gap": {
+  "n": 1000,
+  "accuracy": 0.006
+ },
+ "B/what_familiar_nogap": {
+  "n": 1000,
+  "accuracy": 0.995
+ },
+ "B/what_heldout_gap": {
+  "n": 1000,
+  "accuracy": 0.005
+ },
+ "B/what_heldout_nogap": {
+  "n": 1000,
+  "accuracy": 0.999
+ },
+ "B/who_familiar_gap": {
+  "n": 1000,
+  "accuracy": 0.0
+ },
+ "B/who_familiar_nogap": {
+  "n": 1000,
+  "accuracy": 1.0
+ },
+ "B/who_heldout_gap": {
+  "n": 1000,
+  "accuracy": 0.0
+ },
+ "B/who_heldout_nogap": {
+  "n": 1000,
+  "accuracy": 1.0
+ }
+}

@@ -1,0 +1,70 @@
+{
+  "name": "st_Discrete_Stage_CL_Prop1_s1204",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<s>",
+    "tokenizer_adds_special": [
+      "<s>",
+      "\u0120The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.6295454545454545,
+      "per_bench_pairs": {
+        "zorro": 0.6712307692307692,
+        "blimp": 0.5891044776119403
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.6484347826086956,
+        "blimp": 0.5891044776119404
+      }
+    }
+  },
+  "model_id": "stacking-babylm-2025/Discrete_Stage_CL_Prop1_1204",
+  "revision": "f9467b7c99c5cf7c4e5c1329b6d4446f1720e365",
+  "model_dir": "E:\\hf_generality\\models--stacking-babylm-2025--Discrete_Stage_CL_Prop1_1204\\snapshots\\f9467b7c99c5cf7c4e5c1329b6d4446f1720e365",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 3072,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "adds_special": "tok(s) -> ['\u0120look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "llama",
+    "unexpected_keys": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.6409848484848485,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.6896153846153846,
+    "blimp": 0.5938059701492537
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.6692173913043478,
+    "blimp": 0.5938059701492537
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

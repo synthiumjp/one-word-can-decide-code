@@ -1,0 +1,27 @@
+[2026-12-09 19:44:58] START R_none_seed_9001
+[2026-12-09 21:15:46] TRAINED R_none_seed_9001 (90.8 min)
+[2026-12-09 21:17:39] SCORED R_none_seed_9001
+[2026-12-09 21:17:39] START T_none_seed_9001
+[2026-12-09 22:32:41] TRAINED T_none_seed_9001 (75 min)
+[2026-12-09 22:34:34] SCORED T_none_seed_9001
+[2026-12-09 22:34:34] START Rdown_m0.25_seed_9001
+[2026-12-09 23:53:37] TRAINED Rdown_m0.25_seed_9001 (79 min)
+[2026-12-09 23:55:39] SCORED Rdown_m0.25_seed_9001
+[2026-12-09 23:55:39] START Rdown_m0.5_seed_9001
+[2026-12-10 08:57:50] CRASH (PC reboot) during Rdown_m0.5_seed_9001 at ~20k steps; partial dir moved to E:\followup_scratch, run restarted from scratch
+[2026-12-10 08:57:55] START Rdown_m0.5_seed_9001
+[2026-12-10 10:15:24] TRAINED Rdown_m0.5_seed_9001 (77.5 min)
+[2026-12-10 10:17:18] SCORED Rdown_m0.5_seed_9001
+[2026-12-10 10:17:18] START Rdown_m1_seed_9001
+[2026-12-10 11:36:32] TRAINED Rdown_m1_seed_9001 (79.2 min)
+[2026-12-10 11:38:42] SCORED Rdown_m1_seed_9001
+[2026-12-10 11:38:42] START Tup_0.001_seed_9001
+[2026-12-10 12:58:17] TRAINED Tup_0.001_seed_9001 (79.6 min)
+[2026-12-10 13:00:19] SCORED Tup_0.001_seed_9001
+[2026-12-10 13:00:20] START Tup_0.002_seed_9001
+[2026-12-10 14:18:35] TRAINED Tup_0.002_seed_9001 (78.3 min)
+[2026-12-10 14:20:39] SCORED Tup_0.002_seed_9001
+[2026-12-10 14:20:39] START Tup_0.004_seed_9001
+[2026-12-10 15:39:46] TRAINED Tup_0.004_seed_9001 (79.1 min)
+[2026-12-10 15:41:39] SCORED Tup_0.004_seed_9001
+[2026-12-10 15:41:39] FINISHED

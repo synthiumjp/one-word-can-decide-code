@@ -1,0 +1,46 @@
+{
+  "name": "P__sf_babylm_1",
+  "causal": false,
+  "causal_info": {},
+  "model_id": "omarmomen/sf_babylm_1",
+  "revision": "a64dd667bd6f85e8db029757690ac3442de0faae",
+  "model_dir": "C:\\Users\\anon\\AppData\\Local\\sf_models\\sf_babylm_1",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 16000,
+    "mask_token": "<mask>",
+    "mask_token_id": 4,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "adds_special": "tok(s) -> ['<s>', 'p']..."
+  },
+  "load_info": {
+    "loader": "custom:structformer.StructFormerModel",
+    "missing": [],
+    "unexpected": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "dde361f2448951cc49777884c631e1f9eb6091d9d2bda0f9074b4dfaaecb3c22",
+  "n_pairs": 8000,
+  "limit": null,
+  "accuracy_overall": 0.677125,
+  "accuracy_per_bench_pairs": {
+    "B": 0.677125
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "B": 0.677125
+  },
+  "n_pairs_per_bench": {
+    "B": 8000
+  }
+}

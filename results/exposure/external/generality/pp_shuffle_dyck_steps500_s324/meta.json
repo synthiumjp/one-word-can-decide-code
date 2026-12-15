@@ -1,0 +1,67 @@
+{
+  "name": "pp_shuffle_dyck_steps500_s324",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<|endoftext|>",
+    "tokenizer_adds_special": [
+      "The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.7103030303030303,
+      "per_bench_pairs": {
+        "zorro": 0.7806923076923077,
+        "blimp": 0.6420149253731343
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.7558043478260872,
+        "blimp": 0.6420149253731343
+      }
+    }
+  },
+  "model_id": "sashaboguraev/pythia-160m-ppt-shuffle_dyck_steps500-seed324",
+  "revision": "05c28d63ec3911ee0ba92c08164bcd6a25cd52be",
+  "model_dir": "E:\\hf_generality\\models--sashaboguraev--pythia-160m-ppt-shuffle_dyck_steps500-seed324\\snapshots\\05c28d63ec3911ee0ba92c08164bcd6a25cd52be\\stage2\\final",
+  "tokenizer_dir": null,
+  "tokenizer": {
+    "class": "GPTNeoXTokenizer",
+    "vocab_size": 50277,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0,
+      1
+    ],
+    "adds_special": "tok(s) -> ['look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "gpt_neox",
+    "unexpected_keys": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.7209090909090909,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.7803076923076923,
+    "blimp": 0.6632835820895523
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.7553695652173914,
+    "blimp": 0.6632835820895522
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

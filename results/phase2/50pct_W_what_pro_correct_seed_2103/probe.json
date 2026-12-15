@@ -1,0 +1,30 @@
+{
+ "run": "50pct_W_what_pro_correct_seed_2103",
+ "n_items": 1000,
+ "items_sha256": "20f93ed09097998157970d24c307140acb5b1d4f5fbda97735356c7c5569659c",
+ "check_object_accuracy": 0.807,
+ "official_object_accuracy": 0.807,
+ "factorial": {
+  "pll_mFmG": -67.15048879787327,
+  "pll_mFpG": -60.60228207617998,
+  "pll_pFmG": -68.28581370963157,
+  "pll_pFpG": -61.40135004532337,
+  "interaction": 0.336256942614913,
+  "I_filler": 0.21793972373008727,
+  "I_rest": 0.1183172188848257,
+  "interaction_share_positive": 0.859,
+  "rest_share_positive": 0.644,
+  "filler_main": 0.9671964404508472,
+  "I_rest_by_verb": {
+   "bring": 0.0344657215176436,
+   "find": 0.15505174936786775,
+   "get": 0.03252066346193781,
+   "hold": 0.0185491348025184,
+   "make": 0.3270036620753152,
+   "take": 0.12436327592628758
+  }
+ },
+ "that_det": -4.173225051641464,
+ "that_comp": -3.8519175622463226,
+ "that_rel": -3.966280220746994
+}

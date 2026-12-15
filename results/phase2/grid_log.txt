@@ -1,0 +1,237 @@
+[2026-11-23 10:14:07] Scored 40 Phase 1A comparator runs
+[2026-11-23 10:14:07] PHASE 2 STAGE 1 GRID: 32 runs | lambda=0.5 | commit=80aacbd6cbe87f684b33a030f43e87bfbb9906c5
+[2026-11-23 10:14:07]   START  50pct_real_fixed_seed_2101
+[2026-11-23 11:02:25]   DONE   50pct_real_fixed_seed_2101 : overall 63.45% (train 41.6 min, eval 6.4 min)
+[2026-11-23 11:02:26]   START  50pct_random_fixed_lex99_seed_2101
+[2026-11-23 11:58:23]   DONE   50pct_random_fixed_lex99_seed_2101 : overall 61.92% (train 46.8 min, eval 8.8 min)
+[2026-11-23 11:58:23]   START  50pct_random_fixed_lex2026_seed_2101
+[2026-11-23 13:05:05]   DONE   50pct_random_fixed_lex2026_seed_2101 : overall 61.85% (train 57.2 min, eval 9.2 min)
+[2026-11-23 13:05:05]   START  50pct_random_fixed_lex31415_seed_2101
+[2026-11-23 14:14:22]   DONE   50pct_random_fixed_lex31415_seed_2101 : overall 61.64% (train 60.7 min, eval 8.2 min)
+[2026-11-23 14:14:23]   START  50pct_real_fixed_seed_2102
+[2026-11-23 15:20:11]   DONE   50pct_real_fixed_seed_2102 : overall 62.49% (train 57.3 min, eval 8.2 min)
+[2026-11-23 15:20:11]   START  50pct_random_fixed_lex99_seed_2102
+[2026-11-23 16:25:34]   DONE   50pct_random_fixed_lex99_seed_2102 : overall 61.64% (train 56.6 min, eval 8.4 min)
+[2026-11-23 16:25:34]   START  50pct_random_fixed_lex2026_seed_2102
+[2026-11-23 17:30:58]   DONE   50pct_random_fixed_lex2026_seed_2102 : overall 61.67% (train 56.6 min, eval 8.5 min)
+[2026-11-23 17:30:59]   START  50pct_random_fixed_lex31415_seed_2102
+[2026-11-23 18:35:51]   DONE   50pct_random_fixed_lex31415_seed_2102 : overall 61.15% (train 56.4 min, eval 8.2 min)
+[2026-11-23 18:35:51]   START  50pct_real_fixed_seed_2103
+[2026-11-23 19:40:40]   DONE   50pct_real_fixed_seed_2103 : overall 64.91% (train 56.5 min, eval 7.9 min)
+[2026-11-23 19:40:40]   START  50pct_random_fixed_lex99_seed_2103
+[2026-11-23 20:45:11]   DONE   50pct_random_fixed_lex99_seed_2103 : overall 66.68% (train 56.3 min, eval 7.9 min)
+[2026-11-23 20:45:11]   START  50pct_random_fixed_lex2026_seed_2103
+[2026-11-23 21:49:41]   DONE   50pct_random_fixed_lex2026_seed_2103 : overall 66.52% (train 56.3 min, eval 7.9 min)
+[2026-11-23 21:49:42]   START  50pct_random_fixed_lex31415_seed_2103
+[2026-11-23 22:54:19]   DONE   50pct_random_fixed_lex31415_seed_2103 : overall 65.52% (train 56.3 min, eval 8 min)
+[2026-11-23 22:54:19]   START  50pct_real_fixed_seed_2104
+[2026-11-23 23:58:31]   DONE   50pct_real_fixed_seed_2104 : overall 62.41% (train 56 min, eval 7.9 min)
+[2026-11-23 23:58:31]   START  50pct_random_fixed_lex99_seed_2104
+[2026-11-24 01:03:06]   DONE   50pct_random_fixed_lex99_seed_2104 : overall 62.70% (train 56.1 min, eval 8.1 min)
+[2026-11-24 01:03:07]   START  50pct_random_fixed_lex2026_seed_2104
+[2026-11-24 02:07:25]   DONE   50pct_random_fixed_lex2026_seed_2104 : overall 63.10% (train 56.1 min, eval 7.9 min)
+[2026-11-24 02:07:25]   START  50pct_random_fixed_lex31415_seed_2104
+[2026-11-24 03:11:48]   DONE   50pct_random_fixed_lex31415_seed_2104 : overall 62.52% (train 56.1 min, eval 7.9 min)
+[2026-11-24 03:11:48]   START  50pct_real_fixed_seed_2105
+[2026-11-24 04:16:11]   DONE   50pct_real_fixed_seed_2105 : overall 62.67% (train 56.1 min, eval 8 min)
+[2026-11-24 04:16:12]   START  50pct_random_fixed_lex99_seed_2105
+[2026-11-24 05:20:22]   DONE   50pct_random_fixed_lex99_seed_2105 : overall 63.19% (train 55.8 min, eval 8 min)
+[2026-11-24 05:20:23]   START  50pct_random_fixed_lex2026_seed_2105
+[2026-11-24 06:24:31]   DONE   50pct_random_fixed_lex2026_seed_2105 : overall 63.10% (train 55.9 min, eval 8 min)
+[2026-11-24 06:24:32]   START  50pct_random_fixed_lex31415_seed_2105
+[2026-11-24 07:29:04]   DONE   50pct_random_fixed_lex31415_seed_2105 : overall 64.43% (train 56.1 min, eval 8.2 min)
+[2026-11-24 07:29:05]   START  50pct_real_fixed_seed_2106
+[2026-11-24 08:33:59]   DONE   50pct_real_fixed_seed_2106 : overall 63.38% (train 56.3 min, eval 8.3 min)
+[2026-11-24 08:33:59]   START  50pct_random_fixed_lex99_seed_2106
+[2026-11-24 09:39:34]   DONE   50pct_random_fixed_lex99_seed_2106 : overall 66.59% (train 56.7 min, eval 8.5 min)
+[2026-11-24 09:39:34]   START  50pct_random_fixed_lex2026_seed_2106
+[2026-11-24 10:46:01]   DONE   50pct_random_fixed_lex2026_seed_2106 : overall 64.08% (train 58.1 min, eval 8 min)
+[2026-11-24 10:46:01]   START  50pct_random_fixed_lex31415_seed_2106
+[2026-11-24 11:50:12]   DONE   50pct_random_fixed_lex31415_seed_2106 : overall 64.26% (train 56 min, eval 7.9 min)
+[2026-11-24 11:50:12]   START  50pct_real_fixed_seed_2107
+[2026-11-24 12:54:56]   DONE   50pct_real_fixed_seed_2107 : overall 64.95% (train 56.4 min, eval 8 min)
+[2026-11-24 12:54:56]   START  50pct_random_fixed_lex99_seed_2107
+[2026-11-24 13:49:10]   DONE   50pct_random_fixed_lex99_seed_2107 : overall 64.49% (train 45.7 min, eval 8.2 min)
+[2026-11-24 13:49:11]   START  50pct_random_fixed_lex2026_seed_2107
+[2026-11-24 14:56:18]   DONE   50pct_random_fixed_lex2026_seed_2107 : overall 65.34% (train 57.6 min, eval 9.2 min)
+[2026-11-24 14:56:19]   START  50pct_random_fixed_lex31415_seed_2107
+[2026-11-24 16:02:07]   DONE   50pct_random_fixed_lex31415_seed_2107 : overall 65.42% (train 57.4 min, eval 8.1 min)
+[2026-11-24 16:02:07]   START  50pct_real_fixed_seed_2108
+[2026-11-24 17:06:40]   DONE   50pct_real_fixed_seed_2108 : overall 64.26% (train 56.3 min, eval 8 min)
+[2026-11-24 17:06:40]   START  50pct_random_fixed_lex99_seed_2108
+[2026-11-24 18:11:10]   DONE   50pct_random_fixed_lex99_seed_2108 : overall 63.60% (train 56.2 min, eval 8 min)
+[2026-11-24 18:11:10]   START  50pct_random_fixed_lex2026_seed_2108
+[2026-11-24 19:15:58]   DONE   50pct_random_fixed_lex2026_seed_2108 : overall 63.53% (train 56.1 min, eval 8.4 min)
+[2026-11-24 19:15:59]   START  50pct_random_fixed_lex31415_seed_2108
+[2026-11-24 20:21:14]   DONE   50pct_random_fixed_lex31415_seed_2108 : overall 63.37% (train 56.6 min, eval 8.3 min)
+[2026-11-24 20:21:15] GRID FINISHED: done=32 skipped=0 failed=0 of 32
+[2026-11-24 21:16:23] PHASE 2 STAGE 2 (unary mode: correct) GRID: 80 runs | lambda=0.5 | commit=80aacbd6cbe87f684b33a030f43e87bfbb9906c5
+[2026-11-24 21:16:23]   START  50pct_T_that_comp_correct_seed_2101
+[2026-11-24 22:23:22]   DONE   50pct_T_that_comp_correct_seed_2101 : overall 64.21% (train 58.2 min, eval 8.3 min)
+[2026-11-24 22:23:22]   START  50pct_W_what_pro_correct_seed_2101
+[2026-11-24 23:28:08]   DONE   50pct_W_what_pro_correct_seed_2101 : overall 64.69% (train 56.6 min, eval 7.9 min)
+[2026-11-24 23:28:09]   START  50pct_P_it_comp_correct_seed_2101
+[2026-11-25 00:32:35]   DONE   50pct_P_it_comp_correct_seed_2101 : overall 62.99% (train 56.2 min, eval 7.9 min)
+[2026-11-25 00:32:35]   START  50pct_R_real_correct_seed_2101
+[2026-11-25 01:37:12]   DONE   50pct_R_real_correct_seed_2101 : overall 63.45% (train 56.2 min, eval 8.1 min)
+[2026-11-25 01:37:12]   START  50pct_T_that_comp_correct_seed_2102
+[2026-11-25 02:41:06]   DONE   50pct_T_that_comp_correct_seed_2102 : overall 61.28% (train 55.7 min, eval 7.9 min)
+[2026-11-25 02:41:07]   START  50pct_W_what_pro_correct_seed_2102
+[2026-11-25 03:44:55]   DONE   50pct_W_what_pro_correct_seed_2102 : overall 62.08% (train 55.6 min, eval 7.9 min)
+[2026-11-25 03:44:55]   START  50pct_P_it_comp_correct_seed_2102
+[2026-11-25 04:48:33]   DONE   50pct_P_it_comp_correct_seed_2102 : overall 62.38% (train 55.5 min, eval 7.8 min)
+[2026-11-25 04:48:33]   START  50pct_R_real_correct_seed_2102
+[2026-11-25 05:52:10]   DONE   50pct_R_real_correct_seed_2102 : overall 62.49% (train 55.4 min, eval 7.9 min)
+[2026-11-25 05:52:10]   START  50pct_T_that_comp_correct_seed_2103
+[2026-11-25 06:56:54]   DONE   50pct_T_that_comp_correct_seed_2103 : overall 66.33% (train 56.2 min, eval 8 min)
+[2026-11-25 06:56:54]   START  50pct_W_what_pro_correct_seed_2103
+[2026-11-25 08:01:19]   DONE   50pct_W_what_pro_correct_seed_2103 : overall 65.28% (train 56.2 min, eval 7.9 min)
+[2026-11-25 08:01:20]   START  50pct_P_it_comp_correct_seed_2103
+[2026-11-25 09:05:26]   DONE   50pct_P_it_comp_correct_seed_2103 : overall 65.87% (train 56 min, eval 7.8 min)
+[2026-11-25 09:05:26]   START  50pct_R_real_correct_seed_2103
+[2026-11-25 10:09:33]   DONE   50pct_R_real_correct_seed_2103 : overall 64.91% (train 56 min, eval 7.8 min)
+[2026-11-25 10:09:34]   START  50pct_T_that_comp_correct_seed_2104
+[2026-11-25 11:13:46]   DONE   50pct_T_that_comp_correct_seed_2104 : overall 63.41% (train 56.1 min, eval 7.8 min)
+[2026-11-25 11:13:46]   START  50pct_W_what_pro_correct_seed_2104
+[2026-11-25 12:19:09]   DONE   50pct_W_what_pro_correct_seed_2104 : overall 62.33% (train 57 min, eval 8 min)
+[2026-11-25 12:19:09]   START  50pct_P_it_comp_correct_seed_2104
+[2026-11-25 13:24:01]   DONE   50pct_P_it_comp_correct_seed_2104 : overall 62.69% (train 56.6 min, eval 8 min)
+[2026-11-25 13:24:01]   START  50pct_R_real_correct_seed_2104
+[2026-11-25 14:29:59]   DONE   50pct_R_real_correct_seed_2104 : overall 62.41% (train 57.7 min, eval 7.9 min)
+[2026-11-25 14:29:59]   START  50pct_T_that_comp_correct_seed_2105
+[2026-11-25 16:26:41]   DONE   50pct_T_that_comp_correct_seed_2105 : overall 61.80% (train 106.5 min, eval 9.9 min)
+[2026-11-25 16:26:41]   START  50pct_W_what_pro_correct_seed_2105
+[2026-11-25 17:31:15]   DONE   50pct_W_what_pro_correct_seed_2105 : overall 62.58% (train 56.3 min, eval 8 min)
+[2026-11-25 17:31:15]   START  50pct_P_it_comp_correct_seed_2105
+[2026-11-25 18:35:25]   DONE   50pct_P_it_comp_correct_seed_2105 : overall 62.65% (train 55.8 min, eval 8 min)
+[2026-11-25 18:35:25]   START  50pct_R_real_correct_seed_2105
+[2026-11-25 19:40:27]   DONE   50pct_R_real_correct_seed_2105 : overall 62.67% (train 56.6 min, eval 8.1 min)
+[2026-11-25 19:40:27]   START  50pct_T_that_comp_correct_seed_2106
+[2026-11-25 21:32:00]   DONE   50pct_T_that_comp_correct_seed_2106 : overall 63.34% (train 86.3 min, eval 24.5 min)
+[2026-11-25 21:32:01]   START  50pct_W_what_pro_correct_seed_2106
+[2026-11-25 23:04:32]   DONE   50pct_W_what_pro_correct_seed_2106 : overall 63.96% (train 72.8 min, eval 19.2 min)
+[2026-11-25 23:04:33]   START  50pct_P_it_comp_correct_seed_2106
+[2026-11-25 23:10:35]   FAILED 50pct_P_it_comp_correct_seed_2106 : training (exit -1, 6 min). See train.log
+[2026-11-25 23:10:35]   START  50pct_R_real_correct_seed_2106
+[2026-11-26 00:14:47]   DONE   50pct_R_real_correct_seed_2106 : overall 63.38% (train 55.8 min, eval 8 min)
+[2026-11-26 00:14:48]   START  50pct_T_that_comp_correct_seed_2107
+[2026-11-26 01:19:22]   DONE   50pct_T_that_comp_correct_seed_2107 : overall 63.57% (train 56 min, eval 8.2 min)
+[2026-11-26 01:19:22]   START  50pct_W_what_pro_correct_seed_2107
+[2026-11-26 02:23:36]   DONE   50pct_W_what_pro_correct_seed_2107 : overall 64.43% (train 55.9 min, eval 8 min)
+[2026-11-26 02:23:37]   START  50pct_P_it_comp_correct_seed_2107
+[2026-11-26 03:27:33]   DONE   50pct_P_it_comp_correct_seed_2107 : overall 64.97% (train 55.6 min, eval 8 min)
+[2026-11-26 03:27:33]   START  50pct_R_real_correct_seed_2107
+[2026-11-26 04:31:55]   DONE   50pct_R_real_correct_seed_2107 : overall 64.95% (train 56.1 min, eval 8 min)
+[2026-11-26 04:31:55]   START  50pct_T_that_comp_correct_seed_2108
+[2026-11-26 05:36:16]   DONE   50pct_T_that_comp_correct_seed_2108 : overall 63.25% (train 56 min, eval 8 min)
+[2026-11-26 05:36:17]   START  50pct_W_what_pro_correct_seed_2108
+[2026-11-26 06:40:54]   DONE   50pct_W_what_pro_correct_seed_2108 : overall 64.59% (train 56.3 min, eval 8 min)
+[2026-11-26 06:40:55]   START  50pct_P_it_comp_correct_seed_2108
+[2026-11-26 07:46:00]   DONE   50pct_P_it_comp_correct_seed_2108 : overall 64.30% (train 56.7 min, eval 8.1 min)
+[2026-11-26 07:46:00]   START  50pct_R_real_correct_seed_2108
+[2026-11-26 07:48:56]   FAILED 50pct_R_real_correct_seed_2108 : training (exit -1, 2.9 min). See train.log
+[2026-11-26 07:48:56]   START  50pct_T_that_comp_correct_seed_2109
+[2026-11-26 07:50:45]   FAILED 50pct_T_that_comp_correct_seed_2109 : training (exit -1, 1.8 min). See train.log
+[2026-11-26 07:50:45]   START  50pct_W_what_pro_correct_seed_2109
+[2026-11-26 08:08:59] PHASE 2 STAGE 2 (unary mode: correct) GRID: 80 runs | lambda=0.5 | commit=414da870c617661625a2999c09aafb184b464eb5
+[2026-11-26 08:09:00]   START  50pct_P_it_comp_correct_seed_2106
+[2026-11-26 09:34:26]   DONE   50pct_P_it_comp_correct_seed_2106 : overall 63.22% (train 71.2 min, eval 13.7 min)
+[2026-11-26 09:34:26]   START  50pct_R_real_correct_seed_2108
+[2026-11-26 10:34:12]   DONE   50pct_R_real_correct_seed_2108 : overall 64.26% (train 52.7 min, eval 6.7 min)
+[2026-11-26 10:34:12]   START  50pct_T_that_comp_correct_seed_2109
+[2026-11-26 11:44:57]   DONE   50pct_T_that_comp_correct_seed_2109 : overall 64.07% (train 56.9 min, eval 13.4 min)
+[2026-11-26 11:44:58]   START  50pct_W_what_pro_correct_seed_2109
+[2026-11-26 13:02:10]   DONE   50pct_W_what_pro_correct_seed_2109 : overall 64.56% (train 68.6 min, eval 8.3 min)
+[2026-11-26 13:02:11]   START  50pct_P_it_comp_correct_seed_2109
+[2026-11-26 14:06:59]   DONE   50pct_P_it_comp_correct_seed_2109 : overall 64.68% (train 56.1 min, eval 8.4 min)
+[2026-11-26 14:07:00]   START  50pct_R_real_correct_seed_2109
+[2026-11-26 15:12:40]   DONE   50pct_R_real_correct_seed_2109 : overall 64.64% (train 56.9 min, eval 8.4 min)
+[2026-11-26 15:12:40]   START  50pct_T_that_comp_correct_seed_2110
+[2026-11-26 16:17:24]   DONE   50pct_T_that_comp_correct_seed_2110 : overall 63.68% (train 56.1 min, eval 8.4 min)
+[2026-11-26 16:17:24]   START  50pct_W_what_pro_correct_seed_2110
+[2026-11-26 17:34:08]   DONE   50pct_W_what_pro_correct_seed_2110 : overall 64.84% (train 65 min, eval 11.3 min)
+[2026-11-26 17:34:08]   START  50pct_P_it_comp_correct_seed_2110
+[2026-11-26 18:54:09]   DONE   50pct_P_it_comp_correct_seed_2110 : overall 64.63% (train 68.3 min, eval 11.3 min)
+[2026-11-26 18:54:10]   START  50pct_R_real_correct_seed_2110
+[2026-11-26 20:23:14]   DONE   50pct_R_real_correct_seed_2110 : overall 64.78% (train 73.5 min, eval 15.1 min)
+[2026-11-26 20:23:15]   START  50pct_T_that_comp_correct_seed_2111
+[2026-11-26 21:36:16]   DONE   50pct_T_that_comp_correct_seed_2111 : overall 64.25% (train 63.9 min, eval 8.8 min)
+[2026-11-26 21:36:16]   START  50pct_W_what_pro_correct_seed_2111
+[2026-11-26 22:50:08]   DONE   50pct_W_what_pro_correct_seed_2111 : overall 64.06% (train 62.8 min, eval 10.6 min)
+[2026-11-26 22:50:09]   START  50pct_P_it_comp_correct_seed_2111
+[2026-11-27 00:13:39]   DONE   50pct_P_it_comp_correct_seed_2111 : overall 65.57% (train 71.7 min, eval 11.4 min)
+[2026-11-27 00:13:39]   START  50pct_R_real_correct_seed_2111
+[2026-11-27 01:34:29]   DONE   50pct_R_real_correct_seed_2111 : overall 65.14% (train 69.2 min, eval 11.2 min)
+[2026-11-27 01:34:29]   START  50pct_T_that_comp_correct_seed_2112
+[2026-11-27 02:54:52]   DONE   50pct_T_that_comp_correct_seed_2112 : overall 61.99% (train 68.6 min, eval 11.3 min)
+[2026-11-27 02:54:52]   START  50pct_W_what_pro_correct_seed_2112
+[2026-11-27 04:16:25]   DONE   50pct_W_what_pro_correct_seed_2112 : overall 62.09% (train 69.6 min, eval 11.5 min)
+[2026-11-27 04:16:25]   START  50pct_P_it_comp_correct_seed_2112
+[2026-11-27 05:35:49]   DONE   50pct_P_it_comp_correct_seed_2112 : overall 61.57% (train 69.5 min, eval 9.6 min)
+[2026-11-27 05:35:49]   START  50pct_R_real_correct_seed_2112
+[2026-11-27 06:41:30]   DONE   50pct_R_real_correct_seed_2112 : overall 61.65% (train 56.8 min, eval 8.6 min)
+[2026-11-27 06:41:30]   START  50pct_T_that_comp_correct_seed_2113
+[2026-11-27 08:03:40]   DONE   50pct_T_that_comp_correct_seed_2113 : overall 61.74% (train 68 min, eval 13.7 min)
+[2026-11-27 08:03:41]   START  50pct_W_what_pro_correct_seed_2113
+[2026-11-27 09:35:12]   DONE   50pct_W_what_pro_correct_seed_2113 : overall 62.48% (train 76.8 min, eval 14.3 min)
+[2026-11-27 09:35:12]   START  50pct_P_it_comp_correct_seed_2113
+[2026-11-27 11:07:25]   DONE   50pct_P_it_comp_correct_seed_2113 : overall 62.40% (train 77.8 min, eval 14 min)
+[2026-11-27 11:07:26]   START  50pct_R_real_correct_seed_2113
+[2026-11-27 12:39:39]   DONE   50pct_R_real_correct_seed_2113 : overall 62.39% (train 77.8 min, eval 13.9 min)
+[2026-11-27 12:39:39]   START  50pct_T_that_comp_correct_seed_2114
+[2026-11-27 14:15:42]   DONE   50pct_T_that_comp_correct_seed_2114 : overall 63.23% (train 79.2 min, eval 16.2 min)
+[2026-11-27 14:15:43]   START  50pct_W_what_pro_correct_seed_2114
+[2026-11-27 15:47:22]   DONE   50pct_W_what_pro_correct_seed_2114 : overall 63.12% (train 79.3 min, eval 11.9 min)
+[2026-11-27 15:47:22]   START  50pct_P_it_comp_correct_seed_2114
+[2026-11-27 17:10:46]   DONE   50pct_P_it_comp_correct_seed_2114 : overall 63.03% (train 71.7 min, eval 11.3 min)
+[2026-11-27 17:10:47]   START  50pct_R_real_correct_seed_2114
+[2026-11-27 18:41:09]   DONE   50pct_R_real_correct_seed_2114 : overall 62.78% (train 76.8 min, eval 13.1 min)
+[2026-11-27 18:41:10]   START  50pct_T_that_comp_correct_seed_2115
+[2026-11-27 20:10:03]   DONE   50pct_T_that_comp_correct_seed_2115 : overall 62.44% (train 75.6 min, eval 12.9 min)
+[2026-11-27 20:10:03]   START  50pct_W_what_pro_correct_seed_2115
+[2026-11-27 21:43:17]   DONE   50pct_W_what_pro_correct_seed_2115 : overall 63.10% (train 78.9 min, eval 13.9 min)
+[2026-11-27 21:43:17]   START  50pct_P_it_comp_correct_seed_2115
+[2026-11-27 23:14:06]   DONE   50pct_P_it_comp_correct_seed_2115 : overall 63.56% (train 77.4 min, eval 13 min)
+[2026-11-27 23:14:07]   START  50pct_R_real_correct_seed_2115
+[2026-11-28 00:45:01]   DONE   50pct_R_real_correct_seed_2115 : overall 63.48% (train 77.3 min, eval 13.2 min)
+[2026-11-28 00:45:02]   START  50pct_T_that_comp_correct_seed_2116
+[2026-11-28 02:15:09]   DONE   50pct_T_that_comp_correct_seed_2116 : overall 60.81% (train 76.2 min, eval 13.4 min)
+[2026-11-28 02:15:10]   START  50pct_W_what_pro_correct_seed_2116
+[2026-11-28 03:47:13]   DONE   50pct_W_what_pro_correct_seed_2116 : overall 62.28% (train 77.7 min, eval 13.9 min)
+[2026-11-28 03:47:14]   START  50pct_P_it_comp_correct_seed_2116
+[2026-11-28 05:19:47]   DONE   50pct_P_it_comp_correct_seed_2116 : overall 62.30% (train 78 min, eval 14 min)
+[2026-11-28 05:19:47]   START  50pct_R_real_correct_seed_2116
+[2026-11-28 06:57:05]   DONE   50pct_R_real_correct_seed_2116 : overall 62.65% (train 83.3 min, eval 13.6 min)
+[2026-11-28 06:57:05]   START  50pct_T_that_comp_correct_seed_2117
+[2026-11-28 08:13:44]   DONE   50pct_T_that_comp_correct_seed_2117 : overall 62.44% (train 63.7 min, eval 12.1 min)
+[2026-11-28 08:13:45]   START  50pct_W_what_pro_correct_seed_2117
+[2026-11-28 09:44:54]   DONE   50pct_W_what_pro_correct_seed_2117 : overall 62.98% (train 77.1 min, eval 13.6 min)
+[2026-11-28 09:44:54]   START  50pct_P_it_comp_correct_seed_2117
+[2026-11-28 11:15:38]   DONE   50pct_P_it_comp_correct_seed_2117 : overall 62.96% (train 76.6 min, eval 13.8 min)
+[2026-11-28 11:15:38]   START  50pct_R_real_correct_seed_2117
+[2026-11-28 12:45:15]   DONE   50pct_R_real_correct_seed_2117 : overall 63.35% (train 75.7 min, eval 13.5 min)
+[2026-11-28 12:45:16]   START  50pct_T_that_comp_correct_seed_2118
+[2026-11-28 14:16:03]   DONE   50pct_T_that_comp_correct_seed_2118 : overall 65.33% (train 76.9 min, eval 13.4 min)
+[2026-11-28 14:16:04]   START  50pct_W_what_pro_correct_seed_2118
+[2026-11-28 15:46:01]   DONE   50pct_W_what_pro_correct_seed_2118 : overall 64.63% (train 76.6 min, eval 12.9 min)
+[2026-11-28 15:46:02]   START  50pct_P_it_comp_correct_seed_2118
+[2026-11-28 17:16:32]   DONE   50pct_P_it_comp_correct_seed_2118 : overall 64.85% (train 77 min, eval 13 min)
+[2026-11-28 17:16:32]   START  50pct_R_real_correct_seed_2118
+[2026-11-28 18:36:18]   DONE   50pct_R_real_correct_seed_2118 : overall 64.75% (train 69 min, eval 10.4 min)
+[2026-11-28 18:36:18]   START  50pct_T_that_comp_correct_seed_2119
+[2026-11-28 19:52:19]   DONE   50pct_T_that_comp_correct_seed_2119 : overall 61.86% (train 65.2 min, eval 10.4 min)
+[2026-11-28 19:52:20]   START  50pct_W_what_pro_correct_seed_2119
+[2026-11-28 21:10:27]   DONE   50pct_W_what_pro_correct_seed_2119 : overall 62.34% (train 67.1 min, eval 10.6 min)
+[2026-11-28 21:10:28]   START  50pct_P_it_comp_correct_seed_2119
+[2026-11-28 22:26:52]   DONE   50pct_P_it_comp_correct_seed_2119 : overall 62.25% (train 65.2 min, eval 10.8 min)
+[2026-11-28 22:26:52]   START  50pct_R_real_correct_seed_2119
+[2026-11-28 23:43:46]   DONE   50pct_R_real_correct_seed_2119 : overall 62.75% (train 66 min, eval 10.5 min)
+[2026-11-28 23:43:46]   START  50pct_T_that_comp_correct_seed_2120
+[2026-11-29 00:54:59]   DONE   50pct_T_that_comp_correct_seed_2120 : overall 63.40% (train 62.5 min, eval 8.4 min)
+[2026-11-29 00:55:00]   START  50pct_W_what_pro_correct_seed_2120
+[2026-11-29 01:59:39]   DONE   50pct_W_what_pro_correct_seed_2120 : overall 65.28% (train 55.9 min, eval 8.4 min)
+[2026-11-29 01:59:39]   START  50pct_P_it_comp_correct_seed_2120
+[2026-11-29 03:04:08]   DONE   50pct_P_it_comp_correct_seed_2120 : overall 64.86% (train 55.7 min, eval 8.4 min)
+[2026-11-29 03:04:09]   START  50pct_R_real_correct_seed_2120
+[2026-11-29 04:08:27]   DONE   50pct_R_real_correct_seed_2120 : overall 64.91% (train 55.5 min, eval 8.4 min)
+[2026-11-29 04:08:27] GRID FINISHED: done=50 skipped=30 failed=0 of 80

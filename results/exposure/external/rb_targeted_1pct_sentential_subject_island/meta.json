@@ -1,0 +1,64 @@
+{
+  "name": "rb_targeted_1pct_sentential_subject_island",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 50256,
+    "bos_token": "<|endoftext|>",
+    "tokenizer_adds_special": [
+      "The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.7539772727272728,
+      "per_bench_pairs": {
+        "zorro": 0.8394615384615385,
+        "blimp": 0.6710447761194029
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.8228913043478263,
+        "blimp": 0.671044776119403
+      }
+    }
+  },
+  "model_id": "kowndinya-renduchintala/fineweb-sentential_subject_island-100M-99-1-gpt2-124M-v0",
+  "revision": "2959caa792284f651178f41f2912ea19db78caa7",
+  "model_dir": "/mnt/c/Users/anon/AppData/Local/audit_models/kowndinya-renduchintala__fineweb-sentential_subject_island-100M-99-1-gpt2-124M-v0",
+  "tokenizer": {
+    "class": "GPT2Tokenizer",
+    "vocab_size": 50257,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      50256
+    ],
+    "adds_special": "tok(s) -> ['look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "gpt2"
+  },
+  "transformers": "5.25.0",
+  "torch": "2.15.0+cpu",
+  "device": "cpu",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.7615151515151515,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.84,
+    "blimp": 0.6853731343283582
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.8235000000000001,
+    "blimp": 0.6853731343283582
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

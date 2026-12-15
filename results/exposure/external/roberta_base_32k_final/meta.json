@@ -1,0 +1,44 @@
+{
+  "name": "roberta_base_32k_final",
+  "model_id": "omarmomen/roberta_base_32k_final",
+  "revision": "a2ee48c4702483eba0d1ea04f566fb676e15fac9",
+  "model_dir": "C:\\Users\\anon\\AppData\\Local\\sf_models\\roberta_base_32k_final",
+  "tokenizer": {
+    "class": "RobertaTokenizer",
+    "vocab_size": 32000,
+    "mask_token": "<mask>",
+    "mask_token_id": 4,
+    "special_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "adds_special": "tok(s) -> ['<s>', 'look']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForMaskedLM"
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.6200757575757576,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.676923076923077,
+    "blimp": 0.5649253731343283
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.6349130434782608,
+    "blimp": 0.5649253731343282
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

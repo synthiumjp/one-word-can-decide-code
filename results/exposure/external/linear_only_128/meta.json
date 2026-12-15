@@ -1,0 +1,77 @@
+{
+  "name": "linear_only_128",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 2,
+    "bos_token": "<|endoftext|>",
+    "tokenizer_adds_special": [
+      "The",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.5467045454545455,
+      "per_bench_pairs": {
+        "zorro": 0.562,
+        "blimp": 0.531865671641791
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.5923260869565216,
+        "blimp": 0.5318656716417909
+      }
+    },
+    "accuracy_papermetric_nobos_mean": {
+      "overall": 0.5542424242424242,
+      "per_bench_pairs": {
+        "zorro": 0.5923076923076923,
+        "blimp": 0.5173134328358209
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.6022608695652174,
+        "blimp": 0.517313432835821
+      }
+    }
+  },
+  "model_id": "xiulinyang/linear_only_128",
+  "revision": "aa08f5f410cb5a3704124cf115a01c37e9f96417",
+  "model_dir": "/mnt/c/Users/anon/AppData/Local/audit_models/xiulinyang__linear_only_128",
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 32768,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0,
+      1,
+      2
+    ],
+    "adds_special": "tok(s) -> ['look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "AutoModelForCausalLM",
+    "model_type": "gpt2"
+  },
+  "transformers": "5.25.0",
+  "torch": "2.15.0+cpu",
+  "device": "cpu",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.5567424242424243,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.5728461538461539,
+    "blimp": 0.5411194029850747
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.6045869565217391,
+    "blimp": 0.5411194029850745
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

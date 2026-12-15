@@ -1,0 +1,50 @@
+﻿[2026-12-08T09:42:37] CAUSAL START: 16 runs, commit 24d7826ed3e1f284c24b7bd844db5362889c9d93
+[2026-12-08T09:42:37] TRAIN  causal_baseline_seed_2101
+[2026-12-08T10:45:47]        trained in 63.2 min
+[2026-12-08T10:46:45] DONE   causal_baseline_seed_2101
+[2026-12-08T10:46:45] TRAIN  causal_that_N_seed_2101
+[2026-12-08T12:18:42]        trained in 92 min
+[2026-12-08T12:19:28] DONE   causal_that_N_seed_2101
+[2026-12-08T12:19:28] TRAIN  causal_benchtuned_low_seed_2101
+[2026-12-08T13:29:32]        trained in 70.1 min
+[2026-12-08T13:30:17] DONE   causal_benchtuned_low_seed_2101
+[2026-12-08T13:30:17] TRAIN  causal_benchtuned_high_seed_2101
+[2026-12-08T14:34:53]        trained in 64.6 min
+[2026-12-08T14:35:12] DONE   causal_benchtuned_high_seed_2101
+[2026-12-08T14:35:12] TRAIN  causal_baseline_seed_2102
+[2026-12-08T15:14:48]        trained in 39.6 min
+[2026-12-08T15:15:08] DONE   causal_baseline_seed_2102
+[2026-12-08T15:15:08] TRAIN  causal_that_N_seed_2102
+[2026-12-08T16:36:16]        trained in 81.1 min
+[2026-12-08T16:38:19] DONE   causal_that_N_seed_2102
+[2026-12-08T16:38:19] TRAIN  causal_benchtuned_low_seed_2102
+[2026-12-08T18:29:57]        trained in 111.6 min
+[2026-12-08T18:31:53] DONE   causal_benchtuned_low_seed_2102
+[2026-12-08T18:31:53] TRAIN  causal_benchtuned_high_seed_2102
+[2026-12-08T19:59:34]        trained in 87.7 min
+[2026-12-08T20:01:42] DONE   causal_benchtuned_high_seed_2102
+[2026-12-08T20:01:42] TRAIN  causal_baseline_seed_2103
+[2026-12-08T21:21:27]        trained in 79.7 min
+[2026-12-08T21:21:58] DONE   causal_baseline_seed_2103
+[2026-12-08T21:21:58] TRAIN  causal_that_N_seed_2103
+[2026-12-08T22:10:40]        trained in 48.7 min
+[2026-12-08T22:11:00] DONE   causal_that_N_seed_2103
+[2026-12-08T22:11:00] TRAIN  causal_benchtuned_low_seed_2103
+[2026-12-09T00:02:39]        trained in 111.6 min
+[2026-12-09T00:03:00] DONE   causal_benchtuned_low_seed_2103
+[2026-12-09T00:03:00] TRAIN  causal_benchtuned_high_seed_2103
+[2026-12-09T01:40:02]        trained in 97 min
+[2026-12-09T01:41:59] DONE   causal_benchtuned_high_seed_2103
+[2026-12-09T01:41:59] TRAIN  causal_baseline_seed_2104
+[2026-12-09T02:30:08]        trained in 48.1 min
+[2026-12-09T02:30:27] DONE   causal_baseline_seed_2104
+[2026-12-09T02:30:27] TRAIN  causal_that_N_seed_2104
+[2026-12-09T03:15:16]        trained in 44.8 min
+[2026-12-09T03:15:36] DONE   causal_that_N_seed_2104
+[2026-12-09T03:15:36] TRAIN  causal_benchtuned_low_seed_2104
+[2026-12-09T04:08:23]        trained in 52.8 min
+[2026-12-09T04:08:42] DONE   causal_benchtuned_low_seed_2104
+[2026-12-09T04:08:42] TRAIN  causal_benchtuned_high_seed_2104
+[2026-12-09T05:01:13]        trained in 52.5 min
+[2026-12-09T05:01:32] DONE   causal_benchtuned_high_seed_2104
+[2026-12-09T05:01:32] CAUSAL FINISHED

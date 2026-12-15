@@ -1,0 +1,15 @@
+{
+  "corpus": "Skylion007/openwebtext refs/convert/parquet plain_text/train/0000.parquet (1 of 80 shards; stage-2 corpus sample)",
+  "n_docs": 100173,
+  "tokenizer": "sashaboguraev/pythia-160m-ppt-baseline-seed208 stage2/final",
+  "family": "pp",
+  "n_lines": 2068517,
+  "n_tokens": 94991231,
+  "vocab_size": 50277,
+  "special_ids": [
+    0,
+    1
+  ],
+  "smoothing": "add-one over non-special ids; special ids = -inf",
+  "truncation": "128 tokens per line, no special tokens added"
+}

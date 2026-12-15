@@ -1,0 +1,8 @@
+﻿{
+    "name":  "Tup_seed_2117",
+    "seed":  2117,
+    "lexicon":  "<repo>\\data\\lexicon\\lexicon_that_comp.json",
+    "nudge_lambda":  0.00161,
+    "git_commit":  "1fec4eefd7a0034f29bc31a758c6f0ff97701ee9",
+    "started":  "2026-12-13T09:27:19"
+}

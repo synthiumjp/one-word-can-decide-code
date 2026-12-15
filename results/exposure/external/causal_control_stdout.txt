@@ -1,0 +1,5 @@
+﻿causal_that_N            n4 no gain    gain +0.58 (blimp +0.00 zorro +1.18) R2crit +0.696 D3 +0.84 D4 -0.32 rest +0.07  | n1 all-pairs {'no gain': 11, 'mixed': 4, 'structural': 1}
+causal_benchtuned_low    n4 word-shift gain +2.12 (blimp +1.47 zorro +2.79) R2crit +0.999 D3 +9.79 D4 +1.00 rest -0.19  | n1 all-pairs {'mixed': 15, 'no gain': 1}
+causal_benchtuned_high   n4 word-shift gain +2.72 (blimp +1.22 zorro +4.26) R2crit +0.995 D3 +15.30 D4 -0.44 rest -0.11  | n1 all-pairs {'word-shift': 16}
+null seed-vs-seed {'mixed': 3, 'no gain': 9} gain sd 1.29 max 2.10
+readings {"arms_with_gain_ge_1_at_n4": ["causal_benchtuned_low", "causal_benchtuned_high"], "detects_word_shifts_causal": true, "n1_pooled_over_arms": {"n": 48, "classes": {"no gain": 12, "mixed": 19, "structural": 1, "word-shift": 16}, "n_gain_ge_1": 36, "classes_gain_ge_1": {"mixed": 19, "structural": 1, "word-shift": 16}, "share_word_shift_gain_ge_1": 0.4444444444444444, "share_structural_gain_ge_1": 0.027777777777777776}, "usable_at_n1": false}

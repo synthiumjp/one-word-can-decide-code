@@ -1,0 +1,1456 @@
+{
+ "choices": [
+  "c1  Seeds. H1, H2, H3, H5 and the secondaries use the 8 seeds 2101-2108 (the only seeds the arms have); H4 uses the 20 seeds",
+  "2101-2120 of the top-dose arm against the 20 baselines (2101-2108 existing + 2109-2120 grid). H2's top-dose test does",
+  "not use the extra 12 seeds.",
+  "c2  Accuracy is mean(margin > 0) (ties count as wrong), as in analyze_exposure.py. Delta-acc is in accuracy fractions in",
+  "the regressions and in points (x100) for the equivalence margins and reporting.",
+  "c3  delta_obs and predicted(p) are computed per seed (that seed's arm vs that seed's baseline), then averaged over seeds",
+  "for the H1 cells. Dose positions: every position whose token id is that's id (vocab of phase1/tokenizer) in pairs of",
+  "paradigm p with k != 0, both members pooled (dose_response.py \"pooled\").",
+  "c4  H1 regression has an intercept (ordinary least squares slope). The slope CI is a percentile 95% interval from 10000",
+  "bootstrap resamples of the 8 seeds (the same seed indices for all 45 cells; resample seed-level actual and predicted",
+  "then average), rng seed 0. \"Excludes 0\" and \"within [0.5, 1.5]\" are tested on that interval. A degenerate fit",
+  "(no variance in predicted) gives slope NaN and H1 not supported. Unfitted R2 = 1 - SSE(actual - predicted)/SST(actual",
+  "about its mean) over the 45 cells. Slope through the origin and Pearson r are reported descriptively.",
+  "c5  H2 groups: good-side = the 7 that-paradigms with D > 0 (that in the grammatical member), bad-side = the 2 with D < 0",
+  "(wh_vs_that_with_gap, ..._long_distance). Test per seed on the group mean dAcc (unsigned). One-sided paired t-test of",
+  "the per-seed group means against 0 (paired = vs same-seed baseline). Holm over the 4 tests at alpha .05; H2 is",
+  "supported if all four adjusted p < .05.",
+  "c6  H3: noun-context group = 4 named paradigms (zorro filler-gap object, subject; blimp wh_questions_object_gap,",
+  "wh_questions_subject_gap); verb-context group = blimp wh_vs_that_no_gap and wh_vs_that_with_gap only (the",
+  "long-distance variants are not named, so excluded). \"Sign-flipped\" = the with_gap dAcc is multiplied by -1 before",
+  "averaging; the other 5 paradigms have sign +1. Per seed: mean over the group of sign*(dAcc_N - dAcc_V), noun group",
+  "minus verb group; one-sided paired t-test (noun larger) over the 8 seeds, alpha .05. (that/N - that/V) uses the same",
+  "seed's wrongctx_that_V run.",
+  "c7  TOST: two one-sided t-tests of the per-seed mean against -2 and +2 points, p = max of the two; equivalent if p < .05",
+  "(alpha .05, i.e. 90% CI inside +-2). Equal-variance paired design = one-sample t on per-seed differences.",
+  "c8  H4: the 17 order-only paradigms are those of class \"order-only\" in paradigm_index.csv. Per seed, mean over the 17 of",
+  "dAcc (unweighted paradigm mean). H5: per seed, mean over the 9 that-paradigms of side * dAcc, side = sign(D).",
+  "c9  Secondary share: the dose is the positive that/N arm whose mean-over-seeds delta_obs on zorro/filler-gap-wh_question_object",
+  "is nearest +0.54 (raw scoring). Ratio = mean over seeds and the 9 that-paradigms of the *unsigned* dAcc of the arm over",
+  "the same quantity for real_legacy (50pct_real_lambda_0.5) - baseline, 8 seeds (ratio of means; bootstrap 95% CI over",
+  "seeds, 10000, rng 0). Side-signed version also given. The 70% / 50% bands from the protocol are applied to the",
+  "point ratio. Two-sided arm: same, reported against the same real-lexicon gain.",
+  "c10 Benchmark-tuned secondary: overall accuracy pooled over all pairs of the benchmark in items.json (BLiMP; Zorro), in points,",
+  "mean over seeds with t CI; zorro_eval.json overall_accuracy gain (the full Zorro set) also given when present. The",
+  "audit comparison values are copied from results/exposure/external/audit.json when it exists (read only, D1 overall).",
+  "c11 Zorro-object per-dose descriptive: mean dAcc, t 95% CI, predicted, and whether the CI lies within +-5 points.",
+  "c12 Per-arm, per-paradigm cells (cells.csv) use the same-seed baseline as reference with the exchange prediction of",
+  "analyze_exposure.py (margin - critical_ref + critical_arm); fit R2 for class critical-token reported per arm.",
+  "c13 SLOR margin = margin - u, u = (sum of log unigram over all good-member tokens) - (same for bad); special tokens",
+  "(CLS/SEP/PAD, -inf in the table) contribute 0. The shift prediction is applied to the SLOR margin the same way.",
+  "c14 The that-token id is read from phase1/tokenizer/tokenizer.json (BPE vocab); token ids of every run are checked identical",
+  "to the first baseline's, and the pair order against items.json."
+ ],
+ "mock": false,
+ "n_seeds_arms": 8,
+ "that_paradigms": [
+  "blimp/wh_questions_object_gap",
+  "blimp/wh_questions_subject_gap",
+  "blimp/wh_questions_subject_gap_long_distance",
+  "blimp/wh_vs_that_no_gap",
+  "blimp/wh_vs_that_no_gap_long_distance",
+  "blimp/wh_vs_that_with_gap",
+  "blimp/wh_vs_that_with_gap_long_distance",
+  "zorro/filler-gap-wh_question_object",
+  "zorro/filler-gap-wh_question_subject"
+ ],
+ "side": {
+  "blimp/wh_questions_object_gap": 1,
+  "blimp/wh_questions_subject_gap": 1,
+  "blimp/wh_questions_subject_gap_long_distance": 1,
+  "blimp/wh_vs_that_no_gap": 1,
+  "blimp/wh_vs_that_no_gap_long_distance": 1,
+  "blimp/wh_vs_that_with_gap": -1,
+  "blimp/wh_vs_that_with_gap_long_distance": -1,
+  "zorro/filler-gap-wh_question_object": 1,
+  "zorro/filler-gap-wh_question_subject": 1
+ },
+ "order_only_paradigms": [
+  "blimp/adjunct_island",
+  "blimp/complex_NP_island",
+  "blimp/coordinate_structure_constraint_complex_left_branch",
+  "blimp/ellipsis_n_bar_1",
+  "blimp/existential_there_quantifiers_2",
+  "blimp/left_branch_island_echo_question",
+  "blimp/left_branch_island_simple_question",
+  "blimp/only_npi_scope",
+  "blimp/principle_A_domain_3",
+  "blimp/principle_A_reconstruction",
+  "blimp/sentential_negation_npi_scope",
+  "blimp/sentential_subject_island",
+  "zorro/argument_structure-swapped_arguments",
+  "zorro/case-subjective_pronoun",
+  "zorro/ellipsis-n_bar",
+  "zorro/island-effects-adjunct_island",
+  "zorro/npi_licensing-matrix_question"
+ ],
+ "that_token_id": 52,
+ "H1": {
+  "raw": {
+   "n_cells": 45,
+   "slope": 1.0775855087004462,
+   "slope_ci95": [
+    1.0359185378702234,
+    1.1125140796539688
+   ],
+   "n_valid_boot": 10000,
+   "r2_unfitted_identity": 0.9749108705679642,
+   "pearson_r": 0.990062995497447,
+   "slope_through_origin": 1.074451833477826,
+   "mean_abs_actual_points": 4.206944444444444,
+   "mean_abs_predicted_points": 3.911111111111111,
+   "supported": true,
+   "cells": [
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.021875000000000006,
+     "predicted": 0.01625
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.011249999999999996,
+     "predicted": 0.008749999999999994
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.0018750000000000017,
+     "predicted": 0.0031250000000000028
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.0050000000000000044,
+     "predicted": 0.008750000000000008
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.008750000000000008,
+     "predicted": 0.007500000000000007
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.012500000000000004,
+     "predicted": -0.010624999999999999
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.010624999999999994,
+     "predicted": -0.008749999999999997
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.033625,
+     "predicted": 0.032187499999999994
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.010000000000000009,
+     "predicted": 0.008750000000000008
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.02562500000000001,
+     "predicted": 0.022499999999999992
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.01937499999999999,
+     "predicted": 0.012499999999999983
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.0025000000000000022,
+     "predicted": 0.0050000000000000044
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.013125000000000012,
+     "predicted": 0.012500000000000011
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.01062500000000001,
+     "predicted": 0.010000000000000009
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.018125,
+     "predicted": -0.013749999999999998
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.018124999999999995,
+     "predicted": -0.012499999999999997
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.04806250000000001,
+     "predicted": 0.046624999999999986
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.016000000000000014,
+     "predicted": 0.014250000000000013
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.05187499999999999,
+     "predicted": 0.041874999999999996
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.039999999999999994,
+     "predicted": 0.028749999999999998
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.007499999999999993,
+     "predicted": 0.020000000000000004
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.02187500000000002,
+     "predicted": 0.02437500000000002
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.02062500000000002,
+     "predicted": 0.018750000000000017
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.033125,
+     "predicted": -0.023125
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.029375,
+     "predicted": -0.026874999999999996
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.08962499999999998,
+     "predicted": 0.089125
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.029250000000000012,
+     "predicted": 0.02375000000000002
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.10124999999999998,
+     "predicted": 0.08124999999999998
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.07062500000000001,
+     "predicted": 0.06375
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.015625,
+     "predicted": 0.036250000000000004
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.032500000000000015,
+     "predicted": 0.03625000000000002
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.038125000000000034,
+     "predicted": 0.04125000000000004
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.04125,
+     "predicted": -0.042499999999999996
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.048125,
+     "predicted": -0.043750000000000004
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.16056250000000002,
+     "predicted": 0.16312500000000002
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.05600000000000001,
+     "predicted": 0.049
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": -0.09875000000000002,
+     "predicted": -0.08625000000000002
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": -0.11,
+     "predicted": -0.085
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": -0.021249999999999977,
+     "predicted": -0.04499999999999997
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": -0.04187500000000002,
+     "predicted": -0.03437500000000002
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": -0.046249999999999986,
+     "predicted": -0.038125000000000006
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": 0.05749999999999998,
+     "predicted": 0.05062499999999999
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": 0.050625,
+     "predicted": 0.0475
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": -0.14275,
+     "predicted": -0.1363125
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": -0.14975,
+     "predicted": -0.12874999999999998
+    }
+   ]
+  },
+  "slor": {
+   "n_cells": 45,
+   "slope": 1.096618953643816,
+   "slope_ci95": [
+    1.0461068488123026,
+    1.135256266303323
+   ],
+   "n_valid_boot": 10000,
+   "r2_unfitted_identity": 0.9732081791240904,
+   "pearson_r": 0.9903900254765939,
+   "slope_through_origin": 1.0959231436462953,
+   "mean_abs_actual_points": 6.465833333333333,
+   "mean_abs_predicted_points": 5.890277777777778,
+   "supported": true,
+   "cells": [
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.02937500000000002,
+     "predicted": 0.021875000000000012
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.02187499999999999,
+     "predicted": 0.016874999999999987
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.005625000000000005,
+     "predicted": 0.013125000000000012
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.02062499999999999,
+     "predicted": 0.016875
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.02187499999999999,
+     "predicted": 0.01625
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.026875,
+     "predicted": -0.023125
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.022500000000000006,
+     "predicted": -0.018125000000000006
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.03293750000000002,
+     "predicted": 0.03281250000000001
+    },
+    {
+     "arm": "that_N_lambda_0.0003",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.02099999999999999,
+     "predicted": 0.02124999999999999
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.038750000000000014,
+     "predicted": 0.027500000000000017
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.028124999999999983,
+     "predicted": 0.02124999999999999
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.009375000000000008,
+     "predicted": 0.016875000000000015
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.02937499999999997,
+     "predicted": 0.025624999999999995
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.023749999999999993,
+     "predicted": 0.02124999999999999
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.040624999999999994,
+     "predicted": -0.031249999999999997
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.030625000000000006,
+     "predicted": -0.026875000000000003
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.04912499999999999,
+     "predicted": 0.04706250000000001
+    },
+    {
+     "arm": "that_N_lambda_0.00045",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.02974999999999999,
+     "predicted": 0.029999999999999992
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.06937499999999999,
+     "predicted": 0.0575
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.059375,
+     "predicted": 0.04499999999999997
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.015625000000000014,
+     "predicted": 0.030000000000000013
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.051249999999999976,
+     "predicted": 0.04374999999999997
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.0475,
+     "predicted": 0.039999999999999994
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.065,
+     "predicted": -0.056874999999999995
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.06125,
+     "predicted": -0.04625
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.09087500000000003,
+     "predicted": 0.09031250000000003
+    },
+    {
+     "arm": "that_N_lambda_0.001",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.06099999999999999,
+     "predicted": 0.05499999999999997
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": 0.13312500000000002,
+     "predicted": 0.11062500000000003
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": 0.121875,
+     "predicted": 0.09999999999999999
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": 0.029375000000000012,
+     "predicted": 0.057499999999999996
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": 0.07562499999999998,
+     "predicted": 0.07312499999999998
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": 0.07687499999999997,
+     "predicted": 0.07312499999999998
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": -0.09187499999999998,
+     "predicted": -0.0875
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": -0.095,
+     "predicted": -0.079375
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": 0.1635625,
+     "predicted": 0.16631250000000003
+    },
+    {
+     "arm": "that_N_lambda_0.003",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": 0.12499999999999997,
+     "predicted": 0.10225000000000001
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_questions_object_gap",
+     "actual": -0.12,
+     "predicted": -0.10749999999999998
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_questions_subject_gap",
+     "actual": -0.145625,
+     "predicted": -0.12062500000000001
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_questions_subject_gap_long_distance",
+     "actual": -0.028749999999999998,
+     "predicted": -0.06375
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_no_gap",
+     "actual": -0.07125000000000005,
+     "predicted": -0.06062500000000004
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_no_gap_long_distance",
+     "actual": -0.083125,
+     "predicted": -0.06750000000000003
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_with_gap",
+     "actual": 0.105625,
+     "predicted": 0.08375
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "blimp/wh_vs_that_with_gap_long_distance",
+     "actual": 0.09562499999999999,
+     "predicted": 0.084375
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "zorro/filler-gap-wh_question_object",
+     "actual": -0.14437499999999998,
+     "predicted": -0.13674999999999998
+    },
+    {
+     "arm": "that_N_lambda_-0.5",
+     "paradigm": "zorro/filler-gap-wh_question_subject",
+     "actual": -0.1995,
+     "predicted": -0.18325
+    }
+   ]
+  }
+ },
+ "H2": {
+  "raw": {
+   "tests": [
+    {
+     "test": "top dose, that-on-good-side (7) > 0",
+     "arm": "that_N_lambda_0.003",
+     "direction": "greater",
+     "mean_points": 6.781250000000001,
+     "t": 20.511760725190197,
+     "p_one_sided": 8.211567586620282e-08,
+     "per_seed_points": [
+      5.52857142857143,
+      8.635714285714288,
+      6.47857142857143,
+      6.364285714285713,
+      7.278571428571431,
+      7.171428571428572,
+      6.121428571428573,
+      6.671428571428571
+     ],
+     "p_holm": 2.4634702759860845e-07,
+     "reject": true
+    },
+    {
+     "test": "top dose, that-on-bad-side (2) < 0",
+     "arm": "that_N_lambda_0.003",
+     "direction": "less",
+     "mean_points": -4.468750000000001,
+     "t": -5.111335723136581,
+     "p_one_sided": 0.0006909895907661135,
+     "per_seed_points": [
+      -1.7499999999999996,
+      -3.4999999999999996,
+      -4.750000000000001,
+      -3.2499999999999996,
+      -10.0,
+      -4.000000000000001,
+      -5.25,
+      -3.2499999999999987
+     ],
+     "p_holm": 0.0006909895907661135,
+     "reject": true
+    },
+    {
+     "test": "negative dose, good-side (7) < 0",
+     "arm": "that_N_lambda_-0.5",
+     "direction": "less",
+     "mean_points": -8.723214285714286,
+     "t": -23.355491534511756,
+     "p_one_sided": 3.348045710159385e-08,
+     "per_seed_points": [
+      -6.814285714285714,
+      -10.092857142857143,
+      -8.278571428571427,
+      -8.63571428571429,
+      -10.085714285714284,
+      -8.942857142857145,
+      -8.307142857142855,
+      -8.628571428571428
+     ],
+     "p_holm": 1.339218284063754e-07,
+     "reject": true
+    },
+    {
+     "test": "negative dose, bad-side (2) > 0",
+     "arm": "that_N_lambda_-0.5",
+     "direction": "greater",
+     "mean_points": 5.40625,
+     "t": 7.95454847478046,
+     "p_one_sided": 4.726232036814847e-05,
+     "per_seed_points": [
+      1.9999999999999991,
+      4.000000000000001,
+      3.749999999999999,
+      6.5,
+      6.999999999999998,
+      6.249999999999999,
+      7.5,
+      6.25
+     ],
+     "p_holm": 9.452464073629694e-05,
+     "reject": true
+    }
+   ],
+   "supported": true
+  },
+  "slor": {
+   "tests": [
+    {
+     "test": "top dose, that-on-good-side (7) > 0",
+     "arm": "that_N_lambda_0.003",
+     "direction": "greater",
+     "mean_points": 10.363392857142856,
+     "t": 16.998829265069315,
+     "p_one_sided": 2.9885698027600735e-07,
+     "per_seed_points": [
+      6.707142857142859,
+      11.7,
+      10.364285714285714,
+      9.11428571428571,
+      12.071428571428571,
+      11.12142857142857,
+      10.914285714285715,
+      10.914285714285715
+     ],
+     "p_holm": 8.96570940828022e-07,
+     "reject": true
+    },
+    {
+     "test": "top dose, that-on-bad-side (2) < 0",
+     "arm": "that_N_lambda_0.003",
+     "direction": "less",
+     "mean_points": -9.34375,
+     "t": -9.57145728783212,
+     "p_one_sided": 1.4267234393824804e-05,
+     "per_seed_points": [
+      -3.9999999999999996,
+      -9.500000000000004,
+      -10.999999999999998,
+      -7.999999999999999,
+      -12.25,
+      -10.5,
+      -12.000000000000002,
+      -7.5
+     ],
+     "p_holm": 2.064655244267576e-05,
+     "reject": true
+    },
+    {
+     "test": "negative dose, good-side (7) < 0",
+     "arm": "that_N_lambda_-0.5",
+     "direction": "less",
+     "mean_points": -11.323214285714286,
+     "t": -22.346491027040795,
+     "p_one_sided": 4.544318366776163e-08,
+     "per_seed_points": [
+      -9.307142857142857,
+      -10.864285714285716,
+      -9.5,
+      -13.071428571428575,
+      -12.542857142857141,
+      -11.60714285714286,
+      -10.950000000000003,
+      -12.742857142857142
+     ],
+     "p_holm": 1.817727346710465e-07,
+     "reject": true
+    },
+    {
+     "test": "negative dose, bad-side (2) > 0",
+     "arm": "that_N_lambda_-0.5",
+     "direction": "greater",
+     "mean_points": 10.0625,
+     "t": 10.05408770927219,
+     "p_one_sided": 1.032327622133788e-05,
+     "per_seed_points": [
+      4.5,
+      7.499999999999998,
+      9.999999999999998,
+      12.000000000000002,
+      10.0,
+      13.0,
+      12.25,
+      11.250000000000002
+     ],
+     "p_holm": 2.064655244267576e-05,
+     "reject": true
+    }
+   ],
+   "supported": true
+  }
+ },
+ "H3": {
+  "raw": {
+   "noun_group": [
+    "zorro/filler-gap-wh_question_object",
+    "zorro/filler-gap-wh_question_subject",
+    "blimp/wh_questions_object_gap",
+    "blimp/wh_questions_subject_gap"
+   ],
+   "verb_group": [
+    "blimp/wh_vs_that_no_gap",
+    "blimp/wh_vs_that_with_gap"
+   ],
+   "noun_mean_points": 6.4296875,
+   "verb_mean_points": -1.6562499999999987,
+   "diff_mean_points": 8.085937499999998,
+   "diff_ci95_points": [
+    6.554255295515066,
+    9.61761970448493
+   ],
+   "t": 12.483140336407562,
+   "p_one_sided": 2.438264914235367e-06,
+   "supported": true,
+   "per_seed_diff_points": [
+    7.524999999999999,
+    12.287500000000003,
+    6.2625,
+    7.637500000000006,
+    8.1,
+    7.074999999999999,
+    7.224999999999995,
+    8.574999999999994
+   ],
+   "per_paradigm_N_minus_V_points": {
+    "zorro/filler-gap-wh_question_object": 9.993750000000002,
+    "zorro/filler-gap-wh_question_subject": 5.2250000000000005,
+    "blimp/wh_questions_object_gap": 6.3125,
+    "blimp/wh_questions_subject_gap": 4.187500000000001,
+    "blimp/wh_vs_that_no_gap": -1.0624999999999982,
+    "blimp/wh_vs_that_with_gap": -2.25
+   }
+  },
+  "slor": {
+   "noun_group": [
+    "zorro/filler-gap-wh_question_object",
+    "zorro/filler-gap-wh_question_subject",
+    "blimp/wh_questions_object_gap",
+    "blimp/wh_questions_subject_gap"
+   ],
+   "verb_group": [
+    "blimp/wh_vs_that_no_gap",
+    "blimp/wh_vs_that_with_gap"
+   ],
+   "noun_mean_points": 8.953125,
+   "verb_mean_points": -2.5,
+   "diff_mean_points": 11.453125,
+   "diff_ci95_points": [
+    9.189244870935486,
+    13.717005129064514
+   ],
+   "t": 11.96279643247482,
+   "p_one_sided": 3.2460929397624936e-06,
+   "supported": true,
+   "per_seed_diff_points": [
+    7.275000000000001,
+    12.9,
+    12.112499999999999,
+    9.362499999999994,
+    15.125000000000002,
+    9.837500000000002,
+    10.425000000000002,
+    14.587500000000004
+   ],
+   "per_paradigm_N_minus_V_points": {
+    "zorro/filler-gap-wh_question_object": 10.174999999999999,
+    "zorro/filler-gap-wh_question_subject": 10.825,
+    "blimp/wh_questions_object_gap": 7.812500000000003,
+    "blimp/wh_questions_subject_gap": 7.000000000000001,
+    "blimp/wh_vs_that_no_gap": -2.2500000000000004,
+    "blimp/wh_vs_that_with_gap": -2.75
+   }
+  }
+ },
+ "H4": {
+  "raw": {
+   "n": 20,
+   "mean_points": 0.26088235294117634,
+   "sd_points": 0.49849993519987684,
+   "p_lower": 1.2334620475962402e-14,
+   "p_upper": 1.3747267816623377e-12,
+   "p_tost": 1.3747267816623377e-12,
+   "ci90_points": [
+    0.06813942133782264,
+    0.45362528454453005
+   ],
+   "margin_points": 2.0,
+   "equivalent": true,
+   "n_seeds": 20,
+   "supported": true,
+   "per_seed_points": [
+    0.17647058823529385,
+    -0.13529411764705757,
+    0.7470588235294116,
+    0.864705882352941,
+    -0.13529411764705854,
+    0.041176470588235,
+    0.005882352941176966,
+    0.8411764705882344,
+    0.3117647058823529,
+    -0.45882352941176496,
+    0.005882352941176557,
+    0.4058823529411755,
+    0.5941176470588231,
+    0.07647058823529337,
+    0.7941176470588224,
+    -0.20000000000000018,
+    0.02352941176470574,
+    1.2823529411764707,
+    -0.6647058823529413,
+    0.6411764705882361
+   ]
+  },
+  "slor": {
+   "n": 20,
+   "mean_points": 0.26088235294117634,
+   "sd_points": 0.49849993519987684,
+   "p_lower": 1.2334620475962402e-14,
+   "p_upper": 1.3747267816623377e-12,
+   "p_tost": 1.3747267816623377e-12,
+   "ci90_points": [
+    0.06813942133782264,
+    0.45362528454453005
+   ],
+   "margin_points": 2.0,
+   "equivalent": true,
+   "n_seeds": 20,
+   "supported": true,
+   "per_seed_points": [
+    0.17647058823529385,
+    -0.13529411764705757,
+    0.7470588235294116,
+    0.864705882352941,
+    -0.13529411764705854,
+    0.041176470588235,
+    0.005882352941176966,
+    0.8411764705882344,
+    0.3117647058823529,
+    -0.45882352941176496,
+    0.005882352941176557,
+    0.4058823529411755,
+    0.5941176470588231,
+    0.07647058823529337,
+    0.7941176470588224,
+    -0.20000000000000018,
+    0.02352941176470574,
+    1.2823529411764707,
+    -0.6647058823529413,
+    0.6411764705882361
+   ]
+  }
+ },
+ "H5": {
+  "raw": {
+   "n": 8,
+   "mean_points": 0.9631944444444445,
+   "sd_points": 0.9431267067625747,
+   "p_lower": 2.316058888475882e-05,
+   "p_upper": 0.00854815863380921,
+   "p_tost": 0.00854815863380921,
+   "ci90_points": [
+    0.3314554595901992,
+    1.5949334292986896
+   ],
+   "margin_points": 2.0,
+   "equivalent": true,
+   "supported": true,
+   "per_seed_points": [
+    1.100000000000001,
+    0.4999999999999992,
+    0.8166666666666668,
+    0.11666666666666523,
+    0.8,
+    2.5833333333333344,
+    -0.24444444444444466,
+    2.0333333333333337
+   ]
+  },
+  "slor": {
+   "n": 8,
+   "mean_points": 1.1305555555555553,
+   "sd_points": 1.3602799535493488,
+   "p_lower": 0.0001656037426777923,
+   "p_upper": 0.056787241120614305,
+   "p_tost": 0.056787241120614305,
+   "ci90_points": [
+    0.21939285513466833,
+    2.041718255976442
+   ],
+   "margin_points": 2.0,
+   "equivalent": false,
+   "supported": false,
+   "per_seed_points": [
+    0.36111111111111205,
+    0.9833333333333336,
+    1.772222222222222,
+    -0.011111111111112971,
+    0.8055555555555562,
+    2.81111111111111,
+    -0.8,
+    3.1222222222222222
+   ]
+  }
+ },
+ "secondary_share": {
+  "delta_obs_zorro_object_by_pos_dose": {
+   "that_N_lambda_0.0003": 0.34447801300138225,
+   "that_N_lambda_0.00045": 0.4971611532941459,
+   "that_N_lambda_0.001": 0.9433843204751611,
+   "that_N_lambda_0.003": 1.931570570670068
+  },
+  "nearest_to_0.54": "that_N_lambda_0.00045",
+  "arms": {
+   "that_N_lambda_0.00045": {
+    "raw": {
+     "unsigned": {
+      "nudge_points": 1.100694444444445,
+      "real_minus_baseline_points": 2.417361111111111,
+      "ratio": 0.45532892846883105,
+      "ratio_ci95_boot": [
+       -0.7099841864288924,
+       2.8656798245614032
+      ],
+      "band": "below 50%: grammar loss does more than shift these words"
+     },
+     "side_signed": {
+      "nudge_points": 1.9062500000000002,
+      "real_minus_baseline_points": 4.125694444444445,
+      "ratio": 0.46204342703248613,
+      "ratio_ci95_boot": [
+       0.25521429473845836,
+       1.63422131147541
+      ],
+      "band": "below 50%: grammar loss does more than shift these words"
+     }
+    },
+    "slor": {
+     "unsigned": {
+      "nudge_points": 1.522222222222222,
+      "real_minus_baseline_points": 4.188888888888889,
+      "ratio": 0.36339522546419084,
+      "ratio_ci95_boot": [
+       0.1635247710700426,
+       1.7179135209334244
+      ],
+      "band": "below 50%: grammar loss does more than shift these words"
+     },
+     "side_signed": {
+      "nudge_points": 3.105555555555555,
+      "real_minus_baseline_points": 6.105555555555556,
+      "ratio": 0.5086442220200181,
+      "ratio_ci95_boot": [
+       -0.9976573415395393,
+       3.024025472655245
+      ],
+      "band": "between 50% and 70%"
+     }
+    }
+   },
+   "twosided": {
+    "raw": {
+     "unsigned": {
+      "nudge_points": 5.679166666666667,
+      "real_minus_baseline_points": 2.417361111111111,
+      "ratio": 2.3493249066360242,
+      "ratio_ci95_boot": [
+       -3.196654995379563,
+       13.506825938566564
+      ],
+      "band": "above 70%: nudge reproduces the gain"
+     },
+     "side_signed": {
+      "nudge_points": 8.66527777777778,
+      "real_minus_baseline_points": 4.125694444444445,
+      "ratio": 2.100319811479549,
+      "ratio_ci95_boot": [
+       1.2548405277356525,
+       7.5251337207905715
+      ],
+      "band": "above 70%: nudge reproduces the gain"
+     }
+    },
+    "slor": {
+     "unsigned": {
+      "nudge_points": 8.074305555555556,
+      "real_minus_baseline_points": 4.188888888888889,
+      "ratio": 1.9275530503978777,
+      "ratio_ci95_boot": [
+       1.116628746661391,
+       8.599715909090895
+      ],
+      "band": "above 70%: nudge reproduces the gain"
+     },
+     "side_signed": {
+      "nudge_points": 14.143749999999999,
+      "real_minus_baseline_points": 6.105555555555556,
+      "ratio": 2.3165377616014555,
+      "ratio_ci95_boot": [
+       -4.2472489217701215,
+       13.78293937365614
+      ],
+      "band": "above 70%: nudge reproduces the gain"
+     }
+    }
+   }
+  },
+  "all_pos_doses_unsigned_raw": {
+   "that_N_lambda_0.0003": 0.3182993392703247,
+   "that_N_lambda_0.00045": 0.45532892846883105,
+   "that_N_lambda_0.001": 0.9112324044814708,
+   "that_N_lambda_0.003": 1.7710428037920138
+  }
+ },
+ "secondary_benchtuned": {
+  "blimp_raw": {
+   "mean_points": 1.0886194029850778,
+   "ci95": [
+    0.712186532452808,
+    1.4650522735173475
+   ],
+   "per_seed": [
+    0.9402985074626891,
+    1.5447761194029797,
+    1.0746268656716462,
+    1.6865671641791091,
+    0.6119402985074629,
+    1.3731343283582165,
+    0.3656716417910544,
+    1.1119402985074633
+   ]
+  },
+  "blimp_slor": {
+   "mean_points": 1.2481343283582094,
+   "ci95": [
+    0.8232595041352446,
+    1.673009152581174
+   ],
+   "per_seed": [
+    1.1716417910447752,
+    1.328358208955227,
+    0.9925373134328397,
+    2.0895522388059695,
+    0.8358208955223878,
+    1.686567164179098,
+    0.4552238805970221,
+    1.425373134328356
+   ]
+  },
+  "zorro_raw": {
+   "mean_points": 3.054807692307687,
+   "ci95": [
+    2.2692977113629924,
+    3.8403176732523816
+   ],
+   "per_seed": [
+    1.523076923076916,
+    3.638461538461535,
+    2.3076923076922995,
+    3.892307692307684,
+    2.569230769230768,
+    3.5461538461538433,
+    2.6461538461538425,
+    4.31538461538461
+   ]
+  },
+  "zorro_slor": {
+   "mean_points": 3.1423076923076927,
+   "ci95": [
+    2.32087300772741,
+    3.9637423768879754
+   ],
+   "per_seed": [
+    1.4769230769230757,
+    4.053846153846152,
+    2.569230769230768,
+    3.923076923076929,
+    2.2769230769230764,
+    3.5461538461538544,
+    3.0153846153846087,
+    4.276923076923078
+   ]
+  },
+  "all_raw": {
+   "mean_points": 2.0568181818181817,
+   "ci95": [
+    1.536229259480573,
+    2.57740710415579
+   ],
+   "per_seed": [
+    1.2272727272727324,
+    2.5757575757575757,
+    1.6818181818181843,
+    2.772727272727271,
+    1.5757575757575748,
+    2.4431818181818166,
+    1.4886363636363642,
+    2.689393939393936
+   ]
+  },
+  "all_slor": {
+   "mean_points": 2.180871212121212,
+   "ci95": [
+    1.631381153681043,
+    2.7303612705613807
+   ],
+   "per_seed": [
+    1.3219696969696937,
+    2.670454545454537,
+    1.768939393939395,
+    2.992424242424241,
+    1.5454545454545499,
+    2.6022727272727253,
+    1.7159090909090957,
+    2.829545454545457
+   ]
+  },
+  "zorro_eval_full_set_gain_points": {
+   "mean_points": 2.604076086956521,
+   "ci95": [
+    1.7059573032313555,
+    3.502194870681687
+   ]
+  },
+  "audit_reference_overall_gain_points": {
+   "M1": {
+    "all": 4.935606060606068,
+    "blimp": 3.5074626865671643,
+    "zorro": 6.407692307692314
+   },
+   "M2": {
+    "all": -1.1553030303030232,
+    "blimp": -0.3805970149253657,
+    "zorro": -1.9538461538461505
+   },
+   "M3": {
+    "all": -0.575757575757585,
+    "blimp": 0.08208955223880654,
+    "zorro": -1.2538461538461498
+   },
+   "M4": {
+    "all": -1.2500000000000067,
+    "blimp": 0.3955223880597103,
+    "zorro": -2.946153846153843
+   },
+   "Y1": {
+    "all": -0.6780303030303009,
+    "blimp": 0.9079601990049757,
+    "zorro": -2.312820512820512
+   },
+   "Y2": {
+    "all": 22.602272727272727,
+    "blimp": 13.660447761194028,
+    "zorro": 31.819230769230767
+   }
+  }
+ },
+ "descriptive_zorro_object": {
+  "that_N_lambda_0.0003|raw": {
+   "mean_actual_points": 3.3625000000000003,
+   "ci95": [
+    2.973086259688238,
+    3.7519137403117626
+   ],
+   "within_pm5": true,
+   "mean_predicted_points": 3.218749999999999,
+   "actual_minus_predicted_ci95": [
+    -0.3870868432521183,
+    0.6745868432521199
+   ],
+   "mean_delta_obs_nats": 0.34447801300138225
+  },
+  "that_N_lambda_0.0003|slor": {
+   "mean_actual_points": 3.2937500000000024,
+   "ci95": [
+    2.9136214165577754,
+    3.6738785834422294
+   ],
+   "within_pm5": true,
+   "mean_predicted_points": 3.281250000000001,
+   "actual_minus_predicted_ci95": [
+    -0.5898454696519553,
+    0.6148454696519581
+   ],
+   "mean_delta_obs_nats": 0.34447801300138225
+  },
+  "that_N_lambda_0.00045|raw": {
+   "mean_actual_points": 4.806250000000001,
+   "ci95": [
+    4.265166868410963,
+    5.347333131589039
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": 4.662499999999999,
+   "actual_minus_predicted_ci95": [
+    -0.6469853589360424,
+    0.9344853589360471
+   ],
+   "mean_delta_obs_nats": 0.4971611532941459
+  },
+  "that_N_lambda_0.00045|slor": {
+   "mean_actual_points": 4.912499999999998,
+   "ci95": [
+    4.2509068265895005,
+    5.574093173410495
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": 4.706250000000001,
+   "actual_minus_predicted_ci95": [
+    -0.5733583204639736,
+    0.9858583204639693
+   ],
+   "mean_delta_obs_nats": 0.4971611532941459
+  },
+  "that_N_lambda_0.001|raw": {
+   "mean_actual_points": 8.962499999999999,
+   "ci95": [
+    7.871832512391405,
+    10.053167487608592
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": 8.9125,
+   "actual_minus_predicted_ci95": [
+    -1.1629508299401325,
+    1.262950829940129
+   ],
+   "mean_delta_obs_nats": 0.9433843204751611
+  },
+  "that_N_lambda_0.001|slor": {
+   "mean_actual_points": 9.087500000000002,
+   "ci95": [
+    8.022071072637834,
+    10.15292892736217
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": 9.031250000000004,
+   "actual_minus_predicted_ci95": [
+    -1.2252362409766588,
+    1.3377362409766578
+   ],
+   "mean_delta_obs_nats": 0.9433843204751611
+  },
+  "that_N_lambda_0.003|raw": {
+   "mean_actual_points": 16.056250000000002,
+   "ci95": [
+    13.636175454935302,
+    18.476324545064703
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": 16.312500000000004,
+   "actual_minus_predicted_ci95": [
+    -1.6238603347075533,
+    1.111360334707554
+   ],
+   "mean_delta_obs_nats": 1.931570570670068
+  },
+  "that_N_lambda_0.003|slor": {
+   "mean_actual_points": 16.356250000000003,
+   "ci95": [
+    13.983149669129975,
+    18.72935033087003
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": 16.63125,
+   "actual_minus_predicted_ci95": [
+    -1.6146846319036425,
+    1.0646846319036427
+   ],
+   "mean_delta_obs_nats": 1.931570570670068
+  },
+  "that_N_lambda_-0.5|raw": {
+   "mean_actual_points": -14.275000000000002,
+   "ci95": [
+    -16.251493093745896,
+    -12.298506906254108
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": -13.631250000000001,
+   "actual_minus_predicted_ci95": [
+    -1.6126580847388556,
+    0.3251580847388532
+   ],
+   "mean_delta_obs_nats": -1.2078540509194138
+  },
+  "that_N_lambda_-0.5|slor": {
+   "mean_actual_points": -14.437499999999998,
+   "ci95": [
+    -16.374543130185156,
+    -12.50045686981484
+   ],
+   "within_pm5": false,
+   "mean_predicted_points": -13.674999999999997,
+   "actual_minus_predicted_ci95": [
+    -1.6505702264182318,
+    0.125570226418232
+   ],
+   "mean_delta_obs_nats": -1.2078540509194138
+  }
+ },
+ "exchange_r2_critical_token_by_arm": {
+  "that_N_lambda_0.0003": 0.9346553162562184,
+  "that_N_lambda_0.00045": 0.9421803982766617,
+  "that_N_lambda_0.001": 0.9570802162184537,
+  "that_N_lambda_0.003": 0.9669263342444238,
+  "that_N_lambda_-0.5": 0.9807359381625849,
+  "placebo_it_N": 0.8834045653343177,
+  "wrongctx_that_V": 0.9444461221703833,
+  "twosided": 0.9684519183737272,
+  "benchtuned_ANY": 0.989565592271951,
+  "real_legacy": 0.6202543147852879
+ }
+}

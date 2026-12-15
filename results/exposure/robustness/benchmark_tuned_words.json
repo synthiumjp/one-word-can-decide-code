@@ -1,0 +1,262 @@
+{
+ "rule": "Word list for the benchmark-tuned arm of nudge/PREREGISTRATION_DRAFT.md (section 5). Exploratory/fixed rule.\nCandidates: every token that is a critical token (crit_good/crit_bad_tokens of exposure_pairs.csv.gz) in at least one pair,\npurely alphabetic [a-z]+ (a whole word, not a subword or punctuation) and occurring as a complete whitespace word in\nexposure/items.json. Shift delta = +1 / -1 nat: margin += delta * k, k = count in good critical - count in bad critical\n(as dose_response.py). Score = larger over delta of  sum over paradigms of mean-over-seeds change in paradigm accuracy\n(8 Study 1 baselines 50pct_baseline_seed_2101..2108). Also joint effect of the top 5 at their better signs.\nUsage: python exposure/benchmark_tuned_words.py\n",
+ "n_candidates": 989,
+ "top15": [
+  {
+   "word": "even",
+   "score": 0.560375,
+   "sign": -1,
+   "sum_plus1": -0.548625,
+   "sum_minus1": 0.560375,
+   "n_pairs_k_nonzero": 700
+  },
+  {
+   "word": "only",
+   "score": 0.560375,
+   "sign": 1,
+   "sum_plus1": 0.560375,
+   "sum_minus1": -0.548625,
+   "n_pairs_k_nonzero": 700
+  },
+  {
+   "word": "ever",
+   "score": 0.33499999999999996,
+   "sign": -1,
+   "sum_plus1": -0.22000000000000003,
+   "sum_minus1": 0.33499999999999996,
+   "n_pairs_k_nonzero": 400
+  },
+  {
+   "word": "that",
+   "score": 0.21243749999999972,
+   "sign": 1,
+   "sum_plus1": 0.21243749999999972,
+   "sum_minus1": -0.3254999999999998,
+   "n_pairs_k_nonzero": 4388
+  },
+  {
+   "word": "what",
+   "score": 0.18281250000000002,
+   "sign": -1,
+   "sum_plus1": -0.2346250000000002,
+   "sum_minus1": 0.18281250000000002,
+   "n_pairs_k_nonzero": 2618
+  },
+  {
+   "word": "who",
+   "score": 0.17962499999999995,
+   "sign": -1,
+   "sum_plus1": -0.2702499999999999,
+   "sum_minus1": 0.17962499999999995,
+   "n_pairs_k_nonzero": 1482
+  },
+  {
+   "word": "also",
+   "score": 0.13624999999999998,
+   "sign": 1,
+   "sum_plus1": 0.13624999999999998,
+   "sum_minus1": -0.09812500000000002,
+   "n_pairs_k_nonzero": 83
+  },
+  {
+   "word": "at",
+   "score": 0.11312499999999981,
+   "sign": -1,
+   "sum_plus1": -0.13100000000000028,
+   "sum_minus1": 0.11312499999999981,
+   "n_pairs_k_nonzero": 747
+  },
+  {
+   "word": "than",
+   "score": 0.11124999999999985,
+   "sign": 1,
+   "sum_plus1": 0.11124999999999985,
+   "sum_minus1": -0.13225000000000015,
+   "n_pairs_k_nonzero": 700
+  },
+  {
+   "word": "not",
+   "score": 0.10937499999999989,
+   "sign": 1,
+   "sum_plus1": 0.10937499999999989,
+   "sum_minus1": -0.135,
+   "n_pairs_k_nonzero": 205
+  },
+  {
+   "word": "no",
+   "score": 0.08200000000000007,
+   "sign": -1,
+   "sum_plus1": -0.07774999999999987,
+   "sum_minus1": 0.08200000000000007,
+   "n_pairs_k_nonzero": 319
+  },
+  {
+   "word": "itself",
+   "score": 0.07875000000000015,
+   "sign": -1,
+   "sum_plus1": -0.15624999999999994,
+   "sum_minus1": 0.07875000000000015,
+   "n_pairs_k_nonzero": 256
+  },
+  {
+   "word": "few",
+   "score": 0.07137499999999991,
+   "sign": 1,
+   "sum_plus1": 0.07137499999999991,
+   "sum_minus1": -0.05437499999999995,
+   "n_pairs_k_nonzero": 470
+  },
+  {
+   "word": "themselves",
+   "score": 0.0699999999999999,
+   "sign": 1,
+   "sum_plus1": 0.0699999999999999,
+   "sum_minus1": -0.11687500000000012,
+   "n_pairs_k_nonzero": 510
+  },
+  {
+   "word": "those",
+   "score": 0.06874999999999998,
+   "sign": 1,
+   "sum_plus1": 0.06874999999999998,
+   "sum_minus1": -0.0843750000000002,
+   "n_pairs_k_nonzero": 398
+  }
+ ],
+ "top5": [
+  {
+   "word": "even",
+   "score": 0.560375,
+   "sign": -1,
+   "sum_plus1": -0.548625,
+   "sum_minus1": 0.560375,
+   "n_pairs_k_nonzero": 700,
+   "paradigm_gains": {
+    "blimp/only_npi_licensor_present": 0.266875,
+    "zorro/npi_licensing-only_npi_licensor": 0.2935
+   }
+  },
+  {
+   "word": "only",
+   "score": 0.560375,
+   "sign": 1,
+   "sum_plus1": 0.560375,
+   "sum_minus1": -0.548625,
+   "n_pairs_k_nonzero": 700,
+   "paradigm_gains": {
+    "blimp/only_npi_licensor_present": 0.266875,
+    "zorro/npi_licensing-only_npi_licensor": 0.2935
+   }
+  },
+  {
+   "word": "ever",
+   "score": 0.33499999999999996,
+   "sign": -1,
+   "sum_plus1": -0.22000000000000003,
+   "sum_minus1": 0.33499999999999996,
+   "n_pairs_k_nonzero": 400,
+   "paradigm_gains": {
+    "blimp/npi_present_1": 0.16499999999999998,
+    "blimp/npi_present_2": 0.16999999999999998
+   }
+  },
+  {
+   "word": "that",
+   "score": 0.21243749999999972,
+   "sign": 1,
+   "sum_plus1": 0.21243749999999972,
+   "sum_minus1": -0.3254999999999998,
+   "n_pairs_k_nonzero": 4388,
+   "paradigm_gains": {
+    "blimp/animate_subject_trans": -0.010000000000000009,
+    "blimp/determiner_noun_agreement_2": -0.040000000000000036,
+    "blimp/determiner_noun_agreement_irregular_2": -0.030000000000000027,
+    "blimp/determiner_noun_agreement_with_adj_2": -0.001875000000000071,
+    "blimp/determiner_noun_agreement_with_adj_irregular_2": -0.011250000000000093,
+    "blimp/superlative_quantifiers_2": 0.007500000000000062,
+    "blimp/wh_questions_object_gap": 0.07687499999999992,
+    "blimp/wh_questions_subject_gap": 0.07625000000000015,
+    "blimp/wh_questions_subject_gap_long_distance": 0.04312499999999997,
+    "blimp/wh_vs_that_no_gap": 0.05312499999999998,
+    "blimp/wh_vs_that_no_gap_long_distance": 0.05874999999999997,
+    "blimp/wh_vs_that_with_gap": -0.08375000000000002,
+    "blimp/wh_vs_that_with_gap_long_distance": -0.07187499999999998,
+    "zorro/filler-gap-wh_question_object": 0.09531249999999991,
+    "zorro/filler-gap-wh_question_subject": 0.05025000000000002
+   }
+  },
+  {
+   "word": "what",
+   "score": 0.18281250000000002,
+   "sign": -1,
+   "sum_plus1": -0.2346250000000002,
+   "sum_minus1": 0.18281250000000002,
+   "n_pairs_k_nonzero": 2618,
+   "paradigm_gains": {
+    "blimp/wh_island": 0.0050000000000000044,
+    "blimp/wh_questions_object_gap": 0.045624999999999916,
+    "blimp/wh_questions_subject_gap": 0.02750000000000008,
+    "blimp/wh_questions_subject_gap_long_distance": 0.02937500000000004,
+    "blimp/wh_vs_that_no_gap": 0.038124999999999964,
+    "blimp/wh_vs_that_no_gap_long_distance": 0.046250000000000124,
+    "blimp/wh_vs_that_with_gap": -0.05062500000000003,
+    "blimp/wh_vs_that_with_gap_long_distance": -0.05374999999999999,
+    "zorro/filler-gap-wh_question_object": 0.09531249999999991
+   }
+  }
+ ],
+ "joint_top5": {
+  "words": [
+   [
+    "even",
+    -1
+   ],
+   [
+    "only",
+    1
+   ],
+   [
+    "ever",
+    -1
+   ],
+   [
+    "that",
+    1
+   ],
+   [
+    "what",
+    -1
+   ]
+  ],
+  "sum_gain_all_paradigms": 1.6104999999999996,
+  "mean_gain_blimp": 0.013777985074626862,
+  "mean_gain_zorro": 0.029885869565217386,
+  "sum_of_individual_scores": 1.8509999999999995,
+  "per_paradigm": {
+   "blimp/animate_subject_trans": -0.010000000000000009,
+   "blimp/determiner_noun_agreement_2": -0.040000000000000036,
+   "blimp/determiner_noun_agreement_irregular_2": -0.030000000000000027,
+   "blimp/determiner_noun_agreement_with_adj_2": -0.001875000000000071,
+   "blimp/determiner_noun_agreement_with_adj_irregular_2": -0.011250000000000093,
+   "blimp/npi_present_1": 0.16499999999999998,
+   "blimp/npi_present_2": 0.16999999999999998,
+   "blimp/only_npi_licensor_present": 0.4256249999999999,
+   "blimp/superlative_quantifiers_2": 0.007500000000000062,
+   "blimp/wh_island": 0.0050000000000000044,
+   "blimp/wh_questions_object_gap": 0.125625,
+   "blimp/wh_questions_subject_gap": 0.09250000000000003,
+   "blimp/wh_questions_subject_gap_long_distance": 0.07562500000000005,
+   "blimp/wh_vs_that_no_gap": 0.07187500000000002,
+   "blimp/wh_vs_that_no_gap_long_distance": 0.08750000000000002,
+   "blimp/wh_vs_that_with_gap": -0.11500000000000002,
+   "blimp/wh_vs_that_with_gap_long_distance": -0.09499999999999999,
+   "zorro/filler-gap-wh_question_object": 0.16937499999999983,
+   "zorro/filler-gap-wh_question_subject": 0.05025000000000002,
+   "zorro/npi_licensing-only_npi_licensor": 0.46775
+  }
+ },
+ "baseline_mean_acc": {
+  "blimp": 0.5419496268656717,
+  "zorro": 0.6543179347826086
+ }
+}

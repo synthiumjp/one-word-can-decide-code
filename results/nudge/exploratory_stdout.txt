@@ -1,0 +1,57 @@
+﻿{
+ "own_delta (= analyze_grid H1)": {
+  "slope": 1.0775855087004462,
+  "r2_unfitted": 0.9749108705679642,
+  "mean_abs_points": 3.911111111111111
+ },
+ "nominal_pilot_dose": {
+  "slope": 0.6511845579254397,
+  "r2_unfitted": 0.5518446430432891,
+  "mean_abs_points": 6.986805555555555
+ },
+ "leave_seed_out_delta": {
+  "slope": 1.0758950556224502,
+  "r2_unfitted": 0.974089534993829,
+  "mean_abs_points": 3.8934722222222224
+ },
+ "actual_mean_abs_points": 4.206944444444444,
+ "rest_only_mean_abs_points": 0.6581944444444445
+}
+E2 {
+ "placebo_it_N": {
+  "blimp/wh_questions_object_gap": 0.2159216685593125,
+  "blimp/wh_questions_subject_gap": 0.04499527707695972,
+  "blimp/wh_questions_subject_gap_long_distance": 0.14598211161792296,
+  "blimp/wh_vs_that_no_gap": 0.04640088267624376,
+  "blimp/wh_vs_that_no_gap_long_distance": 0.07586714141070838,
+  "blimp/wh_vs_that_with_gap": 0.04957135632634169,
+  "blimp/wh_vs_that_with_gap_long_distance": 0.05626727014780031,
+  "zorro/filler-gap-wh_question_object": 0.6568493454530835,
+  "zorro/filler-gap-wh_question_subject": 0.004884685173630721
+ },
+ "wrongctx_that_V": {
+  "blimp/wh_questions_object_gap": 0.3744156579673288,
+  "blimp/wh_questions_subject_gap": 0.26350507423281677,
+  "blimp/wh_questions_subject_gap_long_distance": 0.3300894749164581,
+  "blimp/wh_vs_that_no_gap": 0.72983741492033,
+  "blimp/wh_vs_that_no_gap_long_distance": 0.721354808434844,
+  "blimp/wh_vs_that_with_gap": 0.6980596119910478,
+  "blimp/wh_vs_that_with_gap_long_distance": 0.7191747203469274,
+  "zorro/filler-gap-wh_question_object": 0.7411603086516261,
+  "zorro/filler-gap-wh_question_subject": 0.09151744091510772
+ },
+ "that_N_lambda_0.003": {
+  "blimp/wh_questions_object_gap": 1.0549450780451297,
+  "blimp/wh_questions_subject_gap": 0.7987582947686316,
+  "blimp/wh_questions_subject_gap_long_distance": 0.8484964457899333,
+  "blimp/wh_vs_that_no_gap": 0.5708950648456812,
+  "blimp/wh_vs_that_no_gap_long_distance": 0.6091344550251963,
+  "blimp/wh_vs_that_with_gap": 0.5493395922333002,
+  "blimp/wh_vs_that_with_gap_long_distance": 0.5786791998893022,
+  "zorro/filler-gap-wh_question_object": 1.931570570670068,
+  "zorro/filler-gap-wh_question_subject": 0.8806343737766147
+ }
+}
+E3 {'raw': {'mean_points': 0.9631944444444445, 'ci95': [0.1747207858432024, 1.7516681030456867], 'p_two_sided_vs_0': 0.0233625589018944}, 'slor': {'mean_points': 1.1305555555555553, 'ci95': [-0.006666944885191928, 2.2677780559963026], 'p_two_sided_vs_0': 0.051030251875994345}}
+E5 {"that_N_lambda_0.0003": {"mean_points": 0.14375000000000082, "ci95": [-0.3870868432521183, 0.6745868432521199], "ci_within_pm5": true}, "that_N_lambda_0.00045": {"mean_points": 0.1437500000000022, "ci95": [-0.6469853589360426, 0.9344853589360469], "ci_within_pm5": true}, "that_N_lambda_0.001": {"mean_points": 0.04999999999999866, "ci95": [-1.1629508299401323, 1.2629508299401297], "ci_within_pm5": true}, "that_N_lambda_0.003": {"mean_points": -0.25624999999999953, "ci95": [-1.6238603347075533, 1.1113603347075545], "ci_within_pm5": true}, "that_N_lambda_-0.5": {"mean_points": -0.6437500000000006, "ci95": [-1.6126580847388547, 0.32515808473885344], "ci_within_pm5": true}}
+E4 mean 1.47 down>1 7 up>1 17 [(np.str_('zorro/npi_licensing-only_npi_licensor'), 48.925), (np.str_('blimp/only_npi_licensor_present'), 46.375), (np.str_('blimp/only_npi_scope'), 16.499999999999996)]

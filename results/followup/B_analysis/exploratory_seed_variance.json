@@ -1,0 +1,41 @@
+{
+ "note": "POST HOC exploratory",
+ "per_seed_balanced": [
+  68.42,
+  85.52,
+  75.82,
+  63.95,
+  66.5,
+  53.6,
+  75.58,
+  76.85,
+  66.38,
+  92.98,
+  40.62,
+  62.72,
+  86.35,
+  77.0,
+  61.7,
+  87.92,
+  64.78,
+  57.95,
+  76.6,
+  79.5
+ ],
+ "r_odd_even": 0.9951842380951296,
+ "spearman_brown_odd_even": 0.9975863071625566,
+ "r_familiar_heldout": 0.8459493529560377,
+ "r_what_who": 0.868560560259225,
+ "seed_sd_points": {
+  "balanced": 12.817264518486075,
+  "unbalanced_same_items": 1.430781783906231,
+  "zorro_filler_gap_object": 7.709973035654945
+ },
+ "means": {
+  "balanced": 71.0375,
+  "unbalanced": 52.07375,
+  "zorro_filler_gap_object": 67.30000000000001
+ },
+ "r_balanced_vs_zorro_object_over_seeds": -0.35492088173381153,
+ "binomial_sd_points_4000_items": 0.7171860974931821
+}

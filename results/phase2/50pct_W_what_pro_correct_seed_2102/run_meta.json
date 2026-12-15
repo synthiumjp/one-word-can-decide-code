@@ -1,0 +1,12 @@
+﻿{
+    "arm":  "W",
+    "lexicon_id":  "what_pro",
+    "unary_mode":  "correct",
+    "stage":  2,
+    "data_frac":  50,
+    "lambda":  0.5,
+    "seed":  2102,
+    "max_steps":  50000,
+    "git_commit":  "80aacbd6cbe87f684b33a030f43e87bfbb9906c5",
+    "started":  "2026-11-25T02:41:07"
+}

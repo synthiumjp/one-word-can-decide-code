@@ -1,0 +1,66 @@
+{
+  "name": "fm100_mask_8465090",
+  "causal": true,
+  "causal_info": {
+    "bos_id": 0,
+    "bos_token": "<|endoftext|>",
+    "tokenizer_adds_special": [
+      "the",
+      "\u0120cat",
+      "\u0120sat",
+      "."
+    ],
+    "scored_tokens": "every non-special token given [bos]+left context; trailing eos not scored",
+    "accuracy_mean_logprob_with_bos": {
+      "overall": 0.505530303030303,
+      "per_bench_pairs": {
+        "zorro": 0.4917692307692308,
+        "blimp": 0.5188805970149254
+      },
+      "per_bench_paradigm_mean": {
+        "zorro": 0.49291304347826087,
+        "blimp": 0.5188805970149254
+      }
+    }
+  },
+  "model_id": "fmtmodels/out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465090",
+  "revision": "f692d20bfcab41c4c4bae0cd2739e31e9238ced6",
+  "model_dir": "E:\\hf_generality\\models--fmtmodels--out-babylm_full_bpe_100M_8k-6x6-mask_ee002_em10-8465090\\snapshots\\f692d20bfcab41c4c4bae0cd2739e31e9238ced6",
+  "tokenizer_dir": "<repo>\\exposure\\external\\tokenizers\\fmt_babylm_full_bpe_8k",
+  "tokenizer": {
+    "class": "TokenizersBackend",
+    "vocab_size": 8000,
+    "mask_token": null,
+    "mask_token_id": null,
+    "special_ids": [
+      0
+    ],
+    "adds_special": "tok(s) -> ['look', '\u0120at']..."
+  },
+  "load_info": {
+    "loader": "fmt:modeling_fleetingmemorytransformers.GPT (targets=input_ids for full logits)",
+    "wm_mask": true,
+    "missing_buffers": []
+  },
+  "transformers": "5.0.0",
+  "torch": "2.8.0a0+gitfc14c65",
+  "device": "cuda",
+  "rows_per_batch": 128,
+  "padding": "none (equal-length batches)",
+  "items_sha256": "9fdc8e8031f32e0b5c441d7775d43b3b6e7adff4691135c5fa2874d6734a0f20",
+  "n_pairs": 26400,
+  "limit": null,
+  "accuracy_overall": 0.5060227272727272,
+  "accuracy_per_bench_pairs": {
+    "zorro": 0.48423076923076924,
+    "blimp": 0.5271641791044777
+  },
+  "accuracy_per_bench_paradigm_mean": {
+    "zorro": 0.484391304347826,
+    "blimp": 0.5271641791044777
+  },
+  "n_pairs_per_bench": {
+    "zorro": 13000,
+    "blimp": 13400
+  }
+}

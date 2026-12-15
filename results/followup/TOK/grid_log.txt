@@ -1,0 +1,132 @@
+﻿[2026-12-13 21:12:05] START 24 runs, commit f6d19877416bd73b100a48dc503deed2277323bd
+[2026-12-13 21:12:05] START baseline_seed_2101
+[2026-12-13 21:52:56] TRAINED baseline_seed_2101 (40.8 min)
+[2026-12-13 22:04:15] SCORED baseline_seed_2101
+[2026-12-13 22:04:15] START that_N_lambda_0.003_seed_2101
+[2026-12-13 22:44:23] TRAINED that_N_lambda_0.003_seed_2101 (40.1 min)
+[2026-12-13 22:55:41] SCORED that_N_lambda_0.003_seed_2101
+[2026-12-13 22:55:41] START that_N_lambda_-0.5_seed_2101
+[2026-12-13 23:35:35] TRAINED that_N_lambda_-0.5_seed_2101 (39.9 min)
+[2026-12-13 23:46:48] SCORED that_N_lambda_-0.5_seed_2101
+[2026-12-13 23:46:48] START baseline_seed_2102
+[2026-12-14 00:26:40] TRAINED baseline_seed_2102 (39.9 min)
+[2026-12-14 00:37:56] SCORED baseline_seed_2102
+[2026-12-14 00:37:56] START that_N_lambda_0.003_seed_2102
+[2026-12-14 01:17:50] TRAINED that_N_lambda_0.003_seed_2102 (39.9 min)
+[2026-12-14 01:29:09] SCORED that_N_lambda_0.003_seed_2102
+[2026-12-14 01:29:09] START that_N_lambda_-0.5_seed_2102
+[2026-12-14 02:08:59] TRAINED that_N_lambda_-0.5_seed_2102 (39.8 min)
+[2026-12-14 02:20:16] SCORED that_N_lambda_-0.5_seed_2102
+[2026-12-14 02:20:16] START baseline_seed_2103
+[2026-12-14 03:00:16] TRAINED baseline_seed_2103 (40 min)
+[2026-12-14 03:11:32] SCORED baseline_seed_2103
+[2026-12-14 03:11:32] START that_N_lambda_0.003_seed_2103
+[2026-12-14 03:51:33] TRAINED that_N_lambda_0.003_seed_2103 (40 min)
+[2026-12-14 04:02:49] SCORED that_N_lambda_0.003_seed_2103
+[2026-12-14 04:02:49] START that_N_lambda_-0.5_seed_2103
+[2026-12-14 04:42:49] TRAINED that_N_lambda_-0.5_seed_2103 (40 min)
+[2026-12-14 04:54:03] SCORED that_N_lambda_-0.5_seed_2103
+[2026-12-14 04:54:03] START baseline_seed_2104
+[2026-12-14 05:33:56] TRAINED baseline_seed_2104 (39.9 min)
+[2026-12-14 05:45:10] SCORED baseline_seed_2104
+[2026-12-14 05:45:10] START that_N_lambda_0.003_seed_2104
+[2026-12-14 06:25:04] TRAINED that_N_lambda_0.003_seed_2104 (39.9 min)
+[2026-12-14 06:36:29] SCORED that_N_lambda_0.003_seed_2104
+[2026-12-14 06:36:29] START that_N_lambda_-0.5_seed_2104
+[2026-12-14 07:16:25] TRAINED that_N_lambda_-0.5_seed_2104 (39.9 min)
+[2026-12-14 07:27:41] SCORED that_N_lambda_-0.5_seed_2104
+[2026-12-14 07:27:41] START baseline_seed_2105
+[2026-12-14 08:07:42] TRAINED baseline_seed_2105 (40 min)
+[2026-12-14 08:18:55] SCORED baseline_seed_2105
+[2026-12-14 08:18:55] START that_N_lambda_0.003_seed_2105
+[2026-12-14 08:58:48] TRAINED that_N_lambda_0.003_seed_2105 (39.9 min)
+[2026-12-14 09:10:01] SCORED that_N_lambda_0.003_seed_2105
+[2026-12-14 09:10:01] START that_N_lambda_-0.5_seed_2105
+[2026-12-14 09:49:52] TRAINED that_N_lambda_-0.5_seed_2105 (39.9 min)
+[2026-12-14 10:01:05] SCORED that_N_lambda_-0.5_seed_2105
+[2026-12-14 10:01:05] START baseline_seed_2106
+[2026-12-14 10:41:25] TRAINED baseline_seed_2106 (40.3 min)
+[2026-12-14 10:53:29] SCORED baseline_seed_2106
+[2026-12-14 10:53:29] START that_N_lambda_0.003_seed_2106
+[2026-12-14 11:34:38] TRAINED that_N_lambda_0.003_seed_2106 (41.1 min)
+[2026-12-14 11:46:06] SCORED that_N_lambda_0.003_seed_2106
+[2026-12-14 11:46:06] START that_N_lambda_-0.5_seed_2106
+[2026-12-14 12:26:17] TRAINED that_N_lambda_-0.5_seed_2106 (40.2 min)
+[2026-12-14 12:37:48] SCORED that_N_lambda_-0.5_seed_2106
+[2026-12-14 12:37:48] START baseline_seed_2107
+[2026-12-14 13:17:44] TRAINED baseline_seed_2107 (39.9 min)
+[2026-12-14 13:29:16] SCORED baseline_seed_2107
+[2026-12-14 13:29:16] START that_N_lambda_0.003_seed_2107
+[2026-12-14 14:09:09] TRAINED that_N_lambda_0.003_seed_2107 (39.9 min)
+[2026-12-14 14:20:51] SCORED that_N_lambda_0.003_seed_2107
+[2026-12-14 14:20:51] START that_N_lambda_-0.5_seed_2107
+[2026-12-14 15:00:45] TRAINED that_N_lambda_-0.5_seed_2107 (39.9 min)
+[2026-12-14 15:12:09] SCORED that_N_lambda_-0.5_seed_2107
+[2026-12-14 15:12:09] START baseline_seed_2108
+[2026-12-14 15:52:06] TRAINED baseline_seed_2108 (40 min)
+[2026-12-14 16:03:32] SCORED baseline_seed_2108
+[2026-12-14 16:03:32] START that_N_lambda_0.003_seed_2108
+[2026-12-14 16:43:40] TRAINED that_N_lambda_0.003_seed_2108 (40.1 min)
+[2026-12-14 16:55:23] SCORED that_N_lambda_0.003_seed_2108
+[2026-12-14 16:55:23] START that_N_lambda_-0.5_seed_2108
+[2026-12-14 17:35:21] TRAINED that_N_lambda_-0.5_seed_2108 (40 min)
+[2026-12-14 17:47:18] SCORED that_N_lambda_-0.5_seed_2108
+[2026-12-14 17:47:18] FINISHED
+[2026-12-14 17:51:16] START 24 runs, commit 619ac8f76f1bb75e7363b56cb57b612692f1510f
+[2026-12-14 17:51:16] SKIP baseline_seed_2101
+[2026-12-14 17:51:16] START that_N_lambda_0.003_seed_2101
+[2026-12-14 18:37:19] TRAINED that_N_lambda_0.003_seed_2101 (46 min)
+[2026-12-14 18:49:02] SCORED that_N_lambda_0.003_seed_2101
+[2026-12-14 18:49:02] START that_N_lambda_-0.5_seed_2101
+[2026-12-14 19:34:15] TRAINED that_N_lambda_-0.5_seed_2101 (45.2 min)
+[2026-12-14 19:45:28] SCORED that_N_lambda_-0.5_seed_2101
+[2026-12-14 19:45:28] SKIP baseline_seed_2102
+[2026-12-14 19:45:28] START that_N_lambda_0.003_seed_2102
+[2026-12-14 20:30:20] TRAINED that_N_lambda_0.003_seed_2102 (44.9 min)
+[2026-12-14 20:41:36] SCORED that_N_lambda_0.003_seed_2102
+[2026-12-14 20:41:36] START that_N_lambda_-0.5_seed_2102
+[2026-12-14 21:26:42] TRAINED that_N_lambda_-0.5_seed_2102 (45.1 min)
+[2026-12-14 21:37:53] SCORED that_N_lambda_-0.5_seed_2102
+[2026-12-14 21:37:53] SKIP baseline_seed_2103
+[2026-12-14 21:37:53] START that_N_lambda_0.003_seed_2103
+[2026-12-14 22:22:51] TRAINED that_N_lambda_0.003_seed_2103 (45 min)
+[2026-12-14 22:34:07] SCORED that_N_lambda_0.003_seed_2103
+[2026-12-14 22:34:07] START that_N_lambda_-0.5_seed_2103
+[2026-12-14 23:20:33] TRAINED that_N_lambda_-0.5_seed_2103 (46.4 min)
+[2026-12-14 23:31:51] SCORED that_N_lambda_-0.5_seed_2103
+[2026-12-14 23:31:51] SKIP baseline_seed_2104
+[2026-12-14 23:31:51] START that_N_lambda_0.003_seed_2104
+[2026-12-15 00:16:46] TRAINED that_N_lambda_0.003_seed_2104 (44.9 min)
+[2026-12-15 00:27:58] SCORED that_N_lambda_0.003_seed_2104
+[2026-12-15 00:27:58] START that_N_lambda_-0.5_seed_2104
+[2026-12-15 01:13:12] TRAINED that_N_lambda_-0.5_seed_2104 (45.2 min)
+[2026-12-15 01:24:37] SCORED that_N_lambda_-0.5_seed_2104
+[2026-12-15 01:24:37] SKIP baseline_seed_2105
+[2026-12-15 01:24:37] START that_N_lambda_0.003_seed_2105
+[2026-12-15 02:09:23] TRAINED that_N_lambda_0.003_seed_2105 (44.8 min)
+[2026-12-15 02:20:39] SCORED that_N_lambda_0.003_seed_2105
+[2026-12-15 02:20:39] START that_N_lambda_-0.5_seed_2105
+[2026-12-15 03:05:47] TRAINED that_N_lambda_-0.5_seed_2105 (45.1 min)
+[2026-12-15 03:16:59] SCORED that_N_lambda_-0.5_seed_2105
+[2026-12-15 03:16:59] SKIP baseline_seed_2106
+[2026-12-15 03:16:59] START that_N_lambda_0.003_seed_2106
+[2026-12-15 04:01:45] TRAINED that_N_lambda_0.003_seed_2106 (44.8 min)
+[2026-12-15 04:13:01] SCORED that_N_lambda_0.003_seed_2106
+[2026-12-15 04:13:01] START that_N_lambda_-0.5_seed_2106
+[2026-12-15 04:58:06] TRAINED that_N_lambda_-0.5_seed_2106 (45.1 min)
+[2026-12-15 05:09:24] SCORED that_N_lambda_-0.5_seed_2106
+[2026-12-15 05:09:24] SKIP baseline_seed_2107
+[2026-12-15 05:09:24] START that_N_lambda_0.003_seed_2107
+[2026-12-15 05:54:11] TRAINED that_N_lambda_0.003_seed_2107 (44.8 min)
+[2026-12-15 06:05:28] SCORED that_N_lambda_0.003_seed_2107
+[2026-12-15 06:05:28] START that_N_lambda_-0.5_seed_2107
+[2026-12-15 06:50:50] TRAINED that_N_lambda_-0.5_seed_2107 (45.4 min)
+[2026-12-15 07:02:31] SCORED that_N_lambda_-0.5_seed_2107
+[2026-12-15 07:02:31] SKIP baseline_seed_2108
+[2026-12-15 07:02:31] START that_N_lambda_0.003_seed_2108
+[2026-12-15 07:47:35] TRAINED that_N_lambda_0.003_seed_2108 (45.1 min)
+[2026-12-15 07:58:54] SCORED that_N_lambda_0.003_seed_2108
+[2026-12-15 07:58:54] START that_N_lambda_-0.5_seed_2108
+[2026-12-15 08:44:22] TRAINED that_N_lambda_-0.5_seed_2108 (45.5 min)
+[2026-12-15 08:55:40] SCORED that_N_lambda_-0.5_seed_2108
+[2026-12-15 08:55:40] FINISHED
