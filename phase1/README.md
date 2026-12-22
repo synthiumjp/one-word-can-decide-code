@@ -30,7 +30,7 @@ the stop rule are in `PREREGISTRATION.md`.
    py -3.12 "$root\scripts\train_constrained.py" @common --output-dir "$root\results\phase1_smoke\category" --aux-mode category
    ```
 
-5. File on OSF under the original project (osf.io/5rz9w), then launch.
+5. File on OSF under the original project (OSF link withheld for review), then launch.
 
 ## Running
 

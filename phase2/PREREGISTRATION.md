@@ -1,8 +1,8 @@
 # Phase 2 pre-registration: corrected scoring and a one-word test
 
-**Status:** Final version for registration (23 November 2026). Registered on OSF under the original project (https://osf.io/5rz9w/) before the first Phase 2 run is launched. Everything under `phase2/`, `scripts/train_constrained.py`, `src/grammar/inside_outside.py` and the lexicon files is frozen at the commit named in the OSF registration; any later change is reported as a deviation (section 10).
+**Status:** Final version for registration (23 November 2026). Registered on OSF under the original project (OSF link withheld for review) before the first Phase 2 run is launched. Everything under `phase2/`, `scripts/train_constrained.py`, `src/grammar/inside_outside.py` and the lexicon files is frozen at the commit named in the OSF registration; any later change is reported as a deviation (section 10).
 
-This registration follows Phase 1A (https://osf.io/hg6np/). It has two stages. Stage 1 asks whether the Phase 1A result survives the correction of a scoring error. Stage 2 tests, by intervention, an account of the result that was found by exploring the Phase 1A models.
+This registration follows Phase 1A (OSF link withheld for review). It has two stages. Stage 1 asks whether the Phase 1A result survives the correction of a scoring error. Stage 2 tests, by intervention, an account of the result that was found by exploring the Phase 1A models.
 
 ## 1. Background
 
@@ -152,7 +152,7 @@ A run is excluded only if training, evaluation or one-token scoring fails to com
 
 ## 9. Work done before registration
 
-- Phase 1A: 112 runs, registered analysis completed (https://osf.io/hg6np/).
+- Phase 1A: 112 runs, registered analysis completed (OSF link withheld for review).
 - Exploratory analysis of the 112 Phase 1A models: per-token scoring of all filler-gap pairs and of six other paradigms; masked prediction on 20,000 held-out lines; the category-offset test. Scripts are in `phase2_explore/`.
 - The corrected scorer, the three lexicons, the scoring script, the runner and the analysis script were written and tested (21 tests). The analysis script was run on synthetic results with planted effects and on the Phase 1A files alone.
 - On CPU, with seed 3 and 30,000 lines: one 60-step run in each scoring mode.

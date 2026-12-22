@@ -1,0 +1,50 @@
+{
+ "note": "POST HOC exploratory",
+ "means": {
+  "published": {
+   "object": 81.5125,
+   "subject": 99.66250000000001,
+   "both": 90.5875
+  },
+  "that_relabelled": {
+   "object": 68.58125,
+   "subject": 98.90625,
+   "both": 83.74375
+  },
+  "shuffled": {
+   "object": 65.11875,
+   "subject": 98.21666666666667,
+   "both": 81.66770833333334
+  }
+ },
+ "published-shuffled:both": [
+  8.92,
+  4.82,
+  13.02
+ ],
+ "published-shuffled:object": [
+  16.39,
+  8.81,
+  23.98
+ ],
+ "published-shuffled:subject": [
+  1.45,
+  0.52,
+  2.37
+ ],
+ "that_relabelled-shuffled:both": [
+  2.08,
+  -1.8,
+  5.95
+ ],
+ "that_relabelled-shuffled:object": [
+  3.46,
+  -3.77,
+  10.69
+ ],
+ "that_relabelled-shuffled:subject": [
+  0.69,
+  -0.19,
+  1.57
+ ]
+}

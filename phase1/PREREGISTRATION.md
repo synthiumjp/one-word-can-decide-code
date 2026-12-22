@@ -2,7 +2,7 @@
 
 **Confirmatory replication: is the filler-gap benefit of a grammar auxiliary loss specific to linguistic content, and what carries it?**
 
-Status: registered on OSF under the original project (https://osf.io/5rz9w/)
+Status: registered on OSF under the original project (OSF link withheld for review)
 before the first registered run was launched. Everything under `phase1/`,
 `scripts/train_constrained.py` and the lexicon files are frozen at the commit
 named in the OSF registration.
