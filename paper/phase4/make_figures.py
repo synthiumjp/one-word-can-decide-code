@@ -23,7 +23,7 @@ ax.set_ylabel("Actual accuracy change (points)", fontsize=7.5, color="#191919")
 ax.tick_params(labelsize=7, colors="#666666")
 for s in ("top", "right"): ax.spines[s].set_visible(False)
 for s in ("left", "bottom"): ax.spines[s].set_color("#9c9c9c")
-ax.text(-lim + 1, lim - 2, f"slope {h1['slope']:.2f} [{h1['slope_ci95'][0]:.2f}, {h1['slope_ci95'][1]:.2f}]\nR² vs identity {h1['r2_unfitted_identity']:.3f}",
+ax.text(-lim + 1, lim - 2, f"slope {h1['slope']:.2f} [{h1['slope_ci95'][0]:.2f}, {h1['slope_ci95'][1]:.2f}]\nR² vs identity {h1['r2_unfitted_identity']:.2f}",
         fontsize=7, color="#191919", va="top")
 ax.legend(fontsize=6.3, frameon=False, loc="lower right")
 fig.tight_layout(); fig.savefig(ROOT / "paper/phase4/figure1.png"); print("ok", len(df))

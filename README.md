@@ -16,6 +16,7 @@ This repository contains the code, test items, registered plans, per-model score
 | Study 3: balanced filler-gap test | `followup/PLAN_B_FROZEN.md` | `followup/make_items_B.py`, `followup/items_B*.json`, `followup/score_B.py`, `followup/analyze_B.py`, `followup/exploratory_*.py` | `results/followup/B/`, `results/followup/B_analysis/` |
 | Section 3 item set and scoring | `exposure/PLAN.md` | `exposure/make_items.py`, `exposure/items.json`, `exposure/score_pairs.py` | `results/exposure/` |
 | Section 7 diagnostic and published comparisons | `exposure/external/AUDIT_PLAN.md`, `CAUSAL_CONTROL_PLAN.md`, `GENERALITY_PLAN.md`, `AUDIT_DEVIATIONS.md` | `exposure/external/` | `results/exposure/external/` |
+| Appendix B.6: phenomenon-level search (validation only) | `exposure/external/PHENOMENON_PLAN.md` | `exposure/external/analyze_phenomena.py` | `results/exposure/external/phenomena/` |
 | Deviations for Studies 1 and 3 and the second tokenizer | `followup/DEVIATIONS.md` | | |
 | Figures | | `paper/phase4/make_figures.py`, `paper/phase4/make_figure2.py` | |
 

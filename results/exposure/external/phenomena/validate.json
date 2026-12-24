@@ -1,0 +1,3287 @@
+{
+ "nulls": {
+  "base8_4v4": {
+   "n_comparisons": 70,
+   "max_gain": {
+    "blimp/anaphor_agreement": 7.437500000000001,
+    "blimp/argument_structure": 0.5178571428571423,
+    "blimp/binding": 2.821428571428571,
+    "blimp/control_raising": 1.074999999999998,
+    "blimp/determiner_noun_agreement": 1.8281250000000004,
+    "blimp/ellipsis": 3.375000000000001,
+    "blimp/filler_gap_dependency": 1.0357142857142865,
+    "blimp/irregular_forms": 3.874999999999998,
+    "blimp/island_effects": 2.109374999999999,
+    "blimp/npi_licensing": 9.25,
+    "blimp/quantifiers": 4.281250000000001,
+    "blimp/s-selection": 1.3750000000000018,
+    "blimp/subject_verb_agreement": 1.6041666666666679,
+    "zorro/agreement_determiner_noun": 2.4249999999999994,
+    "zorro/agreement_subject_verb": 1.224999999999999,
+    "zorro/anaphor_agreement": 1.3500000000000012,
+    "zorro/argument_structure": 2.6666666666666665,
+    "zorro/binding": 9.549999999999997,
+    "zorro/case": 3.349999999999997,
+    "zorro/ellipsis": 8.400000000000002,
+    "zorro/filler-gap": 8.881249999999998,
+    "zorro/irregular": 8.849999999999998,
+    "zorro/island-effects": 3.825000000000002,
+    "zorro/local_attractor": 3.2,
+    "zorro/npi_licensing": 27.224999999999998,
+    "zorro/quantifiers": 7.025
+   },
+   "cells": {
+    "not a candidate": 1792,
+    "word-driven": 5,
+    "not word-driven": 11,
+    "mixed": 12
+   },
+   "n_cells": 1820,
+   "false_alarm_rate": 0.0027472527472527475
+  },
+  "base20_10v10": {
+   "n_comparisons": 1000,
+   "max_gain": {
+    "blimp/anaphor_agreement": 5.799999999999999,
+    "blimp/argument_structure": 0.6571428571428565,
+    "blimp/binding": 1.992857142857143,
+    "blimp/control_raising": 1.0000000000000004,
+    "blimp/determiner_noun_agreement": 1.7562500000000008,
+    "blimp/ellipsis": 2.1000000000000005,
+    "blimp/filler_gap_dependency": 1.0214285714285718,
+    "blimp/irregular_forms": 3.5999999999999988,
+    "blimp/island_effects": 2.19375,
+    "blimp/npi_licensing": 6.978571428571428,
+    "blimp/quantifiers": 3.1250000000000004,
+    "blimp/s-selection": 1.2000000000000004,
+    "blimp/subject_verb_agreement": 1.3583333333333338,
+    "zorro/agreement_determiner_noun": 2.2800000000000007,
+    "zorro/agreement_subject_verb": 1.0899999999999983,
+    "zorro/anaphor_agreement": 0.9800000000000008,
+    "zorro/argument_structure": 1.7399999999999995,
+    "zorro/binding": 10.2,
+    "zorro/case": 3.0599999999999956,
+    "zorro/ellipsis": 5.440000000000003,
+    "zorro/filler-gap": 5.01,
+    "zorro/irregular": 8.219999999999997,
+    "zorro/island-effects": 2.94,
+    "zorro/local_attractor": 2.320000000000001,
+    "zorro/npi_licensing": 15.430000000000001,
+    "zorro/quantifiers": 6.209999999999999
+   },
+   "cells": {
+    "not a candidate": 25732,
+    "word-driven": 74,
+    "mixed": 87,
+    "not word-driven": 107
+   },
+   "n_cells": 26000,
+   "false_alarm_rate": 0.0028461538461538463
+  }
+ },
+ "V1": {
+  "blimp/anaphor_agreement": {
+   "gain": 0.04166666666666802,
+   "seed_ci": [
+    -1.698649660732242,
+    1.7819829940655783
+   ],
+   "per_seed": [
+    3.25,
+    -3.75,
+    -0.417,
+    -1.583,
+    0.583,
+    0.0,
+    0.833,
+    1.417
+   ],
+   "exchange": 0.40625000000000133,
+   "remainder": -2.1562500000000004,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/anaphor_gender_agreement": 0.15,
+    "blimp/anaphor_number_agreement": -0.06
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 7.437500000000001
+  },
+  "blimp/argument_structure": {
+   "gain": -0.06845238095238111,
+   "seed_ci": [
+    -0.38843258702657796,
+    0.25152782512181576
+   ],
+   "per_seed": [
+    -0.476,
+    -0.286,
+    -0.5,
+    -0.143,
+    0.286,
+    -0.238,
+    0.31,
+    0.5
+   ],
+   "exchange": 0.16369047619047628,
+   "remainder": -1.113095238095238,
+   "order_only": null,
+   "n_paradigms": 7,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/causative": 0.4,
+    "blimp/drop_argument": -0.42,
+    "blimp/inchoative": -0.54,
+    "blimp/intransitive": 0.08,
+    "blimp/passive_1": -0.15,
+    "blimp/passive_2": -0.27,
+    "blimp/transitive": 0.42
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 0.5178571428571423
+  },
+  "blimp/binding": {
+   "gain": -0.5625000000000003,
+   "seed_ci": [
+    -1.204067030644064,
+    0.0790670306440634
+   ],
+   "per_seed": [
+    -1.238,
+    -0.643,
+    -1.0,
+    0.571,
+    -1.31,
+    0.167,
+    -1.262,
+    0.214
+   ],
+   "exchange": -0.2827380952380954,
+   "remainder": 1.1011904761904765,
+   "order_only": -0.8229166666666669,
+   "n_paradigms": 7,
+   "n_order_only": 2,
+   "per_paradigm": {
+    "blimp/principle_A_c_command": -0.6,
+    "blimp/principle_A_case_1": 0.1,
+    "blimp/principle_A_case_2": 0.29,
+    "blimp/principle_A_domain_1": -2.5,
+    "blimp/principle_A_domain_2": 0.42,
+    "blimp/principle_A_domain_3": 0.63,
+    "blimp/principle_A_reconstruction": -2.27
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.821428571428571
+  },
+  "blimp/control_raising": {
+   "gain": -0.15000000000000066,
+   "seed_ci": [
+    -0.9484168282353603,
+    0.648416828235359
+   ],
+   "per_seed": [
+    1.033,
+    -0.233,
+    -1.967,
+    0.867,
+    -0.133,
+    -0.2,
+    0.267,
+    -0.833
+   ],
+   "exchange": -0.16250000000000106,
+   "remainder": -0.008333333333333215,
+   "order_only": null,
+   "n_paradigms": 5,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/existential_there_object_raising": -0.65,
+    "blimp/existential_there_subject_raising": 0.04,
+    "blimp/expletive_it_object_raising": -0.19,
+    "blimp/tough_vs_raising_1": -3.33,
+    "blimp/tough_vs_raising_2": 3.37
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.074999999999998
+  },
+  "blimp/determiner_noun_agreement": {
+   "gain": 1.0859374999999996,
+   "seed_ci": [
+    0.3151621861573196,
+    1.8567128138426794
+   ],
+   "per_seed": [
+    0.75,
+    -0.146,
+    2.75,
+    0.917,
+    1.396,
+    0.229,
+    0.896,
+    1.896
+   ],
+   "exchange": 0.4791666666666664,
+   "remainder": -0.45052083333333304,
+   "order_only": null,
+   "n_paradigms": 8,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/determiner_noun_agreement_1": 0.52,
+    "blimp/determiner_noun_agreement_2": 1.48,
+    "blimp/determiner_noun_agreement_irregular_1": -0.5,
+    "blimp/determiner_noun_agreement_irregular_2": 2.46,
+    "blimp/determiner_noun_agreement_with_adj_2": 0.4,
+    "blimp/determiner_noun_agreement_with_adj_irregular_1": 1.69,
+    "blimp/determiner_noun_agreement_with_adj_irregular_2": 2.04,
+    "blimp/determiner_noun_agreement_with_adjective_1": 0.6
+   },
+   "a": false,
+   "b": true,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.8281250000000004
+  },
+  "blimp/ellipsis": {
+   "gain": 0.7604166666666667,
+   "seed_ci": [
+    -1.2028547061642292,
+    2.7236880394975627
+   ],
+   "per_seed": [
+    0.083,
+    3.833,
+    -1.083,
+    0.75,
+    -1.833,
+    -0.833,
+    0.417,
+    4.75
+   ],
+   "exchange": 0.33333333333333326,
+   "remainder": 0.6666666666666677,
+   "order_only": 0.7708333333333337,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "blimp/ellipsis_n_bar_1": 0.77,
+    "blimp/ellipsis_n_bar_2": 0.75
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.375000000000001
+  },
+  "blimp/filler_gap_dependency": {
+   "gain": 0.45535714285714324,
+   "seed_ci": [
+    -0.45932227695175876,
+    1.3700365626660451
+   ],
+   "per_seed": [
+    0.571,
+    1.31,
+    -0.286,
+    1.0,
+    0.357,
+    0.81,
+    1.69,
+    -1.81
+   ],
+   "exchange": 0.3988095238095242,
+   "remainder": -0.26785714285714296,
+   "order_only": null,
+   "n_paradigms": 7,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/wh_questions_object_gap": 2.17,
+    "blimp/wh_questions_subject_gap": -0.25,
+    "blimp/wh_questions_subject_gap_long_distance": -0.06,
+    "blimp/wh_vs_that_no_gap": 1.1,
+    "blimp/wh_vs_that_no_gap_long_distance": 1.0,
+    "blimp/wh_vs_that_with_gap": -0.62,
+    "blimp/wh_vs_that_with_gap_long_distance": -0.15
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.0357142857142865
+  },
+  "blimp/irregular_forms": {
+   "gain": 0.22916666666666807,
+   "seed_ci": [
+    -2.0996317902669146,
+    2.5579651236002503
+   ],
+   "per_seed": [
+    -2.5,
+    1.917,
+    -1.5,
+    -4.5,
+    2.667,
+    2.833,
+    2.667,
+    0.25
+   ],
+   "exchange": 1.0625,
+   "remainder": -2.0208333333333344,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/irregular_past_participle_adjectives": 0.29,
+    "blimp/irregular_past_participle_verbs": 0.17
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.874999999999998
+  },
+  "blimp/island_effects": {
+   "gain": 0.15364583333333376,
+   "seed_ci": [
+    -0.9288174307338461,
+    1.2361090974005136
+   ],
+   "per_seed": [
+    1.729,
+    -1.271,
+    1.021,
+    1.229,
+    0.646,
+    -1.333,
+    0.667,
+    -1.458
+   ],
+   "exchange": 0.01302083333333326,
+   "remainder": -0.23437499999999972,
+   "order_only": 0.3819444444444451,
+   "n_paradigms": 8,
+   "n_order_only": 6,
+   "per_paradigm": {
+    "blimp/adjunct_island": 2.33,
+    "blimp/complex_NP_island": -1.33,
+    "blimp/coordinate_structure_constraint_complex_left_branch": 0.54,
+    "blimp/coordinate_structure_constraint_object_extraction": -1.73,
+    "blimp/left_branch_island_echo_question": -0.29,
+    "blimp/left_branch_island_simple_question": 0.0,
+    "blimp/sentential_subject_island": 1.04,
+    "blimp/wh_island": 0.67
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.109374999999999
+  },
+  "blimp/npi_licensing": {
+   "gain": 0.48214285714285654,
+   "seed_ci": [
+    -1.7451824262236333,
+    2.7094681405093466
+   ],
+   "per_seed": [
+    4.976,
+    -0.381,
+    -2.095,
+    0.357,
+    -1.857,
+    4.19,
+    -1.0,
+    -0.333
+   ],
+   "exchange": -0.9226190476190476,
+   "remainder": 1.586309523809524,
+   "order_only": 2.8749999999999996,
+   "n_paradigms": 7,
+   "n_order_only": 2,
+   "per_paradigm": {
+    "blimp/matrix_question_npi_licensor_present": 4.12,
+    "blimp/npi_present_1": -0.65,
+    "blimp/npi_present_2": -0.81,
+    "blimp/only_npi_licensor_present": 2.54,
+    "blimp/only_npi_scope": 5.42,
+    "blimp/sentential_negation_npi_licensor_present": -7.58,
+    "blimp/sentential_negation_npi_scope": 0.33
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 9.25
+  },
+  "blimp/quantifiers": {
+   "gain": 1.4218750000000009,
+   "seed_ci": [
+    -0.3823540441615989,
+    3.226104044161601
+   ],
+   "per_seed": [
+    0.792,
+    4.958,
+    0.75,
+    -0.833,
+    -1.667,
+    1.583,
+    2.542,
+    3.25
+   ],
+   "exchange": 1.46875,
+   "remainder": -0.7864583333333328,
+   "order_only": 4.895833333333334,
+   "n_paradigms": 4,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "blimp/existential_there_quantifiers_1": 1.48,
+    "blimp/existential_there_quantifiers_2": 4.9,
+    "blimp/superlative_quantifiers_1": -2.98,
+    "blimp/superlative_quantifiers_2": 2.29
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 4.281250000000001
+  },
+  "blimp/s-selection": {
+   "gain": -0.4166666666666674,
+   "seed_ci": [
+    -1.6077432721412415,
+    0.7744099388079067
+   ],
+   "per_seed": [
+    -0.75,
+    0.417,
+    -1.25,
+    -2.167,
+    1.833,
+    -1.083,
+    -1.583,
+    1.25
+   ],
+   "exchange": -0.7395833333333341,
+   "remainder": 0.18749999999999978,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/animate_subject_passive": 0.23,
+    "blimp/animate_subject_trans": -1.06
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.3750000000000018
+  },
+  "blimp/subject_verb_agreement": {
+   "gain": -0.07291666666666602,
+   "seed_ci": [
+    -0.6428308797124125,
+    0.4969975463790804
+   ],
+   "per_seed": [
+    1.0,
+    -0.167,
+    0.556,
+    0.056,
+    0.139,
+    -0.278,
+    -1.139,
+    -0.75
+   ],
+   "exchange": -0.13888888888888853,
+   "remainder": -0.4999999999999998,
+   "order_only": null,
+   "n_paradigms": 6,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/distractor_agreement_relational_noun": -0.35,
+    "blimp/distractor_agreement_relative_clause": 0.19,
+    "blimp/irregular_plural_subject_verb_agreement_1": -1.42,
+    "blimp/irregular_plural_subject_verb_agreement_2": -0.08,
+    "blimp/regular_plural_subject_verb_agreement_1": 0.77,
+    "blimp/regular_plural_subject_verb_agreement_2": 0.46
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.6041666666666679
+  },
+  "zorro/agreement_determiner_noun": {
+   "gain": 1.362499999999999,
+   "seed_ci": [
+    -0.5748294770001607,
+    3.2998294770001584
+   ],
+   "per_seed": [
+    1.6,
+    1.8,
+    5.2,
+    2.467,
+    0.4,
+    -2.867,
+    0.033,
+    2.267
+   ],
+   "exchange": 1.0916666666666657,
+   "remainder": 0.3750000000000002,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/agreement_determiner_noun-across_1_adjective": 1.72,
+    "zorro/agreement_determiner_noun-between_neighbors": 1.0
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.4249999999999994
+  },
+  "zorro/agreement_subject_verb": {
+   "gain": -0.12916666666666665,
+   "seed_ci": [
+    -0.6278262076841982,
+    0.36949287435086486
+   ],
+   "per_seed": [
+    0.533,
+    -0.567,
+    0.8,
+    -1.033,
+    -0.033,
+    -0.15,
+    -0.533,
+    -0.05
+   ],
+   "exchange": 0.4020833333333332,
+   "remainder": 0.29166666666666685,
+   "order_only": null,
+   "n_paradigms": 4,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/agreement_subject_verb-across_prepositional_phrase": -0.63,
+    "zorro/agreement_subject_verb-across_relative_clause": 0.62,
+    "zorro/agreement_subject_verb-in_question_with_aux": -0.42,
+    "zorro/agreement_subject_verb-in_simple_question": -0.09
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.224999999999999
+  },
+  "zorro/anaphor_agreement": {
+   "gain": 0.3499999999999988,
+   "seed_ci": [
+    -1.1549113803130189,
+    1.8549113803130164
+   ],
+   "per_seed": [
+    2.2,
+    0.467,
+    -2.267,
+    -0.333,
+    3.6,
+    -0.533,
+    0.0,
+    -0.333
+   ],
+   "exchange": 1.0416666666666654,
+   "remainder": 1.183333333333334,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/anaphor_agreement-pronoun_gender": 0.35
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.3500000000000012
+  },
+  "zorro/argument_structure": {
+   "gain": -2.9749999999999996,
+   "seed_ci": [
+    -4.240092682859211,
+    -1.7099073171407886
+   ],
+   "per_seed": [
+    -3.622,
+    -5.022,
+    -3.444,
+    -3.778,
+    -0.0,
+    -2.844,
+    -3.356,
+    -1.733
+   ],
+   "exchange": 0.3638888888888891,
+   "remainder": -4.238888888888887,
+   "order_only": -9.524999999999997,
+   "n_paradigms": 3,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/argument_structure-dropped_argument": 0.45,
+    "zorro/argument_structure-swapped_arguments": -9.52,
+    "zorro/argument_structure-transitive": 0.15
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.6666666666666665
+  },
+  "zorro/binding": {
+   "gain": 1.8500000000000016,
+   "seed_ci": [
+    -1.3029378972725156,
+    5.002937897272519
+   ],
+   "per_seed": [
+    -2.467,
+    1.533,
+    -1.267,
+    -1.667,
+    7.533,
+    0.867,
+    3.733,
+    6.533
+   ],
+   "exchange": 0.24166666666666847,
+   "remainder": 4.808333333333332,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/binding-principle_a": 1.85
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 9.549999999999997
+  },
+  "zorro/case": {
+   "gain": -2.23333333333333,
+   "seed_ci": [
+    -4.526695735084807,
+    0.06002906841814726
+   ],
+   "per_seed": [
+    -4.933,
+    -4.867,
+    -4.6,
+    -2.133,
+    0.4,
+    -2.8,
+    2.8,
+    -1.733
+   ],
+   "exchange": 0.0,
+   "remainder": -2.23333333333333,
+   "order_only": -2.23333333333333,
+   "n_paradigms": 1,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/case-subjective_pronoun": -2.23
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.349999999999997
+  },
+  "zorro/ellipsis": {
+   "gain": -0.3833333333333331,
+   "seed_ci": [
+    -3.8398815957856334,
+    3.0732149291189677
+   ],
+   "per_seed": [
+    1.067,
+    -8.8,
+    0.2,
+    -1.133,
+    -2.667,
+    0.733,
+    2.2,
+    5.333
+   ],
+   "exchange": 0.0,
+   "remainder": -0.3833333333333331,
+   "order_only": -0.3833333333333331,
+   "n_paradigms": 1,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/ellipsis-n_bar": -0.38
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 8.400000000000002
+  },
+  "zorro/filler-gap": {
+   "gain": 8.341666666666665,
+   "seed_ci": [
+    3.121385751565903,
+    13.561947581767427
+   ],
+   "per_seed": [
+    12.092,
+    17.225,
+    8.017,
+    11.142,
+    -1.708,
+    8.442,
+    11.133,
+    0.392
+   ],
+   "exchange": 7.280208333333334,
+   "remainder": 4.475,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/filler-gap-wh_question_object": 15.64,
+    "zorro/filler-gap-wh_question_subject": 1.04
+   },
+   "a": true,
+   "b": true,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 8.881249999999998
+  },
+  "zorro/irregular": {
+   "gain": -0.09166666666666673,
+   "seed_ci": [
+    -2.479808483546967,
+    2.2964751502136336
+   ],
+   "per_seed": [
+    2.6,
+    -2.533,
+    3.733,
+    -2.4,
+    -1.2,
+    3.267,
+    -0.8,
+    -3.4
+   ],
+   "exchange": 1.3166666666666673,
+   "remainder": 0.03333333333333577,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/irregular-verb": -0.09
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 8.849999999999998
+  },
+  "zorro/island-effects": {
+   "gain": -1.0749999999999984,
+   "seed_ci": [
+    -3.6632916096807633,
+    1.5132916096807665
+   ],
+   "per_seed": [
+    -1.2,
+    1.533,
+    -5.833,
+    -1.7,
+    2.933,
+    -3.533,
+    -3.067,
+    2.267
+   ],
+   "exchange": 0.054166666666666724,
+   "remainder": -1.2083333333333335,
+   "order_only": -4.2749999999999995,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/island-effects-adjunct_island": -4.27,
+    "zorro/island-effects-coordinate_structure_constraint": 2.13
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.825000000000002
+  },
+  "zorro/local_attractor": {
+   "gain": 0.6416666666666673,
+   "seed_ci": [
+    -1.7977682268107091,
+    3.0811015601440435
+   ],
+   "per_seed": [
+    -0.533,
+    4.4,
+    -0.333,
+    3.467,
+    1.933,
+    -5.133,
+    0.4,
+    0.933
+   ],
+   "exchange": 0.09166666666666676,
+   "remainder": 0.9583333333333324,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/local_attractor-in_question_with_aux": 0.64
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.2
+  },
+  "zorro/npi_licensing": {
+   "gain": -1.8750000000000002,
+   "seed_ci": [
+    -11.704363732709783,
+    7.954363732709783
+   ],
+   "per_seed": [
+    13.633,
+    -1.0,
+    -12.833,
+    -2.733,
+    -7.567,
+    -12.7,
+    -9.767,
+    17.967
+   ],
+   "exchange": -2.483333333333333,
+   "remainder": -0.470833333333333,
+   "order_only": -2.683333333333333,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/npi_licensing-matrix_question": -2.68,
+    "zorro/npi_licensing-only_npi_licensor": -1.07
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 27.224999999999998
+  },
+  "zorro/quantifiers": {
+   "gain": -0.045833333333333504,
+   "seed_ci": [
+    -2.80049443079007,
+    2.708827764123403
+   ],
+   "per_seed": [
+    -3.9,
+    2.367,
+    0.433,
+    1.2,
+    -4.9,
+    2.6,
+    4.167,
+    -2.333
+   ],
+   "exchange": -0.6791666666666676,
+   "remainder": -0.47916666666666674,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/quantifiers-existential_there": 1.84,
+    "zorro/quantifiers-superlative": -1.93
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 7.025
+  }
+ },
+ "V2": {
+  "blimp/anaphor_agreement": {
+   "gain": -0.1500000000000004,
+   "seed_ci": [
+    -0.7578500240044375,
+    0.4578500240044366
+   ],
+   "per_seed": [
+    0.75,
+    1.5,
+    -0.5,
+    -2.25,
+    0.25,
+    2.0,
+    -1.0,
+    -0.25,
+    1.25,
+    0.75,
+    -0.25,
+    -1.0,
+    -0.25,
+    0.0,
+    0.75,
+    -0.75,
+    -0.25,
+    1.0,
+    -3.5,
+    -1.25
+   ],
+   "exchange": -0.08750000000000091,
+   "remainder": 0.4624999999999996,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/anaphor_gender_agreement": -0.13,
+    "blimp/anaphor_number_agreement": -0.18
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 5.799999999999999
+  },
+  "blimp/argument_structure": {
+   "gain": -0.014285714285714415,
+   "seed_ci": [
+    -0.11285903950809689,
+    0.08428761093666806
+   ],
+   "per_seed": [
+    0.0,
+    0.286,
+    0.357,
+    -0.5,
+    -0.286,
+    -0.071,
+    0.071,
+    -0.286,
+    0.214,
+    -0.071,
+    -0.071,
+    -0.0,
+    0.071,
+    0.143,
+    0.071,
+    0.143,
+    -0.143,
+    -0.143,
+    0.143,
+    -0.214
+   ],
+   "exchange": -0.03928571428571452,
+   "remainder": 0.08571428571428559,
+   "order_only": null,
+   "n_paradigms": 7,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/causative": -0.05,
+    "blimp/drop_argument": -0.08,
+    "blimp/inchoative": 0.12,
+    "blimp/intransitive": -0.18,
+    "blimp/passive_1": 0.03,
+    "blimp/passive_2": 0.3,
+    "blimp/transitive": -0.25
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 0.6571428571428565
+  },
+  "blimp/binding": {
+   "gain": -0.04285714285714261,
+   "seed_ci": [
+    -0.2847495709112017,
+    0.19903528519691643
+   ],
+   "per_seed": [
+    0.0,
+    -0.214,
+    -0.071,
+    -0.143,
+    -0.786,
+    -0.071,
+    0.929,
+    0.357,
+    0.214,
+    -0.429,
+    0.643,
+    -0.214,
+    0.643,
+    0.071,
+    -0.5,
+    0.214,
+    0.143,
+    -1.143,
+    0.286,
+    -0.786
+   ],
+   "exchange": -0.06785714285714255,
+   "remainder": -0.39642857142857124,
+   "order_only": 0.4750000000000002,
+   "n_paradigms": 7,
+   "n_order_only": 2,
+   "per_paradigm": {
+    "blimp/principle_A_c_command": -0.28,
+    "blimp/principle_A_case_1": -0.13,
+    "blimp/principle_A_case_2": -0.32,
+    "blimp/principle_A_domain_1": -0.57,
+    "blimp/principle_A_domain_2": 0.05,
+    "blimp/principle_A_domain_3": 0.15,
+    "blimp/principle_A_reconstruction": 0.8
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.992857142857143
+  },
+  "blimp/control_raising": {
+   "gain": 0.030000000000000082,
+   "seed_ci": [
+    -0.16032047441719313,
+    0.2203204744171933
+   ],
+   "per_seed": [
+    -0.3,
+    1.0,
+    0.7,
+    0.6,
+    -0.2,
+    0.0,
+    -0.2,
+    0.1,
+    -0.1,
+    0.2,
+    -0.1,
+    0.3,
+    -0.6,
+    0.1,
+    -0.3,
+    0.1,
+    0.3,
+    -0.1,
+    -0.5,
+    -0.4
+   ],
+   "exchange": 0.04999999999999977,
+   "remainder": 0.15499999999999994,
+   "order_only": null,
+   "n_paradigms": 5,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/existential_there_object_raising": 0.13,
+    "blimp/existential_there_subject_raising": 0.12,
+    "blimp/expletive_it_object_raising": -0.35,
+    "blimp/tough_vs_raising_1": -0.1,
+    "blimp/tough_vs_raising_2": 0.35
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.0000000000000004
+  },
+  "blimp/determiner_noun_agreement": {
+   "gain": -0.5406250000000001,
+   "seed_ci": [
+    -0.7680495749373645,
+    -0.3132004250626358
+   ],
+   "per_seed": [
+    -0.125,
+    -0.875,
+    -0.375,
+    -1.0,
+    -0.813,
+    0.5,
+    0.0,
+    -1.375,
+    -0.875,
+    -0.688,
+    -1.062,
+    -1.125,
+    -0.5,
+    -0.125,
+    -0.438,
+    -0.438,
+    -0.313,
+    0.313,
+    -0.687,
+    -0.812
+   ],
+   "exchange": -0.240625,
+   "remainder": -0.18437500000000012,
+   "order_only": null,
+   "n_paradigms": 8,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/determiner_noun_agreement_1": -0.02,
+    "blimp/determiner_noun_agreement_2": -1.23,
+    "blimp/determiner_noun_agreement_irregular_1": 0.05,
+    "blimp/determiner_noun_agreement_irregular_2": -2.05,
+    "blimp/determiner_noun_agreement_with_adj_2": 0.35,
+    "blimp/determiner_noun_agreement_with_adj_irregular_1": -0.47,
+    "blimp/determiner_noun_agreement_with_adj_irregular_2": -0.68,
+    "blimp/determiner_noun_agreement_with_adjective_1": -0.28
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.7562500000000008
+  },
+  "blimp/ellipsis": {
+   "gain": -0.1750000000000001,
+   "seed_ci": [
+    -0.5509862228096674,
+    0.20098622280966716
+   ],
+   "per_seed": [
+    0.5,
+    -0.75,
+    -1.5,
+    1.25,
+    -1.25,
+    -0.25,
+    0.25,
+    -0.5,
+    -1.5,
+    0.25,
+    0.5,
+    -0.25,
+    -1.0,
+    -1.0,
+    0.25,
+    0.5,
+    -0.5,
+    0.75,
+    0.75,
+    0.0
+   ],
+   "exchange": -0.08749999999999994,
+   "remainder": -0.1999999999999996,
+   "order_only": -0.45000000000000034,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "blimp/ellipsis_n_bar_1": -0.45,
+    "blimp/ellipsis_n_bar_2": 0.1
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.1000000000000005
+  },
+  "blimp/filler_gap_dependency": {
+   "gain": 2.3821428571428576,
+   "seed_ci": [
+    2.101972740848851,
+    2.662312973436864
+   ],
+   "per_seed": [
+    2.214,
+    2.857,
+    2.143,
+    2.929,
+    1.143,
+    2.643,
+    2.571,
+    2.786,
+    2.714,
+    2.571,
+    2.0,
+    1.5,
+    1.571,
+    3.714,
+    2.357,
+    1.714,
+    2.429,
+    2.214,
+    2.571,
+    3.0
+   ],
+   "exchange": 2.232142857142857,
+   "remainder": 0.385714285714286,
+   "order_only": null,
+   "n_paradigms": 7,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/wh_questions_object_gap": 9.78,
+    "blimp/wh_questions_subject_gap": 6.65,
+    "blimp/wh_questions_subject_gap_long_distance": 1.35,
+    "blimp/wh_vs_that_no_gap": 3.2,
+    "blimp/wh_vs_that_no_gap_long_distance": 4.1,
+    "blimp/wh_vs_that_with_gap": -3.67,
+    "blimp/wh_vs_that_with_gap_long_distance": -4.72
+   },
+   "a": true,
+   "b": true,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": true,
+   "candidate": true,
+   "status": "word-driven",
+   "null_max": 1.0214285714285718
+  },
+  "blimp/irregular_forms": {
+   "gain": -0.07499999999999979,
+   "seed_ci": [
+    -0.33274360016589893,
+    0.18274360016589936
+   ],
+   "per_seed": [
+    -1.0,
+    0.0,
+    0.25,
+    -0.25,
+    -0.75,
+    0.0,
+    0.25,
+    1.5,
+    -0.5,
+    -0.25,
+    -0.5,
+    0.0,
+    0.5,
+    -0.5,
+    0.5,
+    0.0,
+    0.0,
+    -0.5,
+    -0.5,
+    0.25
+   ],
+   "exchange": -0.03750000000000003,
+   "remainder": 0.012500000000000289,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/irregular_past_participle_adjectives": -0.05,
+    "blimp/irregular_past_participle_verbs": -0.1
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.5999999999999988
+  },
+  "blimp/island_effects": {
+   "gain": -0.034375000000000086,
+   "seed_ci": [
+    -0.373307653521442,
+    0.3045576535214418
+   ],
+   "per_seed": [
+    -0.438,
+    0.188,
+    0.625,
+    -0.063,
+    -0.438,
+    0.125,
+    -0.687,
+    1.125,
+    0.25,
+    -0.812,
+    0.688,
+    -0.25,
+    0.125,
+    0.125,
+    0.187,
+    -0.938,
+    -1.25,
+    1.625,
+    -1.0,
+    0.125
+   ],
+   "exchange": 0.07812500000000008,
+   "remainder": 0.06250000000000025,
+   "order_only": -0.1625000000000001,
+   "n_paradigms": 8,
+   "n_order_only": 6,
+   "per_paradigm": {
+    "blimp/adjunct_island": -0.73,
+    "blimp/complex_NP_island": -0.4,
+    "blimp/coordinate_structure_constraint_complex_left_branch": -0.1,
+    "blimp/coordinate_structure_constraint_object_extraction": 0.68,
+    "blimp/left_branch_island_echo_question": 0.4,
+    "blimp/left_branch_island_simple_question": 0.5,
+    "blimp/sentential_subject_island": -0.65,
+    "blimp/wh_island": 0.02
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.19375
+  },
+  "blimp/npi_licensing": {
+   "gain": 0.732142857142857,
+   "seed_ci": [
+    0.3619661858981555,
+    1.1023195283875584
+   ],
+   "per_seed": [
+    -0.214,
+    -1.0,
+    1.0,
+    0.714,
+    1.214,
+    0.929,
+    1.714,
+    0.929,
+    0.143,
+    0.714,
+    2.429,
+    0.5,
+    1.5,
+    0.643,
+    1.357,
+    -0.214,
+    0.5,
+    0.714,
+    -0.286,
+    1.357
+   ],
+   "exchange": 0.20714285714285705,
+   "remainder": 0.6571428571428569,
+   "order_only": 2.4124999999999996,
+   "n_paradigms": 7,
+   "n_order_only": 2,
+   "per_paradigm": {
+    "blimp/matrix_question_npi_licensor_present": 0.2,
+    "blimp/npi_present_1": 0.23,
+    "blimp/npi_present_2": -0.27,
+    "blimp/only_npi_licensor_present": 1.0,
+    "blimp/only_npi_scope": 4.22,
+    "blimp/sentential_negation_npi_licensor_present": -0.85,
+    "blimp/sentential_negation_npi_scope": 0.6
+   },
+   "a": false,
+   "b": true,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 6.978571428571428
+  },
+  "blimp/quantifiers": {
+   "gain": 0.38125000000000014,
+   "seed_ci": [
+    0.03935082515722421,
+    0.7231491748427761
+   ],
+   "per_seed": [
+    1.5,
+    0.25,
+    0.25,
+    0.875,
+    0.75,
+    -0.0,
+    -0.25,
+    2.125,
+    0.25,
+    -1.0,
+    -0.5,
+    0.125,
+    0.75,
+    0.125,
+    0.75,
+    0.625,
+    1.25,
+    -0.375,
+    0.375,
+    -0.25
+   ],
+   "exchange": 0.20625,
+   "remainder": 0.5062500000000006,
+   "order_only": 0.025000000000000223,
+   "n_paradigms": 4,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "blimp/existential_there_quantifiers_1": 0.25,
+    "blimp/existential_there_quantifiers_2": 0.03,
+    "blimp/superlative_quantifiers_1": 0.82,
+    "blimp/superlative_quantifiers_2": 0.43
+   },
+   "a": false,
+   "b": true,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.1250000000000004
+  },
+  "blimp/s-selection": {
+   "gain": -0.17500000000000027,
+   "seed_ci": [
+    -0.41236998724660173,
+    0.0623699872466012
+   ],
+   "per_seed": [
+    0.0,
+    -0.75,
+    0.0,
+    -0.5,
+    -1.5,
+    0.5,
+    0.0,
+    0.0,
+    0.0,
+    -0.25,
+    -0.25,
+    -0.25,
+    -1.0,
+    -0.25,
+    -0.5,
+    0.5,
+    0.5,
+    0.25,
+    0.25,
+    -0.25
+   ],
+   "exchange": -0.11250000000000052,
+   "remainder": 0.5499999999999992,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/animate_subject_passive": -0.0,
+    "blimp/animate_subject_trans": -0.35
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.2000000000000004
+  },
+  "blimp/subject_verb_agreement": {
+   "gain": -0.008333333333333165,
+   "seed_ci": [
+    -0.2409336324749699,
+    0.22426696580830358
+   ],
+   "per_seed": [
+    0.417,
+    -0.833,
+    0.25,
+    0.25,
+    -0.083,
+    0.167,
+    -0.583,
+    -0.25,
+    -0.167,
+    -0.167,
+    0.5,
+    -0.667,
+    -0.667,
+    -0.417,
+    1.083,
+    0.25,
+    -0.083,
+    -0.25,
+    0.5,
+    0.583
+   ],
+   "exchange": 0.12083333333333356,
+   "remainder": 0.037500000000000096,
+   "order_only": null,
+   "n_paradigms": 6,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/distractor_agreement_relational_noun": 0.43,
+    "blimp/distractor_agreement_relative_clause": -0.1,
+    "blimp/irregular_plural_subject_verb_agreement_1": -0.18,
+    "blimp/irregular_plural_subject_verb_agreement_2": -0.03,
+    "blimp/regular_plural_subject_verb_agreement_1": -0.22,
+    "blimp/regular_plural_subject_verb_agreement_2": 0.05
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.3583333333333338
+  },
+  "zorro/agreement_determiner_noun": {
+   "gain": 0.32499999999999996,
+   "seed_ci": [
+    -0.10310158728558094,
+    0.7531015872855809
+   ],
+   "per_seed": [
+    -0.4,
+    0.2,
+    1.5,
+    -0.9,
+    0.7,
+    1.1,
+    -0.5,
+    0.8,
+    2.7,
+    0.3,
+    -1.3,
+    0.6,
+    0.5,
+    -0.3,
+    -0.2,
+    -0.3,
+    0.9,
+    1.2,
+    -0.1,
+    0.0
+   ],
+   "exchange": -0.05500000000000005,
+   "remainder": 0.5349999999999996,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/agreement_determiner_noun-across_1_adjective": 0.36,
+    "zorro/agreement_determiner_noun-between_neighbors": 0.29
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.2800000000000007
+  },
+  "zorro/agreement_subject_verb": {
+   "gain": -0.004999999999999877,
+   "seed_ci": [
+    -0.23476900995767505,
+    0.22476900995767532
+   ],
+   "per_seed": [
+    0.35,
+    -0.7,
+    -0.15,
+    -0.85,
+    0.6,
+    0.55,
+    0.45,
+    0.3,
+    -0.3,
+    -0.1,
+    -0.6,
+    0.35,
+    0.25,
+    0.5,
+    -0.15,
+    -0.95,
+    0.4,
+    0.15,
+    0.25,
+    -0.45
+   ],
+   "exchange": 0.027500000000000024,
+   "remainder": -0.12750000000000014,
+   "order_only": null,
+   "n_paradigms": 4,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/agreement_subject_verb-across_prepositional_phrase": 0.23,
+    "zorro/agreement_subject_verb-across_relative_clause": 0.04,
+    "zorro/agreement_subject_verb-in_question_with_aux": -0.17,
+    "zorro/agreement_subject_verb-in_simple_question": -0.12
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.0899999999999983
+  },
+  "zorro/anaphor_agreement": {
+   "gain": 0.15000000000000013,
+   "seed_ci": [
+    -0.1426690704084576,
+    0.4426690704084579
+   ],
+   "per_seed": [
+    -0.2,
+    -1.0,
+    0.0,
+    -0.2,
+    -0.2,
+    0.0,
+    -0.4,
+    -0.6,
+    0.0,
+    -0.2,
+    0.2,
+    1.8,
+    0.2,
+    0.4,
+    0.8,
+    0.2,
+    0.0,
+    1.0,
+    0.2,
+    1.0
+   ],
+   "exchange": 0.020000000000000018,
+   "remainder": 0.5199999999999994,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/anaphor_agreement-pronoun_gender": 0.15
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 0.9800000000000008
+  },
+  "zorro/argument_structure": {
+   "gain": 0.43666666666666626,
+   "seed_ci": [
+    0.15495173805067125,
+    0.7183815952826613
+   ],
+   "per_seed": [
+    1.2,
+    -0.2,
+    0.333,
+    0.933,
+    0.0,
+    0.4,
+    0.4,
+    0.533,
+    1.267,
+    0.4,
+    0.6,
+    -0.267,
+    1.2,
+    0.4,
+    -0.267,
+    0.733,
+    0.533,
+    0.467,
+    -1.133,
+    1.2
+   ],
+   "exchange": 0.14333333333333345,
+   "remainder": 0.5499999999999999,
+   "order_only": 0.8599999999999997,
+   "n_paradigms": 3,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/argument_structure-dropped_argument": 0.35,
+    "zorro/argument_structure-swapped_arguments": 0.86,
+    "zorro/argument_structure-transitive": 0.1
+   },
+   "a": false,
+   "b": true,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.7399999999999995
+  },
+  "zorro/binding": {
+   "gain": 0.13000000000000064,
+   "seed_ci": [
+    -0.8174257817680395,
+    1.0774257817680408
+   ],
+   "per_seed": [
+    1.0,
+    -3.0,
+    -0.2,
+    -3.0,
+    5.8,
+    -1.2,
+    3.2,
+    -0.6,
+    2.0,
+    -0.8,
+    -0.2,
+    1.8,
+    -0.2,
+    -0.2,
+    -0.8,
+    -1.6,
+    -0.2,
+    -0.8,
+    0.4,
+    1.2
+   ],
+   "exchange": 0.020000000000000552,
+   "remainder": -0.6799999999999994,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/binding-principle_a": 0.13
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 10.2
+  },
+  "zorro/case": {
+   "gain": 0.38999999999999924,
+   "seed_ci": [
+    0.04712175951835529,
+    0.7328782404816432
+   ],
+   "per_seed": [
+    0.2,
+    -0.6,
+    0.8,
+    -1.4,
+    0.6,
+    -0.2,
+    -0.2,
+    1.6,
+    1.0,
+    0.4,
+    0.8,
+    0.6,
+    1.8,
+    -0.4,
+    0.8,
+    0.8,
+    0.4,
+    0.2,
+    0.4,
+    0.2
+   ],
+   "exchange": 0.0,
+   "remainder": 0.38999999999999924,
+   "order_only": 0.38999999999999924,
+   "n_paradigms": 1,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/case-subjective_pronoun": 0.39
+   },
+   "a": false,
+   "b": true,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.0599999999999956
+  },
+  "zorro/ellipsis": {
+   "gain": -0.5200000000000006,
+   "seed_ci": [
+    -1.0285298135916372,
+    -0.011470186408363947
+   ],
+   "per_seed": [
+    -1.2,
+    -1.0,
+    1.6,
+    1.4,
+    1.2,
+    -1.2,
+    -0.4,
+    -1.0,
+    -1.0,
+    -2.0,
+    -2.0,
+    0.2,
+    -0.4,
+    -1.6,
+    0.2,
+    -0.2,
+    -1.2,
+    -0.4,
+    -1.8,
+    0.4
+   ],
+   "exchange": 0.0,
+   "remainder": -0.5200000000000006,
+   "order_only": -0.5200000000000006,
+   "n_paradigms": 1,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/ellipsis-n_bar": -0.52
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 5.440000000000003
+  },
+  "zorro/filler-gap": {
+   "gain": 11.361249999999998,
+   "seed_ci": [
+    10.274196526749378,
+    12.448303473250618
+   ],
+   "per_seed": [
+    9.85,
+    16.725,
+    10.425,
+    8.775,
+    11.475,
+    11.85,
+    7.175,
+    10.35,
+    9.8,
+    14.3,
+    9.4,
+    14.45,
+    12.5,
+    8.3,
+    11.275,
+    9.925,
+    13.3,
+    12.625,
+    12.875,
+    11.85
+   ],
+   "exchange": 10.9225,
+   "remainder": 1.215000000000001,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/filler-gap-wh_question_object": 17.14,
+    "zorro/filler-gap-wh_question_subject": 5.58
+   },
+   "a": true,
+   "b": true,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": true,
+   "candidate": true,
+   "status": "word-driven",
+   "null_max": 5.01
+  },
+  "zorro/irregular": {
+   "gain": -0.4399999999999992,
+   "seed_ci": [
+    -0.9896666165112489,
+    0.10966661651125037
+   ],
+   "per_seed": [
+    -0.2,
+    0.8,
+    -2.2,
+    0.6,
+    -2.2,
+    -0.4,
+    -1.0,
+    -2.0,
+    0.8,
+    -0.6,
+    1.2,
+    0.4,
+    0.8,
+    -1.0,
+    -1.0,
+    -2.6,
+    1.0,
+    -1.0,
+    0.2,
+    -0.4
+   ],
+   "exchange": 0.09000000000000064,
+   "remainder": 0.08000000000000118,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/irregular-verb": -0.44
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 8.219999999999997
+  },
+  "zorro/island-effects": {
+   "gain": -0.025000000000000168,
+   "seed_ci": [
+    -0.5430248443626841,
+    0.49302484436268373
+   ],
+   "per_seed": [
+    0.8,
+    1.2,
+    -1.5,
+    -0.3,
+    -1.9,
+    0.7,
+    -1.0,
+    -0.1,
+    -1.5,
+    0.9,
+    -1.4,
+    0.1,
+    0.3,
+    1.6,
+    0.7,
+    -0.5,
+    -0.7,
+    2.0,
+    -0.6,
+    0.7
+   ],
+   "exchange": 0.030000000000000027,
+   "remainder": -0.10999999999999999,
+   "order_only": -0.28,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/island-effects-adjunct_island": -0.28,
+    "zorro/island-effects-coordinate_structure_constraint": 0.23
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.94
+  },
+  "zorro/local_attractor": {
+   "gain": -0.02999999999999947,
+   "seed_ci": [
+    -0.2227281662744389,
+    0.16272816627443995
+   ],
+   "per_seed": [
+    -0.6,
+    0.0,
+    0.2,
+    -0.4,
+    0.4,
+    -1.0,
+    -0.2,
+    0.2,
+    0.0,
+    -0.2,
+    0.4,
+    0.2,
+    0.2,
+    -0.4,
+    0.0,
+    0.8,
+    -0.2,
+    0.0,
+    0.4,
+    -0.4
+   ],
+   "exchange": 0.18000000000000016,
+   "remainder": -0.24000000000000127,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/local_attractor-in_question_with_aux": -0.03
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.320000000000001
+  },
+  "zorro/npi_licensing": {
+   "gain": -0.43499999999999944,
+   "seed_ci": [
+    -1.347741773148646,
+    0.47774177314864713
+   ],
+   "per_seed": [
+    -2.2,
+    0.0,
+    -2.3,
+    1.1,
+    -0.6,
+    -2.2,
+    2.7,
+    2.4,
+    -0.4,
+    -0.9,
+    0.7,
+    -3.4,
+    0.3,
+    2.7,
+    -2.4,
+    -0.6,
+    -1.5,
+    2.4,
+    -1.3,
+    -3.2
+   ],
+   "exchange": -0.1400000000000001,
+   "remainder": -0.3749999999999998,
+   "order_only": -0.3899999999999993,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/npi_licensing-matrix_question": -0.39,
+    "zorro/npi_licensing-only_npi_licensor": -0.48
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 15.430000000000001
+  },
+  "zorro/quantifiers": {
+   "gain": 0.6650000000000008,
+   "seed_ci": [
+    0.048716595890467396,
+    1.2812834041095342
+   ],
+   "per_seed": [
+    0.8,
+    0.0,
+    0.3,
+    3.0,
+    0.8,
+    1.1,
+    1.0,
+    3.6,
+    -2.3,
+    -0.1,
+    2.6,
+    0.4,
+    0.5,
+    0.3,
+    0.1,
+    -0.7,
+    1.5,
+    -0.2,
+    0.9,
+    -0.3
+   ],
+   "exchange": 0.48500000000000043,
+   "remainder": 0.6650000000000004,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/quantifiers-existential_there": 0.32,
+    "zorro/quantifiers-superlative": 1.01
+   },
+   "a": false,
+   "b": true,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 6.209999999999999
+  }
+ },
+ "V3": {
+  "blimp/anaphor_agreement": {
+   "gain": -0.31250000000000167,
+   "seed_ci": [
+    -1.218380708277275,
+    0.5933807082772717
+   ],
+   "per_seed": [
+    0.5,
+    -0.75,
+    0.0,
+    -1.5,
+    0.25,
+    1.5,
+    -0.75,
+    -1.75
+   ],
+   "exchange": 0.06250000000000006,
+   "remainder": -0.4375000000000011,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/anaphor_gender_agreement": -0.13,
+    "blimp/anaphor_number_agreement": -0.5
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 7.437500000000001
+  },
+  "blimp/argument_structure": {
+   "gain": 0.017857142857143057,
+   "seed_ci": [
+    -0.21397108747826515,
+    0.24968537319255124
+   ],
+   "per_seed": [
+    0.429,
+    0.143,
+    0.143,
+    -0.286,
+    -0.071,
+    -0.143,
+    0.286,
+    -0.357
+   ],
+   "exchange": 0.04464285714285747,
+   "remainder": 0.2946428571428569,
+   "order_only": null,
+   "n_paradigms": 7,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/causative": 0.44,
+    "blimp/drop_argument": 0.19,
+    "blimp/inchoative": 0.06,
+    "blimp/intransitive": 0.06,
+    "blimp/passive_1": 0.13,
+    "blimp/passive_2": -0.38,
+    "blimp/transitive": -0.37
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 0.5178571428571423
+  },
+  "blimp/binding": {
+   "gain": -0.1339285714285709,
+   "seed_ci": [
+    -0.5991617496825183,
+    0.33130460682537655
+   ],
+   "per_seed": [
+    0.143,
+    -1.214,
+    -0.214,
+    -0.286,
+    -0.5,
+    0.071,
+    0.429,
+    0.5
+   ],
+   "exchange": -0.1249999999999999,
+   "remainder": -0.4553571428571425,
+   "order_only": 0.3125000000000005,
+   "n_paradigms": 7,
+   "n_order_only": 2,
+   "per_paradigm": {
+    "blimp/principle_A_c_command": -0.25,
+    "blimp/principle_A_case_1": -0.25,
+    "blimp/principle_A_case_2": -0.75,
+    "blimp/principle_A_domain_1": -0.37,
+    "blimp/principle_A_domain_2": 0.06,
+    "blimp/principle_A_domain_3": 0.69,
+    "blimp/principle_A_reconstruction": -0.06
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.821428571428571
+  },
+  "blimp/control_raising": {
+   "gain": -0.03750000000000073,
+   "seed_ci": [
+    -0.36263583459400817,
+    0.28763583459400666
+   ],
+   "per_seed": [
+    -0.5,
+    0.3,
+    0.4,
+    0.0,
+    -0.1,
+    -0.2,
+    -0.6,
+    0.4
+   ],
+   "exchange": 0.03749999999999934,
+   "remainder": -0.08750000000000062,
+   "order_only": null,
+   "n_paradigms": 5,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/existential_there_object_raising": 0.19,
+    "blimp/existential_there_subject_raising": -0.19,
+    "blimp/expletive_it_object_raising": -0.13,
+    "blimp/tough_vs_raising_1": -0.06,
+    "blimp/tough_vs_raising_2": -0.0
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.074999999999998
+  },
+  "blimp/determiner_noun_agreement": {
+   "gain": -0.3750000000000003,
+   "seed_ci": [
+    -0.9514583583623248,
+    0.20145835836232434
+   ],
+   "per_seed": [
+    -1.25,
+    -0.188,
+    -0.063,
+    -0.813,
+    -0.625,
+    1.0,
+    -0.188,
+    -0.875
+   ],
+   "exchange": -0.17187500000000017,
+   "remainder": -0.21874999999999967,
+   "order_only": null,
+   "n_paradigms": 8,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/determiner_noun_agreement_1": 0.13,
+    "blimp/determiner_noun_agreement_2": -1.81,
+    "blimp/determiner_noun_agreement_irregular_1": 1.13,
+    "blimp/determiner_noun_agreement_irregular_2": -0.94,
+    "blimp/determiner_noun_agreement_with_adj_2": -0.13,
+    "blimp/determiner_noun_agreement_with_adj_irregular_1": -0.75,
+    "blimp/determiner_noun_agreement_with_adj_irregular_2": 0.13,
+    "blimp/determiner_noun_agreement_with_adjective_1": -0.75
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.8281250000000004
+  },
+  "blimp/ellipsis": {
+   "gain": -0.09375,
+   "seed_ci": [
+    -1.1413854598493494,
+    0.9538854598493494
+   ],
+   "per_seed": [
+    1.5,
+    0.5,
+    -1.5,
+    1.5,
+    -1.5,
+    -1.0,
+    -0.75,
+    0.5
+   ],
+   "exchange": -0.1250000000000001,
+   "remainder": -0.40624999999999895,
+   "order_only": -0.3125000000000002,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "blimp/ellipsis_n_bar_1": -0.31,
+    "blimp/ellipsis_n_bar_2": 0.13
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.375000000000001
+  },
+  "blimp/filler_gap_dependency": {
+   "gain": 1.3035714285714288,
+   "seed_ci": [
+    0.8434996389737003,
+    1.7636432181691575
+   ],
+   "per_seed": [
+    1.643,
+    1.286,
+    1.429,
+    0.714,
+    0.429,
+    1.214,
+    2.214,
+    1.5
+   ],
+   "exchange": 1.0803571428571435,
+   "remainder": 0.383928571428571,
+   "order_only": null,
+   "n_paradigms": 7,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/wh_questions_object_gap": 5.0,
+    "blimp/wh_questions_subject_gap": 3.5,
+    "blimp/wh_questions_subject_gap_long_distance": 2.56,
+    "blimp/wh_vs_that_no_gap": 3.56,
+    "blimp/wh_vs_that_no_gap_long_distance": 3.69,
+    "blimp/wh_vs_that_with_gap": -4.56,
+    "blimp/wh_vs_that_with_gap_long_distance": -4.62
+   },
+   "a": false,
+   "b": true,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": true,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.0357142857142865
+  },
+  "blimp/irregular_forms": {
+   "gain": -0.03125000000000003,
+   "seed_ci": [
+    -0.7843113291696233,
+    0.7218113291696233
+   ],
+   "per_seed": [
+    -1.75,
+    0.25,
+    0.25,
+    0.0,
+    0.0,
+    -0.5,
+    0.0,
+    1.5
+   ],
+   "exchange": 0.09375000000000008,
+   "remainder": 0.2812500000000002,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/irregular_past_participle_adjectives": 0.38,
+    "blimp/irregular_past_participle_verbs": -0.44
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.874999999999998
+  },
+  "blimp/island_effects": {
+   "gain": -0.06249999999999989,
+   "seed_ci": [
+    -0.5865038438868185,
+    0.46150384388681875
+   ],
+   "per_seed": [
+    -1.25,
+    -0.125,
+    0.312,
+    -0.125,
+    0.313,
+    0.125,
+    -0.562,
+    0.812
+   ],
+   "exchange": 0.2109375,
+   "remainder": 0.01562500000000072,
+   "order_only": -0.6354166666666666,
+   "n_paradigms": 8,
+   "n_order_only": 6,
+   "per_paradigm": {
+    "blimp/adjunct_island": -1.31,
+    "blimp/complex_NP_island": -0.25,
+    "blimp/coordinate_structure_constraint_complex_left_branch": -0.13,
+    "blimp/coordinate_structure_constraint_object_extraction": 1.5,
+    "blimp/left_branch_island_echo_question": -0.94,
+    "blimp/left_branch_island_simple_question": -1.25,
+    "blimp/sentential_subject_island": 0.06,
+    "blimp/wh_island": 1.81
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.109374999999999
+  },
+  "blimp/npi_licensing": {
+   "gain": 9.785714285714285,
+   "seed_ci": [
+    6.068368430780366,
+    13.503060140648204
+   ],
+   "per_seed": [
+    8.143,
+    15.143,
+    8.286,
+    16.643,
+    7.429,
+    11.571,
+    3.0,
+    8.071
+   ],
+   "exchange": 8.107142857142858,
+   "remainder": 1.6160714285714286,
+   "order_only": 7.65625,
+   "n_paradigms": 7,
+   "n_order_only": 2,
+   "per_paradigm": {
+    "blimp/matrix_question_npi_licensor_present": -0.56,
+    "blimp/npi_present_1": 3.75,
+    "blimp/npi_present_2": 3.62,
+    "blimp/only_npi_licensor_present": 46.38,
+    "blimp/only_npi_scope": 16.5,
+    "blimp/sentential_negation_npi_licensor_present": 0.0,
+    "blimp/sentential_negation_npi_scope": -1.19
+   },
+   "a": true,
+   "b": true,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": true,
+   "candidate": true,
+   "status": "word-driven",
+   "null_max": 9.25
+  },
+  "blimp/quantifiers": {
+   "gain": 0.23437500000000022,
+   "seed_ci": [
+    -0.2968364298208457,
+    0.7655864298208461
+   ],
+   "per_seed": [
+    1.375,
+    -0.0,
+    0.125,
+    0.5,
+    0.125,
+    -0.375,
+    -0.625,
+    0.75
+   ],
+   "exchange": 9.71445146547012e-17,
+   "remainder": 0.07812500000000089,
+   "order_only": -0.6874999999999996,
+   "n_paradigms": 4,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "blimp/existential_there_quantifiers_1": 0.25,
+    "blimp/existential_there_quantifiers_2": -0.69,
+    "blimp/superlative_quantifiers_1": 1.25,
+    "blimp/superlative_quantifiers_2": 0.13
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 4.281250000000001
+  },
+  "blimp/s-selection": {
+   "gain": 0.0,
+   "seed_ci": [
+    -0.2955780314490983,
+    0.2955780314490983
+   ],
+   "per_seed": [
+    0.25,
+    -0.25,
+    -0.25,
+    0.5,
+    -0.5,
+    -0.25,
+    0.25,
+    0.25
+   ],
+   "exchange": -0.15624999999999978,
+   "remainder": 0.9374999999999988,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/animate_subject_passive": 0.19,
+    "blimp/animate_subject_trans": -0.19
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.3750000000000018
+  },
+  "blimp/subject_verb_agreement": {
+   "gain": -0.04166666666666635,
+   "seed_ci": [
+    -0.5468055375969834,
+    0.4634722042636506
+   ],
+   "per_seed": [
+    1.083,
+    -0.417,
+    0.5,
+    0.0,
+    -0.667,
+    -0.5,
+    -0.5,
+    0.167
+   ],
+   "exchange": -0.10416666666666685,
+   "remainder": 0.11458333333333377,
+   "order_only": null,
+   "n_paradigms": 6,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "blimp/distractor_agreement_relational_noun": 0.44,
+    "blimp/distractor_agreement_relative_clause": -0.19,
+    "blimp/irregular_plural_subject_verb_agreement_1": -0.44,
+    "blimp/irregular_plural_subject_verb_agreement_2": -0.25,
+    "blimp/regular_plural_subject_verb_agreement_1": -0.25,
+    "blimp/regular_plural_subject_verb_agreement_2": 0.44
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.6041666666666679
+  },
+  "zorro/agreement_determiner_noun": {
+   "gain": 0.5499999999999998,
+   "seed_ci": [
+    0.0008745181347993292,
+    1.0991254818652003
+   ],
+   "per_seed": [
+    0.8,
+    0.4,
+    0.4,
+    -0.5,
+    0.9,
+    1.8,
+    0.3,
+    0.3
+   ],
+   "exchange": 0.4250000000000004,
+   "remainder": -0.037500000000002115,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/agreement_determiner_noun-across_1_adjective": 0.25,
+    "zorro/agreement_determiner_noun-between_neighbors": 0.85
+   },
+   "a": false,
+   "b": true,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.4249999999999994
+  },
+  "zorro/agreement_subject_verb": {
+   "gain": 0.24999999999999917,
+   "seed_ci": [
+    -0.23594117383796476,
+    0.7359411738379631
+   ],
+   "per_seed": [
+    0.8,
+    -0.55,
+    0.25,
+    -0.65,
+    0.45,
+    0.7,
+    0.85,
+    0.15
+   ],
+   "exchange": 0.012500000000000011,
+   "remainder": 0.3687499999999993,
+   "order_only": null,
+   "n_paradigms": 4,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/agreement_subject_verb-across_prepositional_phrase": 0.1,
+    "zorro/agreement_subject_verb-across_relative_clause": 0.1,
+    "zorro/agreement_subject_verb-in_question_with_aux": 0.37,
+    "zorro/agreement_subject_verb-in_simple_question": 0.42
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.224999999999999
+  },
+  "zorro/anaphor_agreement": {
+   "gain": -0.8500000000000008,
+   "seed_ci": [
+    -1.5052429451335652,
+    -0.19475705486643646
+   ],
+   "per_seed": [
+    -0.6,
+    -1.8,
+    -0.2,
+    0.0,
+    -1.6,
+    0.0,
+    -0.8,
+    -1.8
+   ],
+   "exchange": -0.3250000000000003,
+   "remainder": 0.30000000000000027,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/anaphor_agreement-pronoun_gender": -0.85
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 1.3500000000000012
+  },
+  "zorro/argument_structure": {
+   "gain": 0.31666666666666643,
+   "seed_ci": [
+    -0.0904530821486812,
+    0.7237864154820141
+   ],
+   "per_seed": [
+    0.267,
+    -0.2,
+    0.733,
+    0.733,
+    -0.4,
+    0.067,
+    0.333,
+    1.0
+   ],
+   "exchange": -0.07500000000000007,
+   "remainder": 0.4083333333333335,
+   "order_only": 0.4750000000000004,
+   "n_paradigms": 3,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/argument_structure-dropped_argument": 0.35,
+    "zorro/argument_structure-swapped_arguments": 0.48,
+    "zorro/argument_structure-transitive": 0.13
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 2.6666666666666665
+  },
+  "zorro/binding": {
+   "gain": -1.6499999999999995,
+   "seed_ci": [
+    -3.3985204623398166,
+    0.09852046233981793
+   ],
+   "per_seed": [
+    1.2,
+    -5.6,
+    -1.4,
+    -0.8,
+    -2.4,
+    -2.8,
+    0.4,
+    -1.8
+   ],
+   "exchange": -1.049999999999999,
+   "remainder": -0.5499999999999998,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/binding-principle_a": -1.65
+   },
+   "a": false,
+   "b": false,
+   "W1": true,
+   "W2": false,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 9.549999999999997
+  },
+  "zorro/case": {
+   "gain": -0.2500000000000002,
+   "seed_ci": [
+    -0.8866945650887089,
+    0.3866945650887085
+   ],
+   "per_seed": [
+    -0.4,
+    -0.6,
+    -0.6,
+    -1.0,
+    1.0,
+    -1.0,
+    -0.2,
+    0.8
+   ],
+   "exchange": 0.0,
+   "remainder": -0.2500000000000002,
+   "order_only": -0.2500000000000002,
+   "n_paradigms": 1,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/case-subjective_pronoun": -0.25
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.349999999999997
+  },
+  "zorro/ellipsis": {
+   "gain": -0.2999999999999996,
+   "seed_ci": [
+    -1.3982509637304028,
+    0.7982509637304036
+   ],
+   "per_seed": [
+    0.6,
+    -0.8,
+    -1.2,
+    2.4,
+    0.0,
+    -1.0,
+    -0.6,
+    -1.8
+   ],
+   "exchange": 0.0,
+   "remainder": -0.2999999999999996,
+   "order_only": -0.2999999999999996,
+   "n_paradigms": 1,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/ellipsis-n_bar": -0.3
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 8.400000000000002
+  },
+  "zorro/filler-gap": {
+   "gain": 4.415625000000002,
+   "seed_ci": [
+    2.7484818950324907,
+    6.0827681049675135
+   ],
+   "per_seed": [
+    3.425,
+    7.475,
+    4.925,
+    0.775,
+    4.225,
+    6.05,
+    3.45,
+    5.0
+   ],
+   "exchange": 4.403125000000002,
+   "remainder": -0.28124999999999956,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/filler-gap-wh_question_object": 6.83,
+    "zorro/filler-gap-wh_question_subject": 2.0
+   },
+   "a": true,
+   "b": true,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 8.881249999999998
+  },
+  "zorro/irregular": {
+   "gain": -0.6999999999999993,
+   "seed_ci": [
+    -1.4893332922656186,
+    0.08933329226562015
+   ],
+   "per_seed": [
+    0.6,
+    -1.2,
+    -1.8,
+    0.8,
+    -1.2,
+    -0.4,
+    -1.2,
+    -1.2
+   ],
+   "exchange": -0.2250000000000002,
+   "remainder": -0.3999999999999976,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/irregular-verb": -0.7
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 8.849999999999998
+  },
+  "zorro/island-effects": {
+   "gain": 0.4625000000000004,
+   "seed_ci": [
+    -0.3638356503319751,
+    1.288835650331976
+   ],
+   "per_seed": [
+    0.4,
+    2.1,
+    -0.5,
+    0.7,
+    -0.4,
+    1.6,
+    -0.6,
+    0.4
+   ],
+   "exchange": 0.012500000000000011,
+   "remainder": 0.41250000000000037,
+   "order_only": 0.3250000000000003,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/island-effects-adjunct_island": 0.33,
+    "zorro/island-effects-coordinate_structure_constraint": 0.6
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.825000000000002
+  },
+  "zorro/local_attractor": {
+   "gain": -0.2999999999999989,
+   "seed_ci": [
+    -1.1384061502189082,
+    0.5384061502189104
+   ],
+   "per_seed": [
+    -1.6,
+    1.2,
+    0.8,
+    -0.8,
+    0.0,
+    -1.2,
+    -1.0,
+    0.2
+   ],
+   "exchange": 0.15000000000000152,
+   "remainder": -0.5000000000000004,
+   "order_only": null,
+   "n_paradigms": 1,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/local_attractor-in_question_with_aux": -0.3
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": true,
+   "class_if_candidate": "mixed",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 3.2
+  },
+  "zorro/npi_licensing": {
+   "gain": 24.225,
+   "seed_ci": [
+    14.345010193733406,
+    34.104989806266595
+   ],
+   "per_seed": [
+    5.2,
+    31.0,
+    16.6,
+    41.3,
+    14.5,
+    28.5,
+    22.3,
+    34.4
+   ],
+   "exchange": 27.299999999999997,
+   "remainder": -4.6625000000000005,
+   "order_only": -0.4750000000000004,
+   "n_paradigms": 2,
+   "n_order_only": 1,
+   "per_paradigm": {
+    "zorro/npi_licensing-matrix_question": -0.48,
+    "zorro/npi_licensing-only_npi_licensor": 48.93
+   },
+   "a": true,
+   "b": true,
+   "W1": true,
+   "W2": true,
+   "class_if_candidate": "word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 27.224999999999998
+  },
+  "zorro/quantifiers": {
+   "gain": 0.8625,
+   "seed_ci": [
+    -0.20433373482086137,
+    1.9293337348208615
+   ],
+   "per_seed": [
+    -0.1,
+    0.5,
+    0.1,
+    2.0,
+    -0.3,
+    0.7,
+    0.5,
+    3.5
+   ],
+   "exchange": 0.42500000000000043,
+   "remainder": 0.9249999999999994,
+   "order_only": null,
+   "n_paradigms": 2,
+   "n_order_only": 0,
+   "per_paradigm": {
+    "zorro/quantifiers-existential_there": -0.1,
+    "zorro/quantifiers-superlative": 1.83
+   },
+   "a": false,
+   "b": false,
+   "W1": false,
+   "W2": false,
+   "class_if_candidate": "not word-driven",
+   "c": false,
+   "candidate": false,
+   "status": "not a candidate",
+   "null_max": 7.025
+  }
+ },
+ "validated": false,
+ "deciding": {
+  "V1": {
+   "phenomenon": "zorro/filler-gap",
+   "gain": 8.341666666666665,
+   "exchange": 7.280208333333334,
+   "remainder": 4.475,
+   "null_max": 8.881249999999998,
+   "status": "not a candidate"
+  },
+  "V2": {
+   "phenomenon": "zorro/filler-gap",
+   "gain": 11.361249999999998,
+   "exchange": 10.9225,
+   "remainder": 1.215000000000001,
+   "null_max": 5.01,
+   "status": "word-driven"
+  }
+ },
+ "reported": {
+  "V2:blimp/filler_gap_dependency": {
+   "gain": 2.3821428571428576,
+   "exchange": 2.232142857142857,
+   "remainder": 0.385714285714286,
+   "null_max": 1.0214285714285718,
+   "status": "word-driven"
+  },
+  "V3:blimp/npi_licensing": {
+   "gain": 9.785714285714285,
+   "exchange": 8.107142857142858,
+   "remainder": 1.6160714285714286,
+   "null_max": 9.25,
+   "status": "word-driven"
+  },
+  "V3:zorro/npi_licensing": {
+   "gain": 24.225,
+   "exchange": 27.299999999999997,
+   "remainder": -4.6625000000000005,
+   "null_max": 27.224999999999998,
+   "status": "not a candidate"
+  }
+ },
+ "plan": "exposure/external/PHENOMENON_PLAN.md"
+}
