@@ -1,6 +1,6 @@
 # Materials for "One word can decide: minimal-pair gains alone cannot identify structural learning"
 
-This repository contains the code, test items, registered plans, per-model scores and logs behind the paper. It is anonymised for review: author names and local file paths have been replaced (paths appear as `<repo>` or under a user called `anon`). Model weights, the training corpus and third-party checkpoints are not included. The corpus (AO-CHILDES) is downloaded by `src/data/download.py`, and the third-party models are listed with their exact Hugging Face revisions in Appendix E of the paper.
+This repository contains the code, test items, registered plans, per-model scores and logs behind the paper. Local file paths have been replaced (paths appear as `<repo>` or under a user called `anon`). Model weights, the training corpus and third-party checkpoints are not included. The corpus (AO-CHILDES) is downloaded by `src/data/download.py`, and the third-party models are listed with their exact Hugging Face revisions in Appendix E of the paper.
 
 ## Where each part of the paper lives
 
@@ -20,7 +20,7 @@ This repository contains the code, test items, registered plans, per-model score
 | Deviations for Studies 1 and 3 and the second tokenizer | `followup/DEVIATIONS.md` | | |
 | Figures | | `paper/phase4/make_figures.py`, `paper/phase4/make_figure2.py` | |
 
-Analysis scripts were each run once on the committed outputs. Scripts and outputs marked exploratory or post hoc are not part of any registered test. Commit identifiers quoted in the plans and logs refer to the timestamped development repository, which will be linked, with the OSF registrations, after review.
+Analysis scripts were each run once on the committed outputs. Scripts and outputs marked exploratory or post hoc are not part of any registered test. Commit identifiers quoted in the plans and logs refer to the timestamped development repository. The registrations are on OSF under the project https://osf.io/5rz9w/.
 
 ## Environment
 
